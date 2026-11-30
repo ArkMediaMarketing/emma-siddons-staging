@@ -435,6 +435,56 @@
           "editorOrder": 30019
         },
         {
+          "id": "footer-text-10",
+          "type": "text",
+          "label": "Footer content",
+          "section": "Footer navigation",
+          "value": "Let’s talk",
+          "editorGroup": "footer-rich-1",
+          "editorOrder": 10025
+        },
+        {
+          "id": "footer-text-11",
+          "type": "text",
+          "label": "Phone number",
+          "section": "Footer navigation",
+          "value": "07702 630983",
+          "editorOrder": 10027
+        },
+        {
+          "id": "footer-text-12",
+          "type": "text",
+          "label": "Email address",
+          "section": "Footer navigation",
+          "value": "info@emmasiddons.com",
+          "editorOrder": 10029
+        },
+        {
+          "id": "footer-text-13",
+          "type": "text",
+          "label": "Footer content",
+          "section": "Footer navigation",
+          "value": "Independent buying advice in Hertfordshire, west Essex and South Cambridgeshire.",
+          "editorGroup": "footer-rich-2",
+          "editorOrder": 10032
+        },
+        {
+          "id": "footer-text-14",
+          "type": "text",
+          "label": "Footer supporting text",
+          "section": "Footer navigation",
+          "value": "Website by ",
+          "editorOrder": 10033
+        },
+        {
+          "id": "footer-text-15",
+          "type": "text",
+          "label": "Button Text",
+          "section": "Footer navigation",
+          "value": "Web Design Essex",
+          "editorOrder": 10035
+        },
+        {
           "id": "footer-link-0",
           "type": "link",
           "linkTextIds": [
@@ -513,6 +563,66 @@
           "editorOrder": 10014
         },
         {
+          "id": "footer-link-7",
+          "type": "link",
+          "linkTextIds": [],
+          "label": "Link URL",
+          "section": "Footer navigation",
+          "value": "https://www.facebook.com/hertfordshirebuyingagent/",
+          "editorOrder": 10020
+        },
+        {
+          "id": "footer-link-8",
+          "type": "link",
+          "linkTextIds": [],
+          "label": "Link URL",
+          "section": "Footer navigation",
+          "value": "https://www.instagram.com/emmasiddons.hertsbuyingagent/",
+          "editorOrder": 10021
+        },
+        {
+          "id": "footer-link-9",
+          "type": "link",
+          "linkTextIds": [],
+          "label": "Link URL",
+          "section": "Footer navigation",
+          "value": "https://www.linkedin.com/in/emma-siddons-1bb59520/",
+          "editorOrder": 10022
+        },
+        {
+          "id": "footer-link-10",
+          "type": "link",
+          "linkTextIds": [
+            "footer-text-11"
+          ],
+          "label": "Telephone URL",
+          "section": "Footer navigation",
+          "value": "tel:+447702630983",
+          "editorOrder": 10026
+        },
+        {
+          "id": "footer-link-11",
+          "type": "link",
+          "linkTextIds": [
+            "footer-text-12"
+          ],
+          "label": "Email URL",
+          "section": "Footer navigation",
+          "value": "mailto:info@emmasiddons.com",
+          "editorOrder": 10028
+        },
+        {
+          "id": "footer-link-12",
+          "type": "link",
+          "linkTextIds": [
+            "footer-text-15"
+          ],
+          "label": "Link URL",
+          "section": "Footer navigation",
+          "value": "https://webdesignessex.io/",
+          "editorOrder": 10034
+        },
+        {
           "id": "footer-rich-0",
           "type": "richtext",
           "label": "Copyright text",
@@ -526,6 +636,34 @@
           "paragraph": true,
           "editorGroup": "footer-prose-0",
           "editorOrder": 30017
+        },
+        {
+          "id": "footer-rich-1",
+          "type": "richtext",
+          "label": "Footer content",
+          "section": "Footer navigation",
+          "value": null,
+          "template": "<cms-text data-cms=\"footer-text-10\">Let’s talk</cms-text>",
+          "legacyIds": [
+            "footer-text-10"
+          ],
+          "paragraph": true,
+          "editorGroup": "footer-prose-1",
+          "editorOrder": 10024
+        },
+        {
+          "id": "footer-rich-2",
+          "type": "richtext",
+          "label": "Footer content",
+          "section": "Footer navigation",
+          "value": null,
+          "template": "<cms-text data-cms=\"footer-text-13\">Independent buying advice in Hertfordshire, west Essex and South Cambridgeshire.</cms-text>",
+          "legacyIds": [
+            "footer-text-13"
+          ],
+          "paragraph": true,
+          "editorGroup": "footer-prose-2",
+          "editorOrder": 10031
         },
         {
           "id": "footer-prose-0",
@@ -546,6 +684,44 @@
             "footer-text-9"
           ],
           "editorOrder": 30016
+        },
+        {
+          "id": "footer-prose-1",
+          "type": "prose",
+          "label": "Footer content",
+          "section": "Footer navigation",
+          "value": null,
+          "blocks": [
+            {
+              "id": "footer-rich-1",
+              "attributes": {
+                "class": "footer-label"
+              }
+            }
+          ],
+          "legacyIds": [
+            "footer-text-10"
+          ],
+          "editorOrder": 10023
+        },
+        {
+          "id": "footer-prose-2",
+          "type": "prose",
+          "label": "Footer content",
+          "section": "Footer navigation",
+          "value": null,
+          "blocks": [
+            {
+              "id": "footer-rich-2",
+              "attributes": {
+                "class": "footer-summary"
+              }
+            }
+          ],
+          "legacyIds": [
+            "footer-text-13"
+          ],
+          "editorOrder": 10030
         }
       ]
     },
@@ -8245,16 +8421,17 @@
           "value": "★★★★★",
           "editorGroup": "about-me-rich-21",
           "hiddenFromEditor": true,
-          "editorOrder": 10014
+          "editorOrder": 19000
         },
         {
           "id": "about-me-text-28",
           "type": "text",
-          "label": "Introduction",
+          "label": "Profile content",
           "section": "Banner",
           "value": " 5.0 on Google",
           "editorGroup": "about-me-rich-21",
-          "editorOrder": 10015
+          "hiddenFromEditor": true,
+          "editorOrder": 19000
         },
         {
           "id": "about-me-text-29",
@@ -8262,7 +8439,7 @@
           "label": "Years of local knowledge",
           "section": "Banner",
           "value": "40+",
-          "editorOrder": 10017
+          "editorOrder": 10013
         },
         {
           "id": "about-me-text-30",
@@ -8270,7 +8447,7 @@
           "label": "Local knowledge description",
           "section": "Banner",
           "value": "years living in Hertfordshire",
-          "editorOrder": 10018
+          "editorOrder": 10014
         },
         {
           "id": "about-me-text-31",
@@ -8279,7 +8456,7 @@
           "section": "Emma in brief",
           "value": "40+ yrs",
           "editorGroup": "about-me-repeater-0",
-          "editorOrder": 20020
+          "editorOrder": 20016
         },
         {
           "id": "about-me-text-32",
@@ -8288,7 +8465,7 @@
           "section": "Emma in brief",
           "value": "Hertfordshire has been my home",
           "editorGroup": "about-me-repeater-0",
-          "editorOrder": 20021
+          "editorOrder": 20017
         },
         {
           "id": "about-me-text-33",
@@ -8297,7 +8474,7 @@
           "section": "Emma in brief",
           "value": "UCL",
           "editorGroup": "about-me-repeater-0",
-          "editorOrder": 20022
+          "editorOrder": 20018
         },
         {
           "id": "about-me-text-34",
@@ -8306,7 +8483,7 @@
           "section": "Emma in brief",
           "value": "Studied law",
           "editorGroup": "about-me-repeater-0",
-          "editorOrder": 20023
+          "editorOrder": 20019
         },
         {
           "id": "about-me-text-35",
@@ -8315,7 +8492,7 @@
           "section": "Emma in brief",
           "value": "Big Five",
           "editorGroup": "about-me-repeater-0",
-          "editorOrder": 20024
+          "editorOrder": 20020
         },
         {
           "id": "about-me-text-36",
@@ -8324,7 +8501,7 @@
           "section": "Emma in brief",
           "value": "Qualified chartered accountant",
           "editorGroup": "about-me-repeater-0",
-          "editorOrder": 20025
+          "editorOrder": 20021
         },
         {
           "id": "about-me-text-37",
@@ -8333,7 +8510,7 @@
           "section": "Emma in brief",
           "value": "10 yrs",
           "editorGroup": "about-me-repeater-0",
-          "editorOrder": 20026
+          "editorOrder": 20022
         },
         {
           "id": "about-me-text-38",
@@ -8342,7 +8519,7 @@
           "section": "Emma in brief",
           "value": "In investment banking in the City",
           "editorGroup": "about-me-repeater-0",
-          "editorOrder": 20027
+          "editorOrder": 20023
         },
         {
           "id": "about-me-text-39",
@@ -8351,7 +8528,7 @@
           "section": "What I bring",
           "value": "What I bring",
           "editorGroup": "about-me-rich-22",
-          "editorOrder": 30029
+          "editorOrder": 30025
         },
         {
           "id": "about-me-text-40",
@@ -8360,7 +8537,7 @@
           "section": "What I bring",
           "value": "Finding a home is personal. So is the way I work.",
           "editorGroup": "about-me-rich-23",
-          "editorOrder": 30031
+          "editorOrder": 30027
         },
         {
           "id": "about-me-text-41",
@@ -8369,7 +8546,7 @@
           "section": "What I bring",
           "value": "A home is more than its particulars. It is the place you come back to, the life around it and the feeling that it is right for you.",
           "editorGroup": "about-me-rich-24",
-          "editorOrder": 30034
+          "editorOrder": 30030
         },
         {
           "id": "about-me-text-42",
@@ -8377,7 +8554,7 @@
           "label": "Button Text",
           "section": "What I bring",
           "value": "Explore my service",
-          "editorOrder": 30036
+          "editorOrder": 30032
         },
         {
           "id": "about-me-text-43",
@@ -8386,7 +8563,7 @@
           "section": "What I bring",
           "value": "Independent",
           "editorGroup": "about-me-principles",
-          "editorOrder": 30039
+          "editorOrder": 30035
         },
         {
           "id": "about-me-text-44",
@@ -8395,7 +8572,7 @@
           "section": "What I bring",
           "value": "I work for you, the buyer. My role is to be on your side and offer an independent view.",
           "editorGroup": "about-me-principles",
-          "editorOrder": 30042
+          "editorOrder": 30038
         },
         {
           "id": "about-me-text-45",
@@ -8404,7 +8581,7 @@
           "section": "What I bring",
           "value": "Personal",
           "editorGroup": "about-me-principles",
-          "editorOrder": 30044
+          "editorOrder": 30040
         },
         {
           "id": "about-me-text-46",
@@ -8413,7 +8590,7 @@
           "section": "What I bring",
           "value": "I take on a small number of searches, and you work directly with me throughout.",
           "editorGroup": "about-me-principles",
-          "editorOrder": 30047
+          "editorOrder": 30043
         },
         {
           "id": "about-me-text-47",
@@ -8422,7 +8599,7 @@
           "section": "What I bring",
           "value": "Considered",
           "editorGroup": "about-me-principles",
-          "editorOrder": 30049
+          "editorOrder": 30045
         },
         {
           "id": "about-me-text-48",
@@ -8431,7 +8608,7 @@
           "section": "What I bring",
           "value": "Careful research, attention to detail and a clear head when it comes to negotiating a purchase.",
           "editorGroup": "about-me-principles",
-          "editorOrder": 30052
+          "editorOrder": 30048
         },
         {
           "id": "about-me-text-49",
@@ -8440,7 +8617,7 @@
           "section": "What I bring",
           "value": "Local",
           "editorGroup": "about-me-principles",
-          "editorOrder": 30054
+          "editorOrder": 30050
         },
         {
           "id": "about-me-text-50",
@@ -8449,7 +8626,7 @@
           "section": "What I bring",
           "value": "I know how much the feel of a place can change from one village to the next.",
           "editorGroup": "about-me-principles",
-          "editorOrder": 30057
+          "editorOrder": 30053
         },
         {
           "id": "about-me-text-51",
@@ -8458,7 +8635,7 @@
           "section": "What I bring",
           "value": "With you to the end",
           "editorGroup": "about-me-principles",
-          "editorOrder": 30060
+          "editorOrder": 30056
         },
         {
           "id": "about-me-text-52",
@@ -8467,7 +8644,7 @@
           "section": "What I bring",
           "value": "From understanding your brief to keeping a purchase moving, I stay involved throughout, and I’ll tell you when a property is worth pursuing, or when it is time to walk away.",
           "editorGroup": "about-me-principles",
-          "editorOrder": 30063
+          "editorOrder": 30059
         },
         {
           "id": "about-me-text-53",
@@ -8476,7 +8653,7 @@
           "section": "Client reviews",
           "value": "Kind words from my clients",
           "editorGroup": "about-me-rich-35",
-          "editorOrder": 40065
+          "editorOrder": 40061
         },
         {
           "id": "about-me-text-54",
@@ -8485,7 +8662,7 @@
           "section": "Client reviews",
           "value": "In their words.",
           "editorGroup": "about-me-rich-36",
-          "editorOrder": 40067
+          "editorOrder": 40063
         },
         {
           "id": "about-me-text-55",
@@ -8495,7 +8672,7 @@
           "value": "★★★★★",
           "hiddenFromEditor": true,
           "editorGroup": "about-me-reviews",
-          "editorOrder": 40069
+          "editorOrder": 40065
         },
         {
           "id": "about-me-text-56",
@@ -8504,7 +8681,7 @@
           "section": "Client reviews",
           "value": "“Emma is quite simply exceptional at what she does.”",
           "editorGroup": "about-me-reviews",
-          "editorOrder": 40071
+          "editorOrder": 40067
         },
         {
           "id": "about-me-text-57",
@@ -8513,7 +8690,7 @@
           "section": "Client reviews",
           "value": "Mark Sheldon",
           "editorGroup": "about-me-reviews",
-          "editorOrder": 40072
+          "editorOrder": 40068
         },
         {
           "id": "about-me-text-58",
@@ -8523,7 +8700,7 @@
           "value": "★★★★★",
           "hiddenFromEditor": true,
           "editorGroup": "about-me-reviews",
-          "editorOrder": 40073
+          "editorOrder": 40069
         },
         {
           "id": "about-me-text-59",
@@ -8532,7 +8709,7 @@
           "section": "Client reviews",
           "value": "“Emma has been brilliant to have in our corner across two properties now.”",
           "editorGroup": "about-me-reviews",
-          "editorOrder": 40075
+          "editorOrder": 40071
         },
         {
           "id": "about-me-text-60",
@@ -8541,7 +8718,7 @@
           "section": "Client reviews",
           "value": "Oriel Gordon",
           "editorGroup": "about-me-reviews",
-          "editorOrder": 40076
+          "editorOrder": 40072
         },
         {
           "id": "about-me-text-61",
@@ -8551,7 +8728,7 @@
           "value": "★★★★★",
           "hiddenFromEditor": true,
           "editorGroup": "about-me-reviews",
-          "editorOrder": 40077
+          "editorOrder": 40073
         },
         {
           "id": "about-me-text-62",
@@ -8560,7 +8737,7 @@
           "section": "Client reviews",
           "value": "“Working with Emma was a great experience from start to finish.”",
           "editorGroup": "about-me-reviews",
-          "editorOrder": 40079
+          "editorOrder": 40075
         },
         {
           "id": "about-me-text-63",
@@ -8569,7 +8746,7 @@
           "section": "Client reviews",
           "value": "Andy Clark",
           "editorGroup": "about-me-reviews",
-          "editorOrder": 40080
+          "editorOrder": 40076
         },
         {
           "id": "about-me-text-64",
@@ -8579,7 +8756,7 @@
           "value": "★★★★★",
           "hiddenFromEditor": true,
           "editorGroup": "about-me-reviews",
-          "editorOrder": 40081
+          "editorOrder": 40077
         },
         {
           "id": "about-me-text-65",
@@ -8588,7 +8765,7 @@
           "section": "Client reviews",
           "value": "“Emma knew what we needed before even we did and we are so grateful.”",
           "editorGroup": "about-me-reviews",
-          "editorOrder": 40083
+          "editorOrder": 40079
         },
         {
           "id": "about-me-text-66",
@@ -8597,7 +8774,7 @@
           "section": "Client reviews",
           "value": "Anna Touschek",
           "editorGroup": "about-me-reviews",
-          "editorOrder": 40084
+          "editorOrder": 40080
         },
         {
           "id": "about-me-text-67",
@@ -8607,7 +8784,7 @@
           "value": "★★★★★",
           "hiddenFromEditor": true,
           "editorGroup": "about-me-reviews",
-          "editorOrder": 40085
+          "editorOrder": 40081
         },
         {
           "id": "about-me-text-68",
@@ -8616,7 +8793,7 @@
           "section": "Client reviews",
           "value": "“We would never even have thought to view our new house without Emma's guidance.”",
           "editorGroup": "about-me-reviews",
-          "editorOrder": 40087
+          "editorOrder": 40083
         },
         {
           "id": "about-me-text-69",
@@ -8625,7 +8802,7 @@
           "section": "Client reviews",
           "value": "Nick Daly",
           "editorGroup": "about-me-reviews",
-          "editorOrder": 40088
+          "editorOrder": 40084
         },
         {
           "id": "about-me-text-70",
@@ -8634,7 +8811,7 @@
           "section": "Working with me",
           "value": "Working with me",
           "editorGroup": "about-me-rich-42",
-          "editorOrder": 50090
+          "editorOrder": 50086
         },
         {
           "id": "about-me-text-71",
@@ -8643,7 +8820,7 @@
           "section": "Working with me",
           "value": "A few things you may be wondering.",
           "editorGroup": "about-me-rich-43",
-          "editorOrder": 50092
+          "editorOrder": 50088
         },
         {
           "id": "about-me-text-72",
@@ -8652,7 +8829,7 @@
           "section": "Working with me",
           "value": "And if you would rather talk it through, I’m always happy to hear about your plans.",
           "editorGroup": "about-me-rich-44",
-          "editorOrder": 50095
+          "editorOrder": 50091
         },
         {
           "id": "about-me-text-73",
@@ -8661,7 +8838,7 @@
           "section": "Working with me",
           "value": "Will I work with you directly?",
           "editorGroup": "about-me-repeater-1",
-          "editorOrder": 50097
+          "editorOrder": 50093
         },
         {
           "id": "about-me-text-74",
@@ -8670,7 +8847,7 @@
           "section": "Working with me",
           "value": "Yes. My business is personal: you work directly with me throughout the search. I take on a small number of clients and avoid searches that would put my clients in direct competition with each other.",
           "editorGroup": "about-me-repeater-1",
-          "editorOrder": 50100
+          "editorOrder": 50096
         },
         {
           "id": "about-me-text-75",
@@ -8679,7 +8856,7 @@
           "section": "Working with me",
           "value": "Can you help if I don’t know the area?",
           "editorGroup": "about-me-repeater-1",
-          "editorOrder": 50101
+          "editorOrder": 50097
         },
         {
           "id": "about-me-text-76",
@@ -8688,7 +8865,7 @@
           "section": "Working with me",
           "value": "Yes. We can start with what matters to you rather than a postcode. I help you focus your search across Hertfordshire, west Essex and South Cambridgeshire, considering how each location could work for your life.",
           "editorGroup": "about-me-repeater-1",
-          "editorOrder": 50104
+          "editorOrder": 50100
         },
         {
           "id": "about-me-text-77",
@@ -8697,7 +8874,7 @@
           "section": "Working with me",
           "value": "What does a buying agent do?",
           "editorGroup": "about-me-repeater-1",
-          "editorOrder": 50105
+          "editorOrder": 50101
         },
         {
           "id": "about-me-text-78",
@@ -8706,7 +8883,7 @@
           "section": "Working with me",
           "value": "I represent you, the buyer. I help define your brief, find and assess suitable homes, negotiate a purchase and support you through to completion. The selling agent represents the seller; I am there to look after your interests.",
           "editorGroup": "about-me-repeater-1",
-          "editorOrder": 50108
+          "editorOrder": 50104
         },
         {
           "id": "about-me-text-79",
@@ -8715,7 +8892,7 @@
           "section": "Working with me",
           "value": "How do I get started?",
           "editorGroup": "about-me-repeater-1",
-          "editorOrder": 50109
+          "editorOrder": 50105
         },
         {
           "id": "about-me-text-80",
@@ -8724,7 +8901,7 @@
           "section": "Working with me",
           "value": "Call or email me and tell me a little about your plans. We can discuss where you are looking, your timing and the support you need. I will explain my service and agree the fee arrangement with you before any work begins.",
           "editorGroup": "about-me-repeater-1",
-          "editorOrder": 50112
+          "editorOrder": 50108
         },
         {
           "id": "about-me-text-81",
@@ -8733,7 +8910,7 @@
           "section": "Contact CTA",
           "value": "Let’s talk about your next home.",
           "editorGroup": "about-me-rich-49",
-          "editorOrder": 60115
+          "editorOrder": 60111
         },
         {
           "id": "about-me-text-82",
@@ -8742,7 +8919,7 @@
           "section": "Contact CTA",
           "value": "Tell me what you are looking for, and I’ll explain how I can help.",
           "editorGroup": "about-me-rich-50",
-          "editorOrder": 60118
+          "editorOrder": 60114
         },
         {
           "id": "about-me-text-83",
@@ -8750,7 +8927,7 @@
           "label": "Phone number",
           "section": "Contact CTA",
           "value": "07702 630983",
-          "editorOrder": 60120
+          "editorOrder": 60116
         },
         {
           "id": "about-me-text-84",
@@ -8758,7 +8935,7 @@
           "label": "Email address",
           "section": "Contact CTA",
           "value": "info@emmasiddons.com",
-          "editorOrder": 60122
+          "editorOrder": 60118
         },
         {
           "id": "about-me-image-0",
@@ -8790,10 +8967,10 @@
           "label": "Banner image",
           "section": "Banner",
           "value": {
-            "src": "/images/about-brief-0.webp",
-            "alt": "Emma Siddons outdoors in Hertfordshire"
+            "src": "/images/chp-7247-emma-and-dog.webp",
+            "alt": "Emma Siddons with her dog in Hertfordshire"
           },
-          "editorOrder": 10016
+          "editorOrder": 10012
         },
         {
           "id": "about-me-image-3",
@@ -8801,11 +8978,11 @@
           "label": "Section image",
           "section": "What I bring",
           "value": {
-            "src": "/images/about-brief-1.webp",
-            "alt": "Emma with her dog in the Hertfordshire countryside"
+            "src": "/images/chp-7186-emma-portrait.webp",
+            "alt": "Emma Siddons outdoors among the trees"
           },
           "editorGroup": "about-me-principles",
-          "editorOrder": 30058
+          "editorOrder": 30054
         },
         {
           "id": "about-me-image-4",
@@ -8816,7 +8993,7 @@
             "src": "/images/about-brief-2.webp",
             "alt": ""
           },
-          "editorOrder": 60113
+          "editorOrder": 60109
         },
         {
           "id": "about-me-link-0",
@@ -8897,7 +9074,7 @@
           "label": "Button URL",
           "section": "What I bring",
           "value": "/how-i-can-help-you/",
-          "editorOrder": 30035
+          "editorOrder": 30031
         },
         {
           "id": "about-me-link-7",
@@ -8908,7 +9085,7 @@
           "label": "Button URL",
           "section": "Contact CTA",
           "value": "tel:+447702630983",
-          "editorOrder": 60119
+          "editorOrder": 60115
         },
         {
           "id": "about-me-link-8",
@@ -8919,7 +9096,7 @@
           "label": "Button URL",
           "section": "Contact CTA",
           "value": "mailto:info@emmasiddons.com",
-          "editorOrder": 60121
+          "editorOrder": 60117
         },
         {
           "id": "about-me-rich-0",
@@ -9225,7 +9402,7 @@
         {
           "id": "about-me-rich-21",
           "type": "richtext",
-          "label": "Introduction",
+          "label": "Profile content",
           "section": "Banner",
           "value": null,
           "template": "<span class=\"stars\" aria-hidden=\"true\"><cms-text data-cms=\"about-me-text-27\">★★★★★</cms-text></span><cms-text data-cms=\"about-me-text-28\"> 5.0 on Google</cms-text>",
@@ -9235,7 +9412,8 @@
           ],
           "paragraph": true,
           "editorGroup": "about-me-prose-6",
-          "editorOrder": 10013
+          "hiddenFromEditor": true,
+          "editorOrder": 19000
         },
         {
           "id": "about-me-rich-22",
@@ -9248,7 +9426,7 @@
             "about-me-text-39"
           ],
           "paragraph": false,
-          "editorOrder": 30028
+          "editorOrder": 30024
         },
         {
           "id": "about-me-rich-23",
@@ -9261,7 +9439,7 @@
             "about-me-text-40"
           ],
           "paragraph": false,
-          "editorOrder": 30030
+          "editorOrder": 30026
         },
         {
           "id": "about-me-rich-24",
@@ -9275,7 +9453,7 @@
           ],
           "paragraph": true,
           "editorGroup": "about-me-prose-7",
-          "editorOrder": 30033
+          "editorOrder": 30029
         },
         {
           "id": "about-me-rich-25",
@@ -9289,7 +9467,7 @@
           ],
           "paragraph": false,
           "editorGroup": "about-me-principles",
-          "editorOrder": 30038
+          "editorOrder": 30034
         },
         {
           "id": "about-me-rich-26",
@@ -9303,7 +9481,7 @@
           ],
           "paragraph": true,
           "editorGroup": "about-me-principles",
-          "editorOrder": 30041
+          "editorOrder": 30037
         },
         {
           "id": "about-me-rich-27",
@@ -9317,7 +9495,7 @@
           ],
           "paragraph": false,
           "editorGroup": "about-me-principles",
-          "editorOrder": 30043
+          "editorOrder": 30039
         },
         {
           "id": "about-me-rich-28",
@@ -9331,7 +9509,7 @@
           ],
           "paragraph": true,
           "editorGroup": "about-me-principles",
-          "editorOrder": 30046
+          "editorOrder": 30042
         },
         {
           "id": "about-me-rich-29",
@@ -9345,7 +9523,7 @@
           ],
           "paragraph": false,
           "editorGroup": "about-me-principles",
-          "editorOrder": 30048
+          "editorOrder": 30044
         },
         {
           "id": "about-me-rich-30",
@@ -9359,7 +9537,7 @@
           ],
           "paragraph": true,
           "editorGroup": "about-me-principles",
-          "editorOrder": 30051
+          "editorOrder": 30047
         },
         {
           "id": "about-me-rich-31",
@@ -9373,7 +9551,7 @@
           ],
           "paragraph": false,
           "editorGroup": "about-me-principles",
-          "editorOrder": 30053
+          "editorOrder": 30049
         },
         {
           "id": "about-me-rich-32",
@@ -9387,7 +9565,7 @@
           ],
           "paragraph": true,
           "editorGroup": "about-me-principles",
-          "editorOrder": 30056
+          "editorOrder": 30052
         },
         {
           "id": "about-me-rich-33",
@@ -9401,7 +9579,7 @@
           ],
           "paragraph": false,
           "editorGroup": "about-me-principles",
-          "editorOrder": 30059
+          "editorOrder": 30055
         },
         {
           "id": "about-me-rich-34",
@@ -9415,7 +9593,7 @@
           ],
           "paragraph": true,
           "editorGroup": "about-me-principles",
-          "editorOrder": 30062
+          "editorOrder": 30058
         },
         {
           "id": "about-me-rich-35",
@@ -9428,7 +9606,7 @@
             "about-me-text-53"
           ],
           "paragraph": false,
-          "editorOrder": 40064
+          "editorOrder": 40060
         },
         {
           "id": "about-me-rich-36",
@@ -9441,7 +9619,7 @@
             "about-me-text-54"
           ],
           "paragraph": false,
-          "editorOrder": 40066
+          "editorOrder": 40062
         },
         {
           "id": "about-me-rich-37",
@@ -9455,7 +9633,7 @@
           ],
           "paragraph": false,
           "editorGroup": "about-me-reviews",
-          "editorOrder": 40070
+          "editorOrder": 40066
         },
         {
           "id": "about-me-rich-38",
@@ -9469,7 +9647,7 @@
           ],
           "paragraph": false,
           "editorGroup": "about-me-reviews",
-          "editorOrder": 40074
+          "editorOrder": 40070
         },
         {
           "id": "about-me-rich-39",
@@ -9483,7 +9661,7 @@
           ],
           "paragraph": false,
           "editorGroup": "about-me-reviews",
-          "editorOrder": 40078
+          "editorOrder": 40074
         },
         {
           "id": "about-me-rich-40",
@@ -9497,7 +9675,7 @@
           ],
           "paragraph": false,
           "editorGroup": "about-me-reviews",
-          "editorOrder": 40082
+          "editorOrder": 40078
         },
         {
           "id": "about-me-rich-41",
@@ -9511,7 +9689,7 @@
           ],
           "paragraph": false,
           "editorGroup": "about-me-reviews",
-          "editorOrder": 40086
+          "editorOrder": 40082
         },
         {
           "id": "about-me-rich-42",
@@ -9524,7 +9702,7 @@
             "about-me-text-70"
           ],
           "paragraph": false,
-          "editorOrder": 50089
+          "editorOrder": 50085
         },
         {
           "id": "about-me-rich-43",
@@ -9537,7 +9715,7 @@
             "about-me-text-71"
           ],
           "paragraph": false,
-          "editorOrder": 50091
+          "editorOrder": 50087
         },
         {
           "id": "about-me-rich-44",
@@ -9551,7 +9729,7 @@
           ],
           "paragraph": true,
           "editorGroup": "about-me-prose-13",
-          "editorOrder": 50094
+          "editorOrder": 50090
         },
         {
           "id": "about-me-rich-45",
@@ -9565,7 +9743,7 @@
           ],
           "paragraph": true,
           "editorGroup": "about-me-repeater-1",
-          "editorOrder": 50099
+          "editorOrder": 50095
         },
         {
           "id": "about-me-rich-46",
@@ -9579,7 +9757,7 @@
           ],
           "paragraph": true,
           "editorGroup": "about-me-repeater-1",
-          "editorOrder": 50103
+          "editorOrder": 50099
         },
         {
           "id": "about-me-rich-47",
@@ -9593,7 +9771,7 @@
           ],
           "paragraph": true,
           "editorGroup": "about-me-repeater-1",
-          "editorOrder": 50107
+          "editorOrder": 50103
         },
         {
           "id": "about-me-rich-48",
@@ -9607,7 +9785,7 @@
           ],
           "paragraph": true,
           "editorGroup": "about-me-repeater-1",
-          "editorOrder": 50111
+          "editorOrder": 50107
         },
         {
           "id": "about-me-rich-49",
@@ -9620,7 +9798,7 @@
             "about-me-text-81"
           ],
           "paragraph": false,
-          "editorOrder": 60114
+          "editorOrder": 60110
         },
         {
           "id": "about-me-rich-50",
@@ -9634,7 +9812,7 @@
           ],
           "paragraph": true,
           "editorGroup": "about-me-prose-18",
-          "editorOrder": 60117
+          "editorOrder": 60113
         },
         {
           "id": "about-me-prose-0",
@@ -9768,14 +9946,15 @@
         {
           "id": "about-me-prose-6",
           "type": "prose",
-          "label": "Review rating",
+          "label": "Profile content",
           "section": "Banner",
           "value": null,
           "blocks": [
             {
               "id": "about-me-rich-21",
               "attributes": {
-                "class": "trust"
+                "class": "trust",
+                "data-retired": ""
               }
             }
           ],
@@ -9783,7 +9962,8 @@
             "about-me-text-27",
             "about-me-text-28"
           ],
-          "editorOrder": 10012
+          "hiddenFromEditor": true,
+          "editorOrder": 19000
         },
         {
           "id": "about-me-prose-7",
@@ -9800,7 +9980,7 @@
           "legacyIds": [
             "about-me-text-41"
           ],
-          "editorOrder": 30032
+          "editorOrder": 30028
         },
         {
           "id": "about-me-prose-8",
@@ -9818,7 +9998,7 @@
             "about-me-text-44"
           ],
           "editorGroup": "about-me-principles",
-          "editorOrder": 30040
+          "editorOrder": 30036
         },
         {
           "id": "about-me-prose-9",
@@ -9836,7 +10016,7 @@
             "about-me-text-46"
           ],
           "editorGroup": "about-me-principles",
-          "editorOrder": 30045
+          "editorOrder": 30041
         },
         {
           "id": "about-me-prose-10",
@@ -9854,7 +10034,7 @@
             "about-me-text-48"
           ],
           "editorGroup": "about-me-principles",
-          "editorOrder": 30050
+          "editorOrder": 30046
         },
         {
           "id": "about-me-prose-11",
@@ -9872,7 +10052,7 @@
             "about-me-text-50"
           ],
           "editorGroup": "about-me-principles",
-          "editorOrder": 30055
+          "editorOrder": 30051
         },
         {
           "id": "about-me-prose-12",
@@ -9890,7 +10070,7 @@
             "about-me-text-52"
           ],
           "editorGroup": "about-me-principles",
-          "editorOrder": 30061
+          "editorOrder": 30057
         },
         {
           "id": "about-me-prose-13",
@@ -9907,7 +10087,7 @@
           "legacyIds": [
             "about-me-text-72"
           ],
-          "editorOrder": 50093
+          "editorOrder": 50089
         },
         {
           "id": "about-me-prose-14",
@@ -9925,7 +10105,7 @@
             "about-me-text-74"
           ],
           "editorGroup": "about-me-repeater-1",
-          "editorOrder": 50098
+          "editorOrder": 50094
         },
         {
           "id": "about-me-prose-15",
@@ -9943,7 +10123,7 @@
             "about-me-text-76"
           ],
           "editorGroup": "about-me-repeater-1",
-          "editorOrder": 50102
+          "editorOrder": 50098
         },
         {
           "id": "about-me-prose-16",
@@ -9961,7 +10141,7 @@
             "about-me-text-78"
           ],
           "editorGroup": "about-me-repeater-1",
-          "editorOrder": 50106
+          "editorOrder": 50102
         },
         {
           "id": "about-me-prose-17",
@@ -9979,7 +10159,7 @@
             "about-me-text-80"
           ],
           "editorGroup": "about-me-repeater-1",
-          "editorOrder": 50110
+          "editorOrder": 50106
         },
         {
           "id": "about-me-prose-18",
@@ -9996,7 +10176,7 @@
           "legacyIds": [
             "about-me-text-82"
           ],
-          "editorOrder": 60116
+          "editorOrder": 60112
         },
         {
           "id": "about-me-repeater-0",
@@ -10170,7 +10350,7 @@
             "about-me-text-37",
             "about-me-text-38"
           ],
-          "editorOrder": 20019
+          "editorOrder": 20015
         },
         {
           "id": "about-me-principles",
@@ -10552,7 +10732,7 @@
               "icon": null
             },
             {
-              "template": "<article class=\"principle principle--wide reveal\">\n          <img src=\"/images/about-brief-1.webp\" alt=\"Emma with her dog in the Hertfordshire countryside\" loading=\"lazy\" style=\"object-position:30% 50%\" width=\"1400\" height=\"934\" data-cms=\"about-me-image-3\">\n          <div>\n            <svg viewBox=\"0 0 48 48\" fill=\"none\" stroke=\"currentColor\" aria-hidden=\"true\"><path d=\"M8 24h28m-10-10 10 10-10 10\"></path><circle cx=\"40\" cy=\"24\" r=\"2\"></circle></svg>\n            <h3 data-cms-rich=\"about-me-rich-33\"><cms-text data-cms=\"about-me-text-51\">With you to the end</cms-text></h3>\n            <p data-cms-rich=\"about-me-rich-34\" data-cms-prose=\"about-me-prose-12\"><cms-text data-cms=\"about-me-text-52\">From understanding your brief to keeping a purchase moving, I stay involved throughout, and I’ll tell you when a property is worth pursuing, or when it is time to walk away.</cms-text></p>\n          </div>\n        </article>",
+              "template": "<article class=\"principle principle--wide reveal\">\n          <img src=\"/images/chp-7186-emma-portrait.webp\" alt=\"Emma Siddons outdoors among the trees\" loading=\"lazy\" style=\"object-position:52% 40%\" width=\"1400\" height=\"935\" data-cms=\"about-me-image-3\">\n          <div>\n            <svg viewBox=\"0 0 48 48\" fill=\"none\" stroke=\"currentColor\" aria-hidden=\"true\"><path d=\"M8 24h28m-10-10 10 10-10 10\"></path></svg>\n            <h3 data-cms-rich=\"about-me-rich-33\"><cms-text data-cms=\"about-me-text-51\">With you to the end</cms-text></h3>\n            <p data-cms-rich=\"about-me-rich-34\" data-cms-prose=\"about-me-prose-12\"><cms-text data-cms=\"about-me-text-52\">From understanding your brief to keeping a purchase moving, I stay involved throughout, and I’ll tell you when a property is worth pursuing, or when it is time to walk away.</cms-text></p>\n          </div>\n        </article>",
               "fields": [
                 {
                   "id": "about-me-image-3",
@@ -10560,8 +10740,8 @@
                   "label": "Image",
                   "section": "What I bring",
                   "value": {
-                    "src": "/images/about-brief-1.webp",
-                    "alt": "Emma with her dog in the Hertfordshire countryside"
+                    "src": "/images/chp-7186-emma-portrait.webp",
+                    "alt": "Emma Siddons outdoors among the trees"
                   }
                 },
                 {
@@ -10616,8 +10796,8 @@
                   "label": "What I bring image",
                   "section": "What I bring",
                   "value": {
-                    "src": "/images/about-brief-1.webp",
-                    "alt": "Emma with her dog in the Hertfordshire countryside"
+                    "src": "/images/chp-7186-emma-portrait.webp",
+                    "alt": "Emma Siddons outdoors among the trees"
                   }
                 },
                 {
@@ -10705,7 +10885,7 @@
             "about-me-text-51",
             "about-me-text-52"
           ],
-          "editorOrder": 30037
+          "editorOrder": 30033
         },
         {
           "id": "about-me-reviews",
@@ -11064,7 +11244,7 @@
             "about-me-text-68",
             "about-me-text-69"
           ],
-          "editorOrder": 40068
+          "editorOrder": 40064
         },
         {
           "id": "about-me-repeater-1",
@@ -11402,7 +11582,7 @@
             "about-me-text-79",
             "about-me-text-80"
           ],
-          "editorOrder": 50096
+          "editorOrder": 50092
         }
       ]
     },
@@ -16874,8 +17054,8 @@
           "label": "Banner image",
           "section": "Banner",
           "value": {
-            "src": "/images/help-situations-0.webp",
-            "alt": "Emma researching local information for a home search"
+            "src": "/images/help-hero-country-house-6bae513f.webp",
+            "alt": "An ivy-covered country house with a landscaped garden"
           },
           "editorOrder": 10012
         },
@@ -16885,8 +17065,8 @@
           "label": "Finding time image",
           "section": "Your situation",
           "value": {
-            "src": "/images/help-situations-1.webp",
-            "alt": "Emma outside a country house with her tablet"
+            "src": "/images/chp-6781-emma-viewing-home.webp",
+            "alt": "Emma Siddons looking at a home from the pavement"
           },
           "editorOrder": 20035
         },
@@ -25479,12 +25659,12 @@
       "name": "emma-countryside-960.webp"
     },
     {
-      "src": "/images/about-brief-0.webp",
-      "name": "about-brief-0.webp"
+      "src": "/images/chp-7247-emma-and-dog.webp",
+      "name": "chp-7247-emma-and-dog.webp"
     },
     {
-      "src": "/images/about-brief-1.webp",
-      "name": "about-brief-1.webp"
+      "src": "/images/chp-7186-emma-portrait.webp",
+      "name": "chp-7186-emma-portrait.webp"
     },
     {
       "src": "/images/about-brief-2.webp",
@@ -25527,12 +25707,12 @@
       "name": "emma-research-960.webp"
     },
     {
-      "src": "/images/help-situations-0.webp",
-      "name": "help-situations-0.webp"
+      "src": "/images/help-hero-country-house-6bae513f.webp",
+      "name": "help-hero-country-house-6bae513f.webp"
     },
     {
-      "src": "/images/help-situations-1.webp",
-      "name": "help-situations-1.webp"
+      "src": "/images/chp-6781-emma-viewing-home.webp",
+      "name": "chp-6781-emma-viewing-home.webp"
     },
     {
       "src": "/images/help-situations-2.webp",
