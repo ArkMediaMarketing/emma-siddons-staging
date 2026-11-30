@@ -1,8 +1,8 @@
-import {pairLinkFields} from './link-fields';
+import {pairLinkFields,cleanButtonText} from './link-fields';
 import {mountRepeater,destroyRepeaters} from './repeaters';
 import { Editor } from '@tiptap/core';
 import StarterKit from '@tiptap/starter-kit';
-interface ContentField { id: string; type: 'text'|'meta'|'image'|'link'|'richtext'|'prose'|'repeater'; label: string; section: string; hiddenFromEditor?:boolean; editorGroup?:string; legacyIds?:string[]; linkTextIds?:string[]; template?:string; blocks?:{id:string;attributes:Record<string,string>}[]; value: string | {src:string;alt:string} | null; }
+interface ContentField { id: string; type: 'text'|'meta'|'image'|'link'|'richtext'|'prose'|'repeater'; label: string; section: string; hiddenFromEditor?:boolean; editorOrder?:number; editorGroup?:string; legacyIds?:string[]; linkTextIds?:string[]; template?:string; blocks?:{id:string;attributes:Record<string,string>}[]; value: string | {src:string;alt:string} | null; }
 interface PageDocument { id:string; title:string; route:string; fields:ContentField[]; }
 interface PageState { document:PageDocument; values:Record<string, any>; published:Record<string, any>|null; revision:number; updatedAt:string|null; }
 interface PageSummary { id:string; title:string; revision:number; }
@@ -41,7 +41,7 @@ $('#signout').onclick=async()=>{try{await fetch('/auth/logout',{method:'POST'});
 
 let richEditors:Editor[]=[];
 function destroyRichEditors(){destroyRepeaters();for(const editor of richEditors)editor.destroy();richEditors=[];}
-function visibleFields():ContentField[]{const fields=current.document.fields;return pairLinkFields(fields.filter(f=>!f.editorGroup&&!f.hiddenFromEditor)).sort((a,b)=>fields.findIndex(f=>f.id===(a.legacyIds?.[0]||a.id))-fields.findIndex(f=>f.id===(b.legacyIds?.[0]||b.id)));}
+function visibleFields():ContentField[]{const fields=current.document.fields;return pairLinkFields(fields.filter(f=>!f.editorGroup&&!f.hiddenFromEditor)).sort((a,b)=>(a.editorOrder??fields.findIndex(f=>f.id===(a.legacyIds?.[0]||a.id)))-(b.editorOrder??fields.findIndex(f=>f.id===(b.legacyIds?.[0]||b.id))));}
 function richFieldMarkup(field:ContentField){return `<div class="field rich-field"><label id="${field.id}-label">${escape(field.label)}</label><div class="rich-toolbar" role="group" aria-label="${escape(field.label)} formatting">${[['bold','Bold','B'],['italic','Italic','I'],['underline','Underline','U'],['link','Add or edit link','Link'],['unlink','Remove link','Unlink'],['undo','Undo','Undo'],['redo','Redo','Redo']].map(([cmd,label,text])=>`<button type="button" data-rich="${field.id}" data-command="${cmd}" aria-label="${label}" ${['bold','italic','underline','link'].includes(cmd)?'aria-pressed="false"':''}>${text}</button>`).join('')}</div><div class="rich-editor" id="${field.id}" aria-labelledby="${field.id}-label"></div><small class="field-hint">Text flows naturally. Press Enter to start a new paragraph.</small></div>`;}
 function initialRichContent(field:ContentField):string{
  const saved=current.values[field.id];if(saved!==undefined&&saved!==null)return field.type==='prose'?saved:saved.replace(/<br\s*\/?>/gi,' ');
@@ -63,5 +63,5 @@ start();
 
 function linkFieldsMarkup(field:ContentField):string {
  const text=field.linkTextIds.map(id=>current.values[id]??current.document.fields.find(f=>f.id===id)?.value??'').join(' ').replace(/\s+/g,' ').trim();
- return `<div class="field link-fields"><label for="${field.id}-text">Button Text</label><input id="${field.id}-text" data-link-parts="${escape(JSON.stringify(field.linkTextIds))}" value="${escape(text)}"><label for="${field.id}">Button URL</label><input id="${field.id}" data-field="${field.id}" value="${escape(current.values[field.id]??field.value)}"></div>`;
+ return `<div class="field link-fields"><label for="${field.id}-text">Button Text</label><input id="${field.id}-text" data-link-parts="${escape(JSON.stringify(field.linkTextIds))}" value="${escape(cleanButtonText(text))}"><label for="${field.id}">Button URL</label><input id="${field.id}" data-field="${field.id}" value="${escape(current.values[field.id]??field.value)}"></div>`;
 }

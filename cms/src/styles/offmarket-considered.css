@@ -26,3 +26,124 @@
 .offmarket-questions .faq p{padding:0 26px 24px;margin:0;font-size:18px;line-height:1.65;color:#465050;max-width:none}
 @media(max-width:900px){.site-refined .offmarket-questions{column-gap:36px;padding-block:54px}.offmarket-questions .faq summary{font-size:20px}}
 @media(max-width:650px){.site-refined .offmarket-questions{grid-template-columns:1fr;padding-block:40px;gap:14px}.offmarket-questions__heading{grid-column:auto;grid-row:auto;margin-bottom:16px}.offmarket-questions .faq{grid-column:auto}.offmarket-questions .faq summary{padding:22px 62px 22px 20px;font-size:20px}.offmarket-questions .faq summary:after{right:16px;top:20px}.offmarket-questions .faq p{padding:0 20px 22px}}
+
+/* Equal gaps between the Off-market page sections. */
+body.site-refined .offmarket-page>section+section{margin-top:130px}
+body.site-refined .offmarket-page>.editorial{padding-block:0}
+
+/* Contact invitation matched to the About me CTA. */
+body.site-refined .offmarket-page>.offmarket-cta{width:var(--content-width);margin-inline:auto;padding:0 0 130px;background:transparent}
+body.site-refined .offmarket-cta__card{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:clamp(24px,4vw,56px);padding:clamp(30px,4vw,54px);background:#344d3d;color:#fff}
+body.site-refined .offmarket-cta__photo{grid-column:1;grid-row:1;display:block;width:132px;height:132px;border-radius:50%;object-fit:cover;object-position:46% 28%;border:3px solid #ffffff40}
+body.site-refined .offmarket-cta .contact__copy{grid-column:2;grid-row:1}
+body.site-refined .offmarket-cta h2{font:400 clamp(28px,2.6vw,40px)/1.12 Georgia,serif;letter-spacing:-.02em;color:#fff;margin:0 0 10px}
+body.site-refined .offmarket-cta p{font-size:18px;line-height:1.65;color:#dfe7dc;margin:0}
+body.site-refined .offmarket-cta .contact__links{grid-column:3;grid-row:1;display:grid;gap:12px}
+body.site-refined .offmarket-cta .contact__links a{display:inline-flex;justify-content:center;align-items:center;min-height:48px;padding:13px 28px;border:1px solid #fff;border-radius:2px;background:#fff;color:#344d3d;font-size:17px;line-height:1.3;text-decoration:none}
+body.site-refined .offmarket-cta .contact__links a+a{background:transparent;color:#fff;border-color:#ffffffb3}
+body.site-refined .offmarket-cta .contact__links a:hover{background:#e2e8e1;color:#344d3d}
+body.site-refined .offmarket-cta .contact__links svg{display:none}
+@media(max-width:1000px){body.site-refined .offmarket-cta__card{grid-template-columns:1fr;text-align:center;justify-items:center}body.site-refined .offmarket-cta__photo{grid-column:1;grid-row:1}body.site-refined .offmarket-cta .contact__copy{grid-column:1;grid-row:2}body.site-refined .offmarket-cta .contact__links{grid-column:1;grid-row:3}}
+@media(max-width:600px){body.site-refined .offmarket-cta__card{padding:30px 24px}body.site-refined .offmarket-cta .contact__links{width:100%;max-width:320px}body.site-refined .offmarket-cta .contact__links a{padding-inline:16px}}
+
+/* Tablet and mobile section spacing. */
+@media(max-width:1000px){
+body.site-refined .offmarket-page>section+section{margin-top:80px}
+body.site-refined .offmarket-page>.offmarket-cta{padding:0 0 80px}
+}
+
+/* Off-market banner: inset portrait and quiet green backdrop. */
+body.site-refined .offmarket-page .offmarket-hero{width:100%;max-width:none;margin:0;padding:26px max(var(--content-gutter),calc((100vw - 1440px)/2));background:#233f30;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:70px;align-items:center;color:#fff}
+body.site-refined .offmarket-hero .page-intro__copy{padding:24px 0;background:transparent;max-width:560px}
+body.site-refined .offmarket-hero .eyebrow{color:#fff;font-size:11px;letter-spacing:2px}
+body.site-refined .offmarket-hero .rule{background:#9cad98;margin:20px 0 28px}
+body.site-refined .offmarket-hero h1{color:#fff;font-size:clamp(38px,3.5vw,58px);line-height:1.08;margin:0 0 24px;max-width:540px}
+body.site-refined .offmarket-hero .page-intro__lead p{color:#f3f3ed;font-size:18px;line-height:1.5;margin:0 0 26px;max-width:510px}
+body.site-refined .offmarket-hero .page-intro__media{width:100%;height:auto;min-height:0;aspect-ratio:1.3;overflow:hidden;background:transparent}
+body.site-refined .offmarket-hero .page-intro__media img{width:100%;height:100%;object-fit:cover;object-position:50% 45%;transform:none;border-radius:0}
+body.site-refined .offmarket-hero .button{background:#fff;color:#233f30;border:1px solid #fff;padding:14px 20px;font-size:16px;text-decoration:none;min-height:48px;margin:0 14px 8px 0}
+body.site-refined .offmarket-hero .button svg{display:none}
+body.site-refined .offmarket-hero .button--outline{background:transparent;color:#fff;border-color:#bac8b8;margin-right:0}
+body.site-refined .offmarket-hero .button:hover{background:#edf1e7;color:#233f30}
+body.site-refined .offmarket-hero__secondary{display:inline-block}
+body.site-refined #how-it-works{scroll-margin-top:30px}
+@media(max-width:1000px){body.site-refined .offmarket-page .offmarket-hero{gap:32px}body.site-refined .offmarket-hero h1{font-size:42px}}
+@media(max-width:760px){body.site-refined .offmarket-page .offmarket-hero{grid-template-columns:1fr;gap:16px;padding-block:24px}body.site-refined .offmarket-hero .page-intro__copy{padding:12px 0}body.site-refined .offmarket-hero h1{font-size:38px}body.site-refined .offmarket-hero .page-intro__media{aspect-ratio:1.3}body.site-refined .offmarket-hero .button{font-size:15px;padding:13px 16px}}
+
+body.site-refined .offmarket-benefits{background:#f8f7f4;padding:34px 0}
+body.site-refined .offmarket-benefits__inner{width:var(--content-width);margin:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+body.site-refined .offmarket-benefits article{display:flex;gap:24px;padding:0 32px;align-items:flex-start}
+body.site-refined .offmarket-benefits article:first-child{padding-left:0}
+body.site-refined .offmarket-benefits article+article{border-left:1px solid #bfc6b4}
+body.site-refined .offmarket-benefits svg{flex:0 0 42px;width:42px;height:42px;color:#899674}
+body.site-refined .offmarket-benefits h2{font-size:22px;line-height:1.2;margin:0 0 8px;letter-spacing:0;color:#172431}
+body.site-refined .offmarket-benefits p{font-size:16px;line-height:1.45;margin:0;color:#455047}
+body.site-refined .offmarket-benefits+#how-it-works{margin-top:130px}
+@media(max-width:1000px){body.site-refined .offmarket-benefits+#how-it-works{margin-top:80px}body.site-refined .offmarket-benefits article{padding-inline:20px;gap:16px}body.site-refined .offmarket-benefits h2{font-size:20px}}
+@media(max-width:760px){body.site-refined .offmarket-benefits__inner{grid-template-columns:1fr;gap:24px}body.site-refined .offmarket-benefits article{padding:0}body.site-refined .offmarket-benefits article+article{border-left:0;border-top:1px solid #dce0d5;padding-top:24px}}
+
+body.site-refined .offmarket-process{width:var(--content-width);margin:130px auto 0}
+body.site-refined .offmarket-process__heading{display:grid;grid-template-columns:1.3fr 1fr;align-items:end;gap:70px;margin-bottom:40px}
+body.site-refined .offmarket-process__heading .eyebrow{margin:0;font-size:11px;letter-spacing:2px}
+body.site-refined .offmarket-process__heading .rule{margin:20px 0}
+body.site-refined .offmarket-process h2{font-size:clamp(32px,3vw,46px);line-height:1.15;margin:0}
+body.site-refined .offmarket-process__heading>p{margin:0;font-size:18px;line-height:1.5}
+body.site-refined .offmarket-process__panel{display:grid;grid-template-columns:1fr 1.12fr 1.03fr;background:#f8f7f4}
+body.site-refined .offmarket-process__copy,body.site-refined .offmarket-process__methods{padding:40px}
+body.site-refined .offmarket-process__copy h3{font-size:32px;line-height:1.15;margin:0 0 24px}
+body.site-refined .offmarket-process__copy p{font-size:18px;line-height:1.55;margin:0}
+body.site-refined .offmarket-process__panel>img{width:100%;height:100%;min-height:360px;object-fit:cover}
+body.site-refined .offmarket-process__methods>.eyebrow{font-size:10px;letter-spacing:1.6px;line-height:1.6;margin:0 0 20px}
+body.site-refined .offmarket-process__methods article{display:flex;gap:20px;padding:18px 0}
+body.site-refined .offmarket-process__methods article+article{border-top:1px solid #e0e2da}
+body.site-refined .offmarket-process__methods svg{width:30px;height:30px;flex:0 0 30px;color:#899674}
+body.site-refined .offmarket-process__methods h3{font-size:21px;line-height:1.2;margin:0 0 6px}
+body.site-refined .offmarket-process__methods article p{font-size:16px;line-height:1.4;margin:0}
+body.site-refined .offmarket-process+section{margin-top:130px}
+@media(max-width:1100px){body.site-refined .offmarket-process__copy,body.site-refined .offmarket-process__methods{padding:28px}body.site-refined .offmarket-process__copy h3{font-size:28px}}
+@media(max-width:1000px){body.site-refined .offmarket-process,body.site-refined .offmarket-process+section{margin-top:80px}body.site-refined .offmarket-process__heading{gap:32px}body.site-refined .offmarket-process__panel{grid-template-columns:1fr 1fr}body.site-refined .offmarket-process__methods{grid-column:1/-1}}
+@media(max-width:650px){body.site-refined .offmarket-process__heading,body.site-refined .offmarket-process__panel{grid-template-columns:1fr}body.site-refined .offmarket-process__heading{gap:24px;margin-bottom:28px}body.site-refined .offmarket-process__panel>img{min-height:0;height:280px}body.site-refined .offmarket-process__methods{grid-column:auto}}
+
+body.site-refined .offmarket-suitability{width:var(--content-width);margin:130px auto 0}
+body.site-refined .offmarket-suitability__heading{display:grid;grid-template-columns:1.3fr 1fr;align-items:end;gap:70px;margin-bottom:40px}
+body.site-refined .offmarket-suitability .eyebrow{font-size:11px;letter-spacing:2px;margin:0}
+body.site-refined .offmarket-suitability .rule{margin:20px 0}
+body.site-refined .offmarket-suitability h2{font-size:clamp(32px,3vw,46px);line-height:1.15;margin:0}
+body.site-refined .offmarket-suitability__heading>p{font-size:18px;line-height:1.5;margin:0}
+body.site-refined .offmarket-suitability__cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+body.site-refined .offmarket-suitability article{display:grid;grid-template-columns:36px minmax(0,1fr);align-content:start;gap:14px 20px;padding:30px;background:#faf9f6;border:1px solid #e2e2db}
+body.site-refined .offmarket-suitability svg{width:36px;height:36px;color:#899674}
+body.site-refined .offmarket-suitability h3{font-size:24px;line-height:1.2;margin:0;align-self:center}
+body.site-refined .offmarket-suitability article p{grid-column:1/-1;font-size:18px;line-height:1.5;margin:0}
+body.site-refined .offmarket-suitability+section{margin-top:130px}
+@media(max-width:1000px){body.site-refined .offmarket-suitability,body.site-refined .offmarket-suitability+section{margin-top:80px}body.site-refined .offmarket-suitability__heading{gap:32px}body.site-refined .offmarket-suitability article{padding:24px;gap:14px}body.site-refined .offmarket-suitability h3{font-size:21px}}
+@media(max-width:760px){body.site-refined .offmarket-suitability__heading,body.site-refined .offmarket-suitability__cards{grid-template-columns:1fr}body.site-refined .offmarket-suitability__heading{gap:24px;margin-bottom:28px}}
+
+body.site-refined .offmarket-suitability~.offmarket-questions{margin-top:130px}
+@media(max-width:1000px){body.site-refined .offmarket-suitability~.offmarket-questions{margin-top:80px}}
+
+/* Keep intermediate widths readable and narrow-screen controls consistent. */
+@media(max-width:900px){
+ body.site-refined .offmarket-process__heading,body.site-refined .offmarket-suitability__heading{grid-template-columns:minmax(0,1fr);gap:24px;align-items:start}
+ body.site-refined .offmarket-suitability__cards{grid-template-columns:minmax(0,1fr)}
+ body.site-refined .offmarket-benefits__inner{grid-template-columns:minmax(0,1fr);gap:24px}
+ body.site-refined .offmarket-benefits article{padding:0;min-width:0}
+ body.site-refined .offmarket-benefits article+article{border-left:0;border-top:1px solid #dce0d5;padding-top:24px}
+}
+@media(max-width:760px){
+ body.site-refined .offmarket-hero .page-intro__lead>.button,body.site-refined .offmarket-hero__secondary,body.site-refined .offmarket-hero__secondary .button{display:flex;width:100%;max-width:100%;justify-content:center;text-align:center;margin:0;white-space:normal;box-sizing:border-box}
+ body.site-refined .offmarket-hero__secondary{margin-top:12px}
+ body.site-refined .offmarket-hero .button{line-height:1.4}
+ body.site-refined .offmarket-process__panel{grid-template-columns:minmax(0,1fr)}
+ body.site-refined .offmarket-process__methods{grid-column:auto}
+ body.site-refined .offmarket-process__panel>img{height:auto;min-height:0;aspect-ratio:1.3}
+ body.site-refined .offmarket-process__methods article>div,body.site-refined .offmarket-benefits article>div{min-width:0}
+ body.site-refined .offmarket-cta .contact__links a{white-space:normal;overflow-wrap:anywhere;box-sizing:border-box;max-width:100%}
+}
+@media(max-width:380px){
+ body.site-refined .offmarket-process__copy,body.site-refined .offmarket-process__methods,body.site-refined .offmarket-suitability article{padding:22px}
+ body.site-refined .offmarket-process__methods article{gap:14px}
+ body.site-refined .offmarket-suitability article{grid-template-columns:30px minmax(0,1fr);gap:12px}
+ body.site-refined .offmarket-suitability svg{width:30px;height:30px}
+ body.site-refined .offmarket-cta__card{padding:28px 20px}
+}

@@ -38,7 +38,7 @@ export async function applyContent(rewriter:HTMLRewriter,fields:any[],data:Recor
   else rewriter.on(`[data-cms="${field.id}"]`,{element(el){
    if(field.type==='image'){el.setAttribute('src',value.src);el.setAttribute('alt',value.alt);if(value.src!==field.value.src){el.removeAttribute('srcset');el.removeAttribute('sizes');}}
    else if(field.type==='meta')el.setAttribute('content',value);
-   else el.setInnerContent(value);
+   else el.setInnerContent(field.decorativeArrow?String(value).replace(/\s*[→↗↓]\s*$/,''):value);
   }});
  }
 }

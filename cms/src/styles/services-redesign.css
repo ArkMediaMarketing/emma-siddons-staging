@@ -1,0 +1,106 @@
+/* Services & fees — editorial reference design. */
+body.site-refined .services-page{font-family:Georgia,"Times New Roman",serif;color:#172431;background:#fff}
+.services-redesign *{box-sizing:border-box}
+body.site-refined .services-wrap{width:var(--content-width);margin-inline:auto}
+body.site-refined .services-redesign h1,body.site-refined .services-redesign h2,body.site-refined .services-redesign h3{font-weight:400;line-height:1.12;letter-spacing:-.02em;margin:0}
+body.site-refined .services-redesign h2{font-size:clamp(30px,2.7vw,42px)}
+body.site-refined .services-redesign h3{font-size:24px}
+body.site-refined .services-redesign p{font-size:17px;line-height:1.55;margin:0}
+body.site-refined .services-redesign .eyebrow{font:11px/1.6 Arial,Helvetica,sans-serif;letter-spacing:2px;text-transform:uppercase;margin-bottom:12px}
+body.site-refined .services-redesign .rule{display:block;width:36px;height:1px;background:#8c9f91;margin:0 0 24px}
+body.site-refined .services-hero{display:grid;grid-template-columns:1.05fr 1fr;background:#2b4435;color:#fff;align-items:stretch}
+body.site-refined .services-hero__copy{padding:44px 60px 44px max(var(--content-gutter),calc((100vw - var(--content-width))/2));align-self:center}
+body.site-refined .services-hero h1{font-size:clamp(38px,3.7vw,58px);max-width:620px;margin-bottom:24px;color:#fff}
+body.site-refined .services-hero__copy>p:not(.eyebrow){font-size:18px;line-height:1.5;max-width:570px;color:#f2f3ed}
+body.site-refined .services-hero>img{display:block;width:100%;height:100%;min-height:440px;object-fit:cover;object-position:center 40%;max-height:620px}
+body.site-refined .services-actions{display:flex;flex-wrap:wrap;align-items:center;gap:24px;margin-top:26px}
+body.site-refined .service-button{display:inline-flex;align-items:center;justify-content:center;padding:13px 24px;min-height:46px;border:1px solid #344d3d;background:#344d3d;color:#fff;border-radius:2px;font-size:16px;line-height:1.35;text-decoration:none}
+body.site-refined .service-button--light{background:#fff;color:#344d3d;border-color:#fff}
+body.site-refined .service-button--outline{background:transparent;color:#fff;border-color:#a9b8a8}
+body.site-refined .service-button:hover{background:#e2e8e1;color:#344d3d}
+body.site-refined .service-text-link{display:inline-block;font-size:16px;line-height:1.4;color:#344d3d;text-decoration:none;border-bottom:1px solid #8c9f91;padding-bottom:4px}
+body.site-refined .service-text-link span{margin-left:8px}
+body.site-refined .services-hero .service-text-link{color:#fff}
+body.site-refined .services-benefits{background:#f8f7f4;padding-block:32px}
+body.site-refined .services-benefits ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+body.site-refined .services-benefits li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:20px}
+body.site-refined .services-benefits li+li{padding-left:28px;border-left:1px solid #dcded7}
+body.site-refined .services-benefits svg{width:30px;height:30px;color:#7b8c68}
+body.site-refined .services-benefits h3{font-size:24px;margin-bottom:10px}
+body.site-refined .services-benefits p{font-size:16px}
+body.site-refined .services-offer{padding-block:56px 0}
+body.site-refined .services-offer>h2{margin-bottom:30px}
+body.site-refined .services-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;list-style:none;padding:0;margin:0}
+body.site-refined .services-cards li{display:flex;flex-direction:column;background:#faf9f6;border:1px solid #e3e1d9;min-width:0}
+body.site-refined .services-cards img{display:block;width:100%;height:auto;aspect-ratio:1.45;object-fit:cover}
+body.site-refined .services-cards li>div{display:flex;flex-direction:column;align-items:flex-start;padding:24px;flex:1}
+body.site-refined .services-cards h3{font-size:26px;margin-bottom:16px}
+body.site-refined .services-cards p{font-size:16px;margin-bottom:24px}
+body.site-refined .services-cards a{margin-top:auto}
+body.site-refined .services-fees{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.8fr);gap:60px;padding-block:64px 36px;scroll-margin-top:30px}
+body.site-refined .services-fees h2{margin-bottom:20px}
+body.site-refined .services-fees ul{list-style:none;padding:0;margin:0;display:grid;gap:10px;align-content:start}
+body.site-refined .services-fees li{display:grid;grid-template-columns:32px minmax(120px,.8fr) minmax(0,1.8fr);gap:24px;align-items:center;background:#f8f7f4;border:1px solid #e6e3dc;padding:20px 24px}
+body.site-refined .services-fees svg{width:28px;height:28px;color:#7b8c68}
+body.site-refined .services-fees h3{font-size:23px}
+body.site-refined .services-fees li>p{font-size:16px;border-left:1px solid #94a184;padding-left:28px}
+body.site-refined .services-fit{display:grid;grid-template-columns:1fr 1fr 1fr;gap:48px;align-items:center;padding-block:32px;border-top:1px solid #e2e0d8}
+body.site-refined .services-fit>p:last-child{border-left:1px solid #dcded7;padding-left:40px}
+body.site-refined .services-quote{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:center;gap:44px;background:#f3f1eb;padding:28px 40px;margin-bottom:24px}
+body.site-refined .services-quote blockquote{position:relative;font:italic 23px/1.45 Georgia,serif;padding-left:64px;margin:0}
+body.site-refined .services-quote blockquote:before{content:"“";font:80px/1 Georgia,serif;color:#8c9a75;position:absolute;left:0;top:-12px}
+body.site-refined .services-quote>div{padding-left:40px;border-left:1px solid #8c9f91}
+body.site-refined .services-quote>div p{font:11px/1.6 Arial,Helvetica,sans-serif;letter-spacing:2px;text-transform:uppercase}
+body.site-refined .services-quote>div p+p{font-size:10px;margin-top:8px}
+body.site-refined .services-cta{text-align:center;background:#2b4435;color:#fff;padding:34px var(--content-gutter) 40px}
+body.site-refined .services-cta h2{color:#fff}
+body.site-refined .services-cta>p{margin-top:12px}
+body.site-refined .services-cta .services-actions{justify-content:center;margin-top:22px;gap:20px}
+@media(max-width:1100px){body.site-refined .services-hero__copy{padding-right:32px}body.site-refined .services-cards{grid-template-columns:repeat(2,minmax(0,1fr))}body.site-refined .services-fees{gap:32px;grid-template-columns:1fr 2fr}body.site-refined .services-fees li{gap:16px;padding:20px}body.site-refined .services-fees li>p{padding-left:18px}body.site-refined .services-fit{gap:28px}}
+@media(max-width:760px){body.site-refined .services-hero{grid-template-columns:1fr}body.site-refined .services-hero__copy{padding:36px var(--content-gutter)}body.site-refined .services-hero h1{font-size:40px}body.site-refined .services-hero>img{min-height:0;height:auto;aspect-ratio:1.3}body.site-refined .services-benefits ul{grid-template-columns:1fr;gap:24px}body.site-refined .services-benefits li+li{padding-left:0;border-left:0;border-top:1px solid #dcded7;padding-top:24px}body.site-refined .services-offer{padding-top:40px}body.site-refined .services-fees{grid-template-columns:1fr;padding-top:44px}body.site-refined .services-fees h2 br{display:none}body.site-refined .services-fit{grid-template-columns:1fr;gap:22px}body.site-refined .services-fit>p:last-child{border:0;padding:0}body.site-refined .services-quote{grid-template-columns:1fr;padding:24px;gap:20px}body.site-refined .services-quote>div{margin-left:40px;padding-left:20px}body.site-refined .services-quote blockquote{font-size:21px;padding-left:40px}}
+@media(max-width:480px){body.site-refined .services-cards{grid-template-columns:1fr}body.site-refined .services-cards img{aspect-ratio:1.6}body.site-refined .services-fees li{grid-template-columns:28px minmax(0,1fr);gap:12px}body.site-refined .services-fees li>p{grid-column:2;border-left:0;padding-left:0}body.site-refined .services-cta .services-actions{flex-direction:column}body.site-refined .services-cta .service-button{width:100%}}
+
+body.site-refined .services-hero__copy .eyebrow{color:#e2e8e1}
+
+/* Match the About me contact invitation. */
+body.site-refined .services-cta{width:var(--content-width);margin:64px auto 0;padding:0 0 clamp(60px,8vw,110px);background:transparent;text-align:left}
+body.site-refined .services-cta__card{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:clamp(24px,4vw,56px);padding:clamp(30px,4vw,54px);background:#344d3d;color:#fff}
+body.site-refined .services-cta__card>img{display:block;width:132px;height:132px;border-radius:50%;object-fit:cover;object-position:46% 28%;border:3px solid #ffffff40}
+body.site-refined .services-cta h2{font-size:clamp(28px,2.6vw,40px);margin:0 0 10px}
+body.site-refined .services-cta__card p{font-size:18px;line-height:1.65;margin:0;color:#dfe7dc}
+body.site-refined .services-cta .services-actions{display:grid;gap:12px;margin:0}
+body.site-refined .services-cta .service-button{min-height:48px;font-size:17px;padding:13px 28px}
+@media(max-width:1000px){body.site-refined .services-cta__card{grid-template-columns:1fr;text-align:center;justify-items:center}}
+@media(max-width:600px){body.site-refined .services-cta__card{padding:30px 24px}body.site-refined .services-cta .services-actions{width:100%;max-width:320px}body.site-refined .services-cta .service-button{padding-inline:16px}}
+
+/* Consistent separation between Services & fees sections. */
+body.site-refined .services-offer{padding-top:130px}
+body.site-refined .services-fees{padding-top:130px;padding-bottom:0}
+body.site-refined .services-fit{margin-top:130px;padding-top:0;padding-bottom:0;border-top:0}
+body.site-refined .services-quote{margin-top:50px;margin-bottom:0}
+body.site-refined .services-cta{margin-top:130px;padding-bottom:130px}
+
+/* Tablet and mobile section spacing. */
+@media(max-width:1000px){
+body.site-refined .services-offer{padding-top:80px}
+body.site-refined .services-fees{padding-top:80px}
+body.site-refined .services-fit{margin-top:80px}
+body.site-refined .services-cta{margin-top:80px;padding-bottom:80px}
+}
+
+/* Mobile audit: readable columns and controls. */
+@media(max-width:900px){
+body.site-refined .services-benefits ul,body.site-refined .services-fees,body.site-refined .services-fit{grid-template-columns:minmax(0,1fr)}
+body.site-refined .services-benefits ul{gap:24px}
+body.site-refined .services-benefits li+li{padding-left:0;border-left:0;border-top:1px solid #dcded7;padding-top:24px}
+body.site-refined .services-fit{gap:24px}
+body.site-refined .services-fit>p:last-child{border:0;padding:0}
+body.site-refined .services-fees h2 br{display:none}
+}
+@media(max-width:600px){
+body.site-refined .services-cards{grid-template-columns:minmax(0,1fr)}
+body.site-refined .services-fees li{grid-template-columns:28px minmax(0,1fr);gap:12px}
+body.site-refined .services-fees li>p{grid-column:2;border-left:0;padding-left:0}
+body.site-refined .services-hero .service-button{max-width:100%;white-space:normal;text-align:center;box-sizing:border-box}
+body.site-refined .services-cta .service-button{white-space:normal;overflow-wrap:anywhere;box-sizing:border-box;max-width:100%}
+}

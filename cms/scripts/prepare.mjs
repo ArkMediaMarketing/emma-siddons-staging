@@ -1,4 +1,6 @@
 import {nameEditorSections} from './editor-labels.mjs';
+import {refinePageEditor} from './page-editor-schema.mjs';
+import {prepareEditorStructure,finaliseEditorSchema,decorateLinkArrows,orderEditorFields} from './editor-audit.mjs';
 import {instrumentRepeaters} from './repeaters.mjs';
 import { readFile, writeFile, mkdir, readdir, copyFile } from 'node:fs/promises';
 import path from 'node:path';
@@ -36,7 +38,7 @@ async function instrument(file) {
  const doc={id,title: id==='home-new'?'Home':id==='v2'?'Home V2':title,route,fields:[]};
  for(const scope of ['header','main','footer']) {
   const fields=[], container=$(scope).first();
-  if(scope==='main')nameEditorSections($,container,id);
+  if(scope==='main'){nameEditorSections($,container,id);prepareEditorStructure({$,container,id});}
   let n=0;
   const sectionName=el=> {
    if(scope!=='main')return scope==='header'?'Brand & navigation':'Footer';
@@ -64,11 +66,13 @@ async function instrument(file) {
   };
   const nodes=[];
   function walk(node) {
-   if(['script','style','svg','noscript'].includes(node.name)) return;
+   if(['script','style','svg','noscript'].includes(node.name)||$(node).is('[data-cms-append]')||$(node).closest('[data-contact-form]').length) return;
    if(node.type==='text' && node.data.trim()) nodes.push(node);
    else for(const child of [...node.children||[]]) walk(child);
   }
   for(const el of container.toArray()) walk(el);
+  // New actions append IDs after existing text, preserving saved content keys.
+  for(const el of container.find("[data-cms-append]").toArray()) for(const child of [...el.children||[]]) walk(child);
   for(const node of nodes) {
    const key=`${scope==='main'?id:scope}-text-${n++}`;
    const parent=$(node.parent);
@@ -78,14 +82,14 @@ async function instrument(file) {
    $(node).replaceWith($('<cms-text>').attr('data-cms',key).text(node.data));
    fields.push({id:key,type:'text',label,section,value:node.data,...(/^[+]+$/.test(node.data.trim())?{hiddenFromEditor:true}:{})});
   }
-  container.find('img').each((i,el)=>{
+  container.find('img').toArray().sort((a,b)=>Number($(a).closest('[data-cms-append]').length>0)-Number($(b).closest('[data-cms-append]').length>0)).forEach((el,i)=>{
    const key=`${scope==='main'?id:scope}-image-${i}`;
    $(el).attr('data-cms',key);
    const src=$(el).attr('src');
    fields.push({id:key,type:'image',label:labelFor(el,sectionName(el)==='Hero'?'Hero image':'Section image'),section:sectionName(el),value:{src,alt:$(el).attr('alt')||''}});
    if(src?.startsWith('/')&&!library.some(x=>x.src===src)) library.push({src,name:src.split('/').pop()});
   });
-  container.find('a').each((i,el)=>{
+  container.find('a').toArray().sort((a,b)=>Number($(a).closest('[data-cms-append]').length>0)-Number($(b).closest('[data-cms-append]').length>0)).forEach((el,i)=>{
    const key=`${scope==='main'?id:scope}-link-${i}`;
    $(el).attr('data-cms-link',key);
    const linkTextIds=$(el).find('cms-text[data-cms]').toArray().map(node=>$(node).attr('data-cms')).filter(key=>{const field=fields.find(f=>f.id===key);if(field&&/^[↗→↓+★]+$/.test(field.value.trim())){field.hiddenFromEditor=true;return false;}return field&&field.type==='text';});
@@ -93,7 +97,7 @@ async function instrument(file) {
   });
   // Keep every legacy ID while presenting whole semantic text blocks.
   let groupIndex=0;
-  container.find('h1,h2,h3,h4,h5,h6,p,blockquote,figcaption').each((_,el)=>{
+  container.find('h1,h2,h3,h4,h5,h6,p,blockquote,figcaption').toArray().sort((a,b)=>Number($(a).closest('[data-cms-append]').length>0)-Number($(b).closest('[data-cms-append]').length>0)).forEach(el=>{
    const block=$(el);if(block.find('a,img,svg,button,input,ul,ol,p,blockquote').length)return;
    const parts=block.find('cms-text').toArray().map(node=>$(node).attr('data-cms'));if(!parts.length)return;
    const key=`${scope==='main'?id:scope}-rich-${groupIndex++}`;
@@ -114,6 +118,7 @@ async function instrument(file) {
    for(const member of members)member.editorGroup=key;
    container.find(`[data-cms-rich="${first.id}"]`).attr('data-cms-prose',key);fields.push(prose);
   }
+  decorateLinkArrows({$,container,fields});
   if(scope==='main') {
    instrumentRepeaters({$,container,fields,id,sectionName});
    // Match the two visual sections while retaining descriptive column labels.
@@ -138,15 +143,18 @@ async function instrument(file) {
     for(const field of fields)if(controlIds.has(field.id))field.hiddenFromEditor=true;
    }
    // Retire rendered elements after assigning IDs so saved CMS content stays aligned.
-   if(['services-and-fees','home-new','about-me','how-i-can-help-you'].includes(id)){
+   if(['services-and-fees','home-new','about-me','how-i-can-help-you','areas-covered','contact','off-market-homes-hertfordshire'].includes(id)){
     const retired=container.find('[data-retired]'),keys=new Set();
     retired.find('*').addBack().each((_,el)=>{for(const [attr,value]of Object.entries(el.attribs||{}))if(attr.startsWith('data-cms'))keys.add(value);});
     for(const field of fields)if(keys.has(field.id)||field.legacyIds?.some(key=>keys.has(key)))field.hiddenFromEditor=true;
     retired.remove();
    }
+   refinePageEditor({$,container,fields,id});
+   finaliseEditorSchema({$,container,fields,id,scope});
+   orderEditorFields({$,container,fields});
    doc.fields.push(...fields);
   }
-  else if(!globals[scope]) globals[scope]={id:scope,title:scope==='header'?'Header & navigation':'Footer',route:'/',fields};
+  else if(!globals[scope]) {finaliseEditorSchema({$,container,fields,id,scope});orderEditorFields({$,container,fields});globals[scope]={id:scope,title:scope==='header'?'Header & navigation':'Footer',route:'/',fields};}
  }
  const titleId=`${id}-seo-title`, descriptionId=`${id}-seo-description`;
  $('title').attr('data-cms',titleId);

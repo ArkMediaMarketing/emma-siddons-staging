@@ -57,3 +57,42 @@ body .footer.site-chrome nav a { min-height: auto; padding: 0; font-size: 16px; 
   body .footer.site-chrome nav { display: grid; grid-template-columns: 1fr 1fr; width: 100%; gap: 0 15px; }
   body .footer.site-chrome nav a { padding-block: 10px; min-height: 42px; }
 }
+
+/* Decorative link arrows are presentation, independent of editable labels. */
+body.site-refined a[data-link-arrow]::after{display:inline-block;margin-left:.65em;line-height:1;content:"→";text-decoration:none}
+body.site-refined a[data-link-arrow="external"]::after{content:"↗"}
+body.site-refined a[data-link-arrow="down"]::after{content:"↓"}
+
+/* Full-screen branded mobile navigation. */
+@media(max-width:800px){
+ body:has(.mobile-menu[open]){overflow:hidden}
+ body .header.site-chrome:has(.mobile-menu[open]){position:relative;z-index:1000}
+ body .header.site-chrome:has(.mobile-menu[open]) .brand{position:fixed;top:25px;left:var(--chrome-gutter);z-index:1003}
+ body .header.site-chrome .mobile-menu[open]{position:fixed;inset:0;z-index:1001;background:#fff;overflow-y:auto;overscroll-behavior:contain}
+ body .header.site-chrome .mobile-menu[open] summary{position:absolute;right:var(--chrome-gutter);top:25px;z-index:2;width:44px;height:44px;padding:10px;display:flex;align-items:center;justify-content:center;list-style:none;cursor:pointer;color:#344d3d}
+ body .header.site-chrome .mobile-menu summary::-webkit-details-marker{display:none}
+ body .header.site-chrome .mobile-menu[open] summary>span:last-child{display:none}
+ body .header.site-chrome .mobile-menu[open] .menu-lines{position:relative;width:22px;height:22px;display:block}
+ body .header.site-chrome .mobile-menu[open] .menu-lines i{position:absolute;top:10px;left:0;width:22px;height:1.5px;background:currentColor;transform:rotate(45deg);margin:0}
+ body .header.site-chrome .mobile-menu[open] .menu-lines i:nth-child(2){transform:rotate(-45deg)}
+ body .header.site-chrome .mobile-menu[open] .menu-lines i:last-child{display:none}
+ body .header.site-chrome .mobile-menu[open] nav{position:static;display:flex;flex-direction:column;gap:4px;width:auto;max-height:none;margin:104px var(--chrome-gutter) 30px;padding:14px 0 0;border-top:1px solid #dce1d7;background:#fff;box-shadow:none}
+ body .header.site-chrome .mobile-menu nav a{position:relative;display:flex;align-items:center;justify-content:space-between;min-height:50px;padding:13px 16px;border:0;border-radius:8px;color:#172431;font:600 16px/1.5 var(--sans);text-decoration:none}
+ body .header.site-chrome .mobile-menu nav a:not([href^="tel:"]):not([href^="mailto:"])::after{content:"";width:7px;height:7px;border-right:1px solid #344d3d;border-top:1px solid #344d3d;transform:rotate(45deg);margin-left:16px}
+ body .header.site-chrome .mobile-menu nav a[aria-current="page"]{background:#edf1e7;color:#344d3d}
+ body .header.site-chrome .mobile-menu nav a[href^="tel:"],body .header.site-chrome .mobile-menu nav a[href^="mailto:"]{justify-content:center;min-height:48px;border-radius:999px;text-align:center}
+ body .header.site-chrome .mobile-menu nav a[href^="tel:"]{order:2;margin-top:6px;border:1px solid #cbd5c5;color:#344d3d}
+ body .header.site-chrome .mobile-menu nav a[href^="mailto:"]{order:1;margin-top:32px;background:#344d3d;color:#fff}
+ body .header.site-chrome .mobile-menu nav a[href^="mailto:"]::before{content:"";position:absolute;left:0;right:0;top:-18px;border-top:1px solid #dce1d7}
+ body .header.site-chrome .mobile-menu nav a:hover{background:#edf1e7;color:#344d3d}
+ body .header.site-chrome .mobile-menu :is(a,summary):focus-visible{outline:2px solid #344d3d;outline-offset:2px}
+}
+
+@media(max-width:800px){
+ body .header.site-chrome .mobile-menu summary{display:flex;align-items:center;justify-content:center;width:44px;height:44px;padding:10px;list-style:none;cursor:pointer}
+ body .header.site-chrome .mobile-menu summary>span:last-child{display:none}
+ body .header.site-chrome .mobile-menu[open] .menu-lines i{display:none}
+ body .header.site-chrome .mobile-menu[open] .menu-lines::before,
+ body .header.site-chrome .mobile-menu[open] .menu-lines::after{content:"";position:absolute;left:0;top:10px;width:22px;height:2px;background:#344d3d;border:0;transform:rotate(45deg)}
+ body .header.site-chrome .mobile-menu[open] .menu-lines::after{transform:rotate(-45deg)}
+}

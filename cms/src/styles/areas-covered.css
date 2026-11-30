@@ -1,0 +1,156 @@
+/* Areas covered: a regional editorial page in the Emma Siddons palette. */
+body.site-refined .areas-page{color:#172431;font-family:Georgia,"Times New Roman",serif}
+body.site-refined .areas-page .eyebrow{font:11px/1.6 Arial,Helvetica,sans-serif;letter-spacing:2.6px;text-transform:uppercase;margin:0 0 22px}
+body.site-refined .areas-page h2{font-weight:400;font-size:clamp(30px,2.8vw,44px);letter-spacing:-.02em;line-height:1.14;margin:0 0 26px}
+body.site-refined .areas-page .editorial p{font-size:18px;line-height:1.65;margin:0 0 22px}
+body.site-refined .areas-page .page-intro.inset-banner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:80px;align-items:center;min-height:0;padding:52px max(var(--content-gutter),calc((100% - var(--content-width))/2));background:#283e31;color:#fff}
+body.site-refined .areas-page .page-intro__copy{padding:24px 0;min-width:0}
+body.site-refined .areas-page .page-intro__copy .eyebrow{color:#d2dfcb}
+body.site-refined .areas-page .page-intro__copy .rule{width:44px;background:#aabb9f;margin:0 0 30px}
+body.site-refined .areas-page .page-intro h1{font-size:clamp(42px,4.2vw,66px);font-weight:400;letter-spacing:-.025em;line-height:1.08;margin:0 0 28px;max-width:580px;color:#fff}
+body.site-refined .areas-page .page-intro__lead{max-width:540px}
+body.site-refined .areas-page .page-intro__lead p{font-size:18px;line-height:1.65;color:#ecf0e8;margin:0 0 22px}
+body.site-refined .areas-page .page-intro__lead p:last-child{margin-bottom:0;color:#cbd6c8}
+body.site-refined .areas-page .page-intro__media{position:relative;width:100%;max-width:none;aspect-ratio:1.25;height:auto;min-height:0;margin:0;border-radius:0;overflow:hidden}
+body.site-refined .areas-page .page-intro__media img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:center 45%;border-radius:0}
+body.site-refined .areas-page .page-intro__media:before{content:none}
+body.site-refined .areas-page .areas-local{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:80px;align-items:center;padding-block:88px}
+body.site-refined .areas-local>div:first-child{min-width:0}
+body.site-refined .areas-local>div:last-child{background:#f0f2ec;padding:44px 36px;border:1px solid #e1e6db}
+body.site-refined .areas-local .coverage-map{display:block;width:100%;max-width:480px;height:auto;margin:0 auto 30px;mix-blend-mode:multiply}
+body.site-refined .areas-local p.map-note{font-size:15px;line-height:1.6;color:#536052;margin:0;text-align:center}
+body.site-refined .areas-local a{display:inline-block;font-size:17px;line-height:1.5;color:#344d3d;text-decoration:none;border-bottom:1px solid #91a28a;padding-bottom:5px;margin-top:4px}
+body.site-refined .areas-local a:hover{border-color:#344d3d}
+body.site-refined .areas-counties{background:#f8f7f4;border-block:1px solid #e9e8e1}
+body.site-refined .areas-counties .editorial-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:80px;padding-block:72px;counter-reset:region 1}
+body.site-refined .areas-counties .editorial-grid>div{position:relative;min-width:0;padding:0 0 0 68px;counter-increment:region}
+body.site-refined .areas-counties .editorial-grid>div:before{content:"0" counter(region);position:absolute;left:0;top:-8px;font:36px/1.2 Georgia,serif;color:#8c9c80}
+body.site-refined .areas-counties .eyebrow{color:#344d3d;margin-bottom:20px}
+body.site-refined .areas-counties h2{font-size:clamp(28px,2.2vw,36px);max-width:490px}
+body.site-refined .areas-counties p:last-child{margin-bottom:0}
+body.site-refined .areas-page .areas-search{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 80px;padding-block:80px;align-items:start}
+body.site-refined .areas-search h2{grid-column:1;grid-row:1/span 2;max-width:460px;font-size:clamp(32px,3.2vw,48px)}
+body.site-refined .areas-search p{grid-column:2;margin-top:0}
+body.site-refined .areas-search .button{grid-column:2;justify-self:start;background:#344d3d;border-color:#344d3d;color:#fff;font-size:17px;text-decoration:none;border-radius:2px}
+body.site-refined .areas-search .button:hover{background:#24392c}
+@media(max-width:1000px){body.site-refined .areas-page .page-intro.inset-banner,body.site-refined .areas-page .areas-local,body.site-refined .areas-counties .editorial-grid{gap:36px}body.site-refined .areas-page .page-intro h1{font-size:46px}body.site-refined .areas-counties .editorial-grid>div{padding-left:48px}body.site-refined .areas-page .areas-search{gap:0 36px}}
+@media(max-width:760px){body.site-refined .areas-page .page-intro.inset-banner{grid-template-columns:1fr;gap:32px;padding-block:36px}body.site-refined .areas-page .page-intro__copy{padding:0}body.site-refined .areas-page .page-intro h1{font-size:42px}body.site-refined .areas-page .page-intro__media{aspect-ratio:1.25}body.site-refined .areas-page .areas-local,body.site-refined .areas-counties .editorial-grid{grid-template-columns:1fr;padding-block:48px;gap:40px}body.site-refined .areas-local>div:last-child{padding:30px 24px}body.site-refined .areas-counties .editorial-grid>div{padding-left:48px}body.site-refined .areas-page .areas-search{display:block;padding-block:48px}body.site-refined .areas-search h2{max-width:none}body.site-refined .areas-search .button{margin-top:4px}}
+
+/* Reference banner: flush split panels within the shared page width. */
+body.site-refined .areas-page .page-intro.inset-banner{width:var(--content-width);margin:32px auto 0;padding:0;gap:0;grid-template-columns:1.02fr 1fr;align-items:stretch;background:#203e2b}
+body.site-refined .areas-page .page-intro__copy{padding:48px clamp(28px,4vw,72px);align-self:center}
+body.site-refined .areas-page .page-intro h1{font-size:clamp(36px,3.15vw,54px);max-width:620px;margin-bottom:26px;line-height:1.1}
+body.site-refined .areas-page .page-intro__lead p{font-size:18px;line-height:1.5}
+body.site-refined .areas-page .page-intro__lead p:last-child:not(:first-child){display:none}
+body.site-refined .areas-page .page-intro__media{aspect-ratio:auto;min-height:500px;height:100%;overflow:hidden}
+body.site-refined .areas-page .page-intro__media img{object-fit:cover;object-position:51% 42%;transform:scale(1.5)}
+body.site-refined .areas-banner-actions{display:flex;flex-wrap:wrap;gap:16px;margin-top:30px}
+body.site-refined .areas-banner-actions .button{background:#fff;color:#203e2b;border:1px solid #fff;min-height:48px;padding:13px 22px;font-size:16px;text-decoration:none;border-radius:2px;line-height:1.35}
+body.site-refined .areas-banner-actions .button--outline{color:#fff;background:transparent;border-color:#a8b9a2}
+body.site-refined .areas-banner-actions .button:hover{background:#e2e8e1;color:#203e2b}
+body.site-refined .areas-page #areas-local{scroll-margin-top:32px}
+@media(max-width:1000px){body.site-refined .areas-page .page-intro__copy{padding:36px 28px}body.site-refined .areas-page .page-intro h1{font-size:38px}}
+@media(max-width:760px){body.site-refined .areas-page .page-intro.inset-banner{grid-template-columns:1fr;margin-top:20px;gap:0}body.site-refined .areas-page .page-intro__copy{padding:32px 24px}body.site-refined .areas-page .page-intro h1{font-size:36px}body.site-refined .areas-page .page-intro__media{min-height:0;height:auto;aspect-ratio:1.25}body.site-refined .areas-page .page-intro__media img{transform:scale(1.25)}body.site-refined .areas-banner-actions{gap:12px}body.site-refined .areas-banner-actions .button{width:100%}}
+
+/* Coverage introduction immediately beneath the banner. */
+body.site-refined .areas-page .areas-summary{width:var(--content-width);margin:30px auto 0;background:#f8f7f4;padding:28px clamp(24px,3vw,52px)}
+body.site-refined .areas-page .areas-summary p{border-left:3px solid #344d3d;padding:4px 0 4px 30px;margin:0;font:clamp(19px,1.55vw,24px)/1.5 Georgia,"Times New Roman",serif;color:#172431;max-width:1200px}
+@media(max-width:650px){body.site-refined .areas-page .areas-summary{padding:24px 20px}body.site-refined .areas-page .areas-summary p{padding-left:20px;font-size:19px}}
+
+/* Three-region overview, with one lead feature and two supporting features. */
+body.site-refined .areas-overview{width:var(--content-width);margin:0 auto;padding-top:48px}
+body.site-refined .areas-overview__intro{max-width:1120px;margin-bottom:30px}
+body.site-refined .areas-overview__intro .eyebrow{margin-bottom:12px}
+body.site-refined .areas-overview__intro .rule{display:block;width:36px;height:1px;background:#789079;margin:0 0 18px}
+body.site-refined .areas-overview__intro h2{font-size:clamp(30px,2.7vw,42px);margin-bottom:16px}
+body.site-refined .areas-overview__intro>p:last-child{font-size:18px;line-height:1.6;margin:0;max-width:1000px}
+body.site-refined .areas-overview__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+body.site-refined .area-feature{display:grid;grid-template-columns:40% minmax(0,1fr);background:#f8f7f4;border-radius:4px;overflow:hidden;min-width:0}
+body.site-refined .area-feature--main{grid-column:1/-1;grid-template-columns:1.05fr 1fr}
+body.site-refined .area-feature>img{display:block;width:100%;height:100%;min-height:300px;object-fit:cover}
+body.site-refined .area-feature--main>img{min-height:340px;max-height:420px}
+body.site-refined .area-feature__copy{padding:28px;display:flex;flex-direction:column;align-items:flex-start;min-width:0}
+body.site-refined .area-feature--main .area-feature__copy{padding:32px 40px}
+body.site-refined .area-feature__copy .eyebrow{font-size:10px;letter-spacing:1.6px;color:#344d3d;font-weight:600;margin-bottom:12px}
+body.site-refined .area-feature h3{font:400 clamp(24px,1.8vw,30px)/1.15 Georgia,serif;letter-spacing:-.02em;margin:0 0 16px;color:#172431}
+body.site-refined .area-feature--main h3{font-size:clamp(32px,2.8vw,44px)}
+body.site-refined .area-feature__copy>p:not(.eyebrow){font-size:17px;line-height:1.55;margin:0 0 24px}
+body.site-refined .area-feature__copy>a{display:inline-block;margin-top:auto;font-size:16px;line-height:1.5;color:#344d3d;text-decoration:none;border-bottom:1px solid #8fa184;padding-bottom:3px}
+body.site-refined .area-feature__copy>a span{margin-left:8px}
+body.site-refined .area-feature__copy>a:hover{border-color:#344d3d}
+body.site-refined #west-essex,body.site-refined #south-cambridgeshire{scroll-margin-top:40px}
+@media(max-width:1100px){body.site-refined .area-feature{grid-template-columns:1fr}body.site-refined .area-feature--main{grid-template-columns:1fr 1fr}body.site-refined .area-feature>img{height:220px;min-height:0}body.site-refined .area-feature--main>img{height:100%;min-height:340px}body.site-refined .area-feature--main .area-feature__copy{padding:28px}}
+@media(max-width:650px){body.site-refined .areas-overview{padding-top:36px}body.site-refined .areas-overview__grid{grid-template-columns:1fr;gap:20px}body.site-refined .area-feature--main{grid-column:auto;grid-template-columns:1fr}body.site-refined .area-feature--main>img{height:230px;min-height:0}body.site-refined .area-feature__copy,body.site-refined .area-feature--main .area-feature__copy{padding:24px}body.site-refined .area-feature h3{font-size:28px}body.site-refined .area-feature--main h3{font-size:34px}}
+
+/* Personal approach: a compact introduction alongside four clear steps. */
+body.site-refined .areas-approach{width:var(--content-width);margin:100px auto 0}
+body.site-refined .areas-approach__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:64px;align-items:start}
+body.site-refined .areas-approach__intro .eyebrow{margin-bottom:12px}
+body.site-refined .areas-approach__intro .rule{display:block;background:#7c9080;width:36px;height:1px;margin:0 0 20px}
+body.site-refined .areas-approach__intro h2{font-size:clamp(30px,2.5vw,40px);margin-bottom:22px}
+body.site-refined .areas-approach__intro>p:last-child{font-size:18px;line-height:1.6;margin:0;max-width:340px}
+body.site-refined .areas-approach__steps{list-style:none;counter-reset:approach;padding:0;margin:0}
+body.site-refined .areas-approach__steps li{display:grid;grid-template-columns:54px 48px minmax(0,1fr);gap:24px;align-items:center;padding:20px 0;border-bottom:1px solid #dcded7;counter-increment:approach}
+body.site-refined .areas-approach__steps li:first-child{padding-top:0}
+body.site-refined .areas-approach__steps li:last-child{border-bottom:0}
+body.site-refined .areas-approach__steps li:before{content:counter(approach,decimal-leading-zero);font:italic 32px/1 Georgia,serif;color:#657d41}
+body.site-refined .areas-approach__steps svg{width:32px;height:32px;color:#3e6035}
+body.site-refined .areas-approach__steps li>div{border-left:1px solid #dcded7;padding-left:24px}
+body.site-refined .areas-approach__steps h3{font:600 20px/1.3 Georgia,serif;margin:0 0 6px;color:#172431}
+body.site-refined .areas-approach__steps p{font-size:16px;line-height:1.5;margin:0;color:#43474b}
+body.site-refined .areas-approach__quote{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:40px;align-items:center;background:#f8f7f4;margin-top:28px;padding:28px 36px}
+body.site-refined .areas-approach__quote blockquote{position:relative;font:italic 22px/1.45 Georgia,serif;margin:0;padding-left:64px;color:#172431}
+body.site-refined .areas-approach__quote blockquote:before{content:"“";position:absolute;left:0;top:-12px;font:80px/1 Georgia,serif;color:#657d41}
+body.site-refined .areas-approach__signature{border-left:1px solid #789079;padding:8px 0 8px 36px}
+body.site-refined .areas-approach__signature p{font:600 11px/1.6 Arial,Helvetica,sans-serif;text-transform:uppercase;letter-spacing:2px;margin:0;color:#172431}
+body.site-refined .areas-approach__signature p+p{font-size:9px;margin-top:8px;font-weight:400}
+@media(max-width:900px){body.site-refined .areas-approach__grid{grid-template-columns:1fr;gap:32px}body.site-refined .areas-approach__intro>p:last-child{max-width:600px}body.site-refined .areas-approach__intro h2 br{display:none}body.site-refined .areas-approach__quote{gap:24px;padding:28px}}
+@media(max-width:600px){body.site-refined .areas-approach{margin-top:100px}body.site-refined .areas-approach__steps li{grid-template-columns:36px 28px minmax(0,1fr);gap:12px;padding-block:20px}body.site-refined .areas-approach__steps li:before{font-size:26px}body.site-refined .areas-approach__steps svg{width:26px;height:26px}body.site-refined .areas-approach__steps li>div{padding-left:12px}body.site-refined .areas-approach__steps h3{font-size:19px}body.site-refined .areas-approach__quote{grid-template-columns:1fr;padding:24px;gap:22px}body.site-refined .areas-approach__quote blockquote{font-size:20px;padding-left:36px}body.site-refined .areas-approach__quote blockquote:before{font-size:60px;top:-6px}body.site-refined .areas-approach__signature{margin-left:36px;padding-left:18px}}
+
+/* Contact invitation matched to the About me CTA. */
+body.site-refined .areas-cta{width:var(--content-width);margin:100px auto 0;padding-bottom:100px}
+body.site-refined .areas-cta__card{background:#344d3d;color:#fff;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(30px,4vw,54px)}
+body.site-refined .areas-cta__card>img{display:block;width:132px;height:132px;border-radius:50%;object-fit:cover;object-position:46% 28%;border:3px solid #ffffff40}
+body.site-refined .areas-cta h2{font-size:clamp(28px,2.6vw,40px);color:#fff;margin:0 0 10px}
+body.site-refined .areas-cta p{font-size:18px;line-height:1.65;color:#dfe7dc;margin:0}
+body.site-refined .areas-cta__actions{display:grid;gap:12px}
+body.site-refined .areas-cta .button{display:inline-flex;justify-content:center;align-items:center;min-height:48px;padding:13px 28px;background:#fff;color:#344d3d;border:1px solid #fff;border-radius:2px;font-size:17px;line-height:1.3;text-decoration:none}
+body.site-refined .areas-cta .button--ghost{color:#fff;background:transparent;border-color:#ffffffb3}
+body.site-refined .areas-cta .button:hover{background:#e2e8e1;color:#344d3d}
+@media(max-width:1000px){body.site-refined .areas-cta__card{grid-template-columns:1fr;text-align:center;justify-items:center}}
+@media(max-width:600px){body.site-refined .areas-cta{margin-top:100px}body.site-refined .areas-cta__card{padding:30px 24px}body.site-refined .areas-cta__actions{width:100%;max-width:320px}body.site-refined .areas-cta .button{padding-inline:16px}}
+
+/* Consistent section breathing room requested for Areas covered. */
+body.site-refined .areas-approach{margin-top:100px}
+body.site-refined .areas-cta{margin-top:100px;padding-bottom:100px}
+
+/* Consistent spacing between the visible Areas covered sections. */
+body.site-refined .areas-page .areas-summary{margin-top:40px}
+body.site-refined .areas-page .areas-overview{padding-top:130px}
+body.site-refined .areas-page .areas-approach{margin-top:130px}
+body.site-refined .areas-page .areas-cta{margin-top:130px;padding-bottom:130px}
+
+/* Tablet and mobile section spacing. */
+@media(max-width:1000px){
+body.site-refined .areas-page .areas-overview{padding-top:80px}
+body.site-refined .areas-page .areas-approach{margin-top:80px}
+body.site-refined .areas-page .areas-cta{margin-top:80px;padding-bottom:80px}
+}
+
+/* Mobile audit: readable columns and controls. */
+@media(max-width:900px){
+body.site-refined .areas-overview__grid,body.site-refined .area-feature--main{grid-template-columns:minmax(0,1fr)}
+body.site-refined .area-feature--main{grid-column:auto}
+body.site-refined .area-feature--main>img{height:260px;min-height:0}
+}
+@media(max-width:600px){
+body.site-refined .areas-banner-actions .button{white-space:normal;justify-content:center;text-align:center;box-sizing:border-box;margin:0}
+body.site-refined .area-feature__copy a{max-width:100%;white-space:normal}
+body.site-refined .areas-cta .button{white-space:normal;overflow-wrap:anywhere;box-sizing:border-box;max-width:100%}
+}
+@media(max-width:380px){
+body.site-refined .areas-approach__steps li{grid-template-columns:36px minmax(0,1fr);gap:12px}
+body.site-refined .areas-approach__steps li>div{grid-column:1/-1;padding-left:0;border-left:0}
+body.site-refined .areas-approach__quote{padding:24px 20px}
+body.site-refined .areas-cta__card{padding:28px 20px}
+}

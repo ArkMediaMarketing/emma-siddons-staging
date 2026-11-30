@@ -7,5 +7,11 @@ export function pairLinkFields<T extends {id:string;type:string;label:string;lin
   parts.forEach(id=>paired.add(id));
   return {...field,linkTextIds:parts,...(parts.length?{legacyIds:parts}:{})};
  });
- return result.filter(f=>!paired.has(f.id)).sort((a,b)=>fields.findIndex(f=>f.id===(a.legacyIds?.[0]||a.id))-fields.findIndex(f=>f.id===(b.legacyIds?.[0]||b.id)));
+ // Only links move to their paired label's position. Rich-text/prose legacy IDs
+ // refer to hidden storage fields and must not affect the visible order.
+ const position=(field:T)=>{const key=field.type==='link'&&field.linkTextIds?.length?field.linkTextIds[0]:field.id;const index=fields.findIndex(f=>f.id===key);return index<0?fields.findIndex(f=>f.id===field.id):index;};
+ return result.filter(f=>!paired.has(f.id)).sort((a,b)=>position(a)-position(b));
 }
+
+/** Decorations belong to the website style, never the button copy field. */
+export function cleanButtonText(value:unknown):string{return String(value??'').replace(/\s*[→↗↓]\s*$/,'').trim();}

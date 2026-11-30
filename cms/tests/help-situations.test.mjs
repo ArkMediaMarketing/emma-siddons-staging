@@ -5,7 +5,7 @@ const origin='http://localhost:8787';
 async function call(path,method='GET',body){const r=await fetch(origin+path,{method,headers:{Origin:origin,'Content-Type':'application/json'},...(body?{body:JSON.stringify(body)}:{})});assert.ok(r.ok,await r.clone().text());return r.json();}
 test('Help situations keeps accessible panels and supports CMS draft/publish',async()=>{
  const initial=await call('/api/pages/how-i-can-help-you'),original=structuredClone(initial.values);
- const field=initial.document.fields.find(f=>f.type==='richtext'&&f.section==='Search introduction'&&f.label.endsWith('heading'));
+ const field=initial.document.fields.find(f=>f.type==='richtext'&&f.section==='Banner'&&f.label==='Main heading');
  assert.ok(field);
  const $=load(await(await fetch(origin+'/how-i-can-help-you/')).text());
  assert.equal($('main h1').length,1);assert.equal($('.concept-bar,[data-retired]').length,0);

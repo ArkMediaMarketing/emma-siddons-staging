@@ -1,0 +1,94 @@
+/* Contact page — warm editorial styling and clear enquiry controls. */
+body.site-refined .contact-page{font-family:Georgia,"Times New Roman",serif;color:#172431;background:linear-gradient(#f8f7f4 0%,#fff 78%)}
+.contact-redesign *{box-sizing:border-box}
+body.site-refined .contact-redesign h1,body.site-refined .contact-redesign h2,body.site-refined .contact-redesign h3{font-weight:400;letter-spacing:-.025em;line-height:1.12;margin:0}
+body.site-refined .contact-redesign h2{font-size:clamp(30px,2.8vw,42px)}
+body.site-refined .contact-redesign p{font-size:18px;line-height:1.6;margin:0}
+body.site-refined .contact-redesign a{color:inherit;text-decoration:none}
+body.site-refined .contact-redesign .rule{display:block;width:42px;height:1px;background:#344d3d;margin:22px 0 30px}
+body.site-refined .contact-hero{width:var(--content-width);margin:auto;padding:44px 0 56px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center}
+body.site-refined .contact-hero__copy{padding:24px 0}
+body.site-refined .contact-hero .eyebrow{font:600 12px/1.5 Arial,Helvetica,sans-serif;letter-spacing:1.8px;text-transform:uppercase;color:#344d3d}
+body.site-refined .contact-hero h1{font-size:clamp(40px,4.4vw,64px);margin:0 0 28px}
+body.site-refined .contact-hero__copy>p:last-child{max-width:530px;font-size:20px;color:#434b51}
+body.site-refined .contact-hero>img{display:block;width:100%;height:auto;aspect-ratio:1.25;object-fit:cover;object-position:50% 40%;border-radius:4px}
+body.site-refined .contact-enquiry{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.3fr);width:var(--content-width);margin:0 auto;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 10px 40px #29352d06}
+body.site-refined .contact-details{background:#f2f3ed;padding:44px}
+body.site-refined .contact-details>.rule{margin-bottom:34px}
+body.site-refined .contact-detail{display:grid;grid-template-columns:56px minmax(0,1fr);gap:24px;align-items:start;margin-top:28px}
+body.site-refined .contact-detail:not(:last-child)>div{border-bottom:1px solid #dfe2d8;padding-bottom:28px}
+body.site-refined .contact-detail h3{font-size:22px;font-weight:600;letter-spacing:-.02em;margin:4px 0 6px}
+body.site-refined .contact-detail a,body.site-refined .contact-detail p{font-size:18px;line-height:1.5;overflow-wrap:anywhere}
+body.site-refined .contact-detail a:hover{text-decoration:underline;text-underline-offset:4px}
+body.site-refined .contact-icon{display:grid;place-items:center;width:56px;height:56px;border-radius:12px;background:#e7eddf;color:#344d3d}
+body.site-refined .contact-icon svg{width:30px;height:30px}
+body.site-refined .contact-form-panel{padding:44px 48px}
+body.site-refined .contact-form-panel>p{margin:12px 0 28px;color:#434b51}
+body.site-refined .contact-form-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+body.site-refined .contact-form-wide{grid-column:1/-1}
+body.site-refined .contact-enquiry-form label{display:block;font:15px/1.4 Arial,Helvetica,sans-serif;color:#344d3d;margin-bottom:8px}
+body.site-refined .contact-enquiry-form input,body.site-refined .contact-enquiry-form select,body.site-refined .contact-enquiry-form textarea{width:100%;max-width:100%;min-height:48px;border:1px solid #d4d9d3;border-radius:5px;padding:13px 15px;background:#fff;color:#172431;font:16px/1.4 Arial,Helvetica,sans-serif;box-shadow:0 1px 3px #17243104}
+body.site-refined .contact-enquiry-form textarea{display:block;min-height:140px;resize:vertical}
+body.site-refined .contact-enquiry-form :is(input,select,textarea):focus{outline:none;border-color:#344d3d;box-shadow:none}
+body.site-refined .contact-button{display:inline-flex;justify-content:center;align-items:center;gap:16px;min-height:50px;padding:14px 28px;border:1px solid #344d3d;border-radius:4px;background:#23482e;color:#fff;font:17px/1.35 Georgia,serif;text-decoration:none;cursor:pointer}
+body.site-refined .contact-button:hover{background:#172f20}
+body.site-refined .contact-enquiry-form>.contact-button{margin-top:24px;min-width:220px}
+body.site-refined .contact-enquiry-form p.contact-form-note{font:13px/1.5 Arial,Helvetica,sans-serif;color:#626c62;margin-top:16px}
+body.site-refined .contact-promises{width:var(--content-width);margin:64px auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+body.site-refined .contact-promises>div{text-align:center;padding:0 24px}
+body.site-refined .contact-promises>div+div{border-left:1px solid #d4d9d3}
+body.site-refined .contact-promises svg{width:36px;height:36px;color:#344d3d;margin-bottom:12px}
+body.site-refined .contact-promises p{font-size:18px}
+body.site-refined .contact-closing{text-align:center;background:#23452e;color:#fff;padding:48px var(--content-gutter)}
+body.site-refined .contact-closing h2{color:#fff}
+body.site-refined .contact-closing>p{margin:16px 0 26px;color:#edf0e8}
+body.site-refined .contact-closing>div{display:flex;flex-wrap:wrap;justify-content:center;gap:20px}
+body.site-refined .contact-closing .contact-button{background:#fff;color:#23452e;border-color:#fff}
+body.site-refined .contact-closing .contact-button--outline{background:transparent;color:#fff;border-color:#b2c2b0}
+body.site-refined .contact-closing .contact-button:hover{background:#e2e8e1;color:#23452e}
+body.site-refined .contact-closing svg{width:20px;height:20px}
+@media(max-width:1100px){body.site-refined .contact-hero{gap:36px}body.site-refined .contact-enquiry{grid-template-columns:minmax(0,.85fr) minmax(0,1.2fr)}body.site-refined .contact-details,body.site-refined .contact-form-panel{padding:32px 28px}body.site-refined .contact-detail{gap:16px;grid-template-columns:48px minmax(0,1fr)}body.site-refined .contact-icon{width:48px;height:48px}}
+@media(max-width:760px){body.site-refined .contact-hero{grid-template-columns:1fr;gap:28px;padding-block:32px 40px}body.site-refined .contact-hero__copy{padding:0}body.site-refined .contact-hero h1{font-size:42px}body.site-refined .contact-hero__copy>p:last-child{font-size:18px}body.site-refined .contact-enquiry{grid-template-columns:1fr}body.site-refined .contact-details,body.site-refined .contact-form-panel{padding:32px 24px}body.site-refined .contact-promises{grid-template-columns:1fr;margin-block:40px;gap:24px}body.site-refined .contact-promises>div+div{border-left:0;border-top:1px solid #d4d9d3;padding-top:24px}body.site-refined .contact-closing{padding-block:40px}}
+@media(max-width:480px){body.site-refined .contact-form-grid{grid-template-columns:1fr;gap:18px}body.site-refined .contact-form-wide{grid-column:auto}body.site-refined .contact-closing>div{flex-direction:column}body.site-refined .contact-closing .contact-button{padding-inline:16px}body.site-refined .contact-hero h1{font-size:38px}}
+
+/* Shared visual treatment with the About me contact invitation. */
+body.site-refined .contact-cta{width:var(--content-width);margin:0 auto;padding-bottom:clamp(60px,8vw,110px)}
+body.site-refined .contact-cta__card{background:#344d3d;color:#fff;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(30px,4vw,54px)}
+body.site-refined .contact-cta__card>img{display:block;width:132px;height:132px;border-radius:50%;object-fit:cover;object-position:46% 28%;border:3px solid #ffffff40}
+body.site-refined .contact-cta h2{font-size:clamp(28px,2.6vw,40px);color:#fff;margin:0 0 10px}
+body.site-refined .contact-cta p{font-size:18px;line-height:1.65;color:#dfe7dc;margin:0}
+body.site-refined .contact-cta__actions{display:grid;gap:12px}
+body.site-refined .contact-cta .contact-button{background:#fff;color:#344d3d;border-color:#fff;padding:13px 28px;font-size:17px;min-height:48px;line-height:1.3;border-radius:2px}
+body.site-refined .contact-cta .contact-button--outline{background:transparent;color:#fff;border-color:#ffffffb3}
+body.site-refined .contact-cta .contact-button:hover{background:#e2e8e1;color:#344d3d}
+body.site-refined .contact-cta .contact-button svg{display:none}
+@media(max-width:1000px){body.site-refined .contact-cta__card{grid-template-columns:1fr;text-align:center;justify-items:center}}
+@media(max-width:600px){body.site-refined .contact-cta__card{padding:30px 24px}body.site-refined .contact-cta__actions{width:100%;max-width:320px}body.site-refined .contact-cta .contact-button{padding-inline:16px}}
+
+body.site-refined .contact-redesign{padding-bottom:100px}
+
+/* Keep a 130px gap between the two Contact page sections. */
+body.site-refined .contact-hero{padding-bottom:0}
+body.site-refined .contact-enquiry{margin-top:130px}
+
+/* Tablet and mobile section spacing. */
+@media(max-width:1000px){
+body.site-refined .contact-enquiry{margin-top:80px}
+}
+
+/* Mobile audit: readable columns and controls. */
+@media(max-width:900px){
+body.site-refined .contact-enquiry{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:600px){
+body.site-refined .contact-form-grid{grid-template-columns:minmax(0,1fr);gap:20px}
+body.site-refined .contact-form-wide{grid-column:auto}
+body.site-refined .contact-detail a{overflow-wrap:anywhere}
+body.site-refined .contact-enquiry-form button{width:100%;box-sizing:border-box}
+}
+@media(max-width:380px){
+body.site-refined .contact-detail{grid-template-columns:36px minmax(0,1fr);gap:12px}
+body.site-refined .contact-icon{width:36px;height:36px}
+body.site-refined .contact-detail a[href^="mailto:"]{font-size:16px}
+body.site-refined .contact-details,body.site-refined .contact-form-panel{padding-inline:20px}
+}
