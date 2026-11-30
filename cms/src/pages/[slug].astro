@@ -1,0 +1,22 @@
+---
+import services from '../data/services.json';
+import SiteLayout from '../layouts/SiteLayout.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import '../styles/service-detail.css';
+export function getStaticPaths(){return services.map(service=>({params:{slug:service.slug},props:{service}}));}
+const {service}=Astro.props;
+---
+<SiteLayout bodyClass="site-refined">
+ <Fragment slot="head"><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>{service.title} | Emma Siddons</title><meta name="description" content={service.intro}/><meta name="robots" content="noindex, nofollow"/><link rel="icon" type="image/svg+xml" href="/favicon.svg"/><link rel="canonical" href={`https://emma-siddons-admin.tight-darkness-d12f.workers.dev/${service.slug}/`}/><link rel="stylesheet" href="/_astro/BaseLayout.B6McQ5pf.css"/></Fragment>
+ <a href="#main" class="skip-link">Skip to content</a><SiteHeader/>
+ <main id="main" class="service-detail">
+  <section class="service-detail__hero"><div class="service-detail__hero-inner"><div><p class="eyebrow">{service.title}</p><span class="rule" aria-hidden="true"></span><h1>{service.heading}</h1><p class="service-detail__lead">{service.intro}</p><a class="service-detail__button" href="/contact/">Talk to me about your search</a></div><img src={`/images/${service.image}`} alt={service.alt} width="1200" height="900" fetchpriority="high"/></div></section>
+  <section class="service-detail__about"><div><p class="eyebrow">{service.label}</p><span class="rule" aria-hidden="true"></span><h2>{service.about}</h2></div><div>{service.paragraphs.map(text=><p>{text}</p>)}</div></section>
+  <section class="service-detail__included"><p class="eyebrow">What’s included</p><span class="rule" aria-hidden="true"></span><h2>{service.included}</h2><ol data-editor-repeater="included" data-editor-repeater-label="Included support">{service.items.map(([title,copy])=><li><h3>{title}</h3><p>{copy}</p></li>)}</ol></section>
+  <section class="service-detail__journey" data-cms-append><div><p class="eyebrow">How we work together</p><span class="rule" aria-hidden="true"></span><h2>A clear path, at your pace.</h2><p>Personal support, shaped around your move and the decisions ahead.</p></div><ol data-editor-repeater="journey" data-editor-repeater-label="Working together steps">{service.steps.map(([title,copy])=><li><h3>{title}</h3><p>{copy}</p></li>)}</ol></section>
+  <section class="service-detail__faq" data-cms-append><div><p class="eyebrow">Common questions</p><span class="rule" aria-hidden="true"></span><h2>A little more about this service.</h2></div><div data-editor-repeater="faqs" data-editor-repeater-label="FAQs">{service.faqs.map(([question,answer],index)=><details name={`faq-${service.slug}`} open={index===0}><summary>{question}</summary><p>{answer}</p></details>)}</div></section>
+  <section class="service-detail__cta"><div class="service-detail__cta-card"><img src="/images/about-brief-2.webp" alt="Emma Siddons" width="320" height="214" loading="lazy"/><div><h2>{service.cta}</h2><p>{service.ctacopy}</p></div><div class="service-detail__contact"><a href="tel:+447702630983">07702 630983</a><a href="mailto:info@emmasiddons.com">info@emmasiddons.com</a></div></div></section>
+ <div data-retired hidden><a href="/services-and-fees/">View all services &amp; fees</a></div>
+ </main><SiteFooter/>
+</SiteLayout>

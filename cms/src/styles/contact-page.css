@@ -92,3 +92,8 @@ body.site-refined .contact-icon{width:36px;height:36px}
 body.site-refined .contact-detail a[href^="mailto:"]{font-size:16px}
 body.site-refined .contact-details,body.site-refined .contact-form-panel{padding-inline:20px}
 }
+
+/* Tablet section spacing; desktop stays 130px and mobile stays 80px. */
+@media (min-width:761px) and (max-width:1024px){
+body.site-refined .contact-enquiry{margin-top:100px}
+}

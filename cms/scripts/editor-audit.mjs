@@ -45,7 +45,14 @@ export function finaliseEditorSchema({$,container,fields,id,scope}){
   label('h1','Main heading');label('.cta h2,.contact h2,.nh-contact h2','CTA heading');label('.cta p,.contact__copy p,.nh-contact__copy>p:not(.eyebrow)','CTA description');
   label('.b-hero .trust','Review rating');label('.b-hero .badge strong','Years of local knowledge');label('.b-hero .badge span','Local knowledge description');
  }
+ if(id.startsWith('services--')){
+  label('.service-detail__hero .eyebrow','Banner label');label('.service-detail__hero h1','Main heading');label('.service-detail__lead','Introduction');label('.service-detail__hero img','Banner image');
+  label('.service-detail__about .eyebrow','Section label');label('.service-detail__about h2','Section heading');label('.service-detail__about>div:last-child p','Service description');
+  label('.service-detail__included .eyebrow','Section label');label('.service-detail__included h2','Section heading');
+  label('.service-detail__cta img','CTA image');label('.service-detail__cta h2','CTA heading');label('.service-detail__cta p','CTA description');
+ }
  if(id==='services-and-fees'){
+  const managedCards=fields.find(f=>f.type==='repeater'&&f.label==='Services');if(managedCards)managedCards.hiddenFromEditor=true;
   label('.services-fit>p','Who this service suits content');
   label('.services-quote>div','Testimonial attribution');
  }

@@ -1,3 +1,4 @@
+import {serviceApi,publishedServices,serviceCards,renderService} from './services.ts';
 import {applyContent} from './content.ts';
 import type { CmsEnv } from './types.ts';
 import catalog from './catalog.json' with { type: 'json' };
@@ -15,9 +16,24 @@ async function state(id:string,env:CmsEnv) {
  const row=await env.DB.prepare('SELECT * FROM documents WHERE id=?').bind(id).first();
  return row?{values:JSON.parse(row.draft),published:row.published?JSON.parse(row.published):null,revision:row.revision,updatedAt:row.updated_at,publishedAt:row.published_at,updatedBy:row.updated_by}:{values:defaults(docs.get(id)),published:null,revision:0,updatedAt:null,publishedAt:null,updatedBy:null};
 }
+async function notFound(req:Request,env:CmsEnv){
+ const page=await env.ASSETS.fetch(new Request(new URL('/404.html',req.url)));
+ const rewriter=new HTMLRewriter();
+ const rows=await env.DB.prepare('SELECT * FROM documents WHERE id IN (?,?)').bind('header','footer').all();
+ for(const row of rows.results){const schema=docs.get(row.id);if(schema&&row.published)await applyContent(rewriter,schema.fields,JSON.parse(row.published));}
+ const sourceHeaders=new Headers(page.headers);sourceHeaders.set('Content-Type','text/html; charset=utf-8');
+ const result=rewriter.transform(new Response(page.body,{status:page.status,headers:sourceHeaders}));
+ return new Response(result.body,{status:404,headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store','X-Robots-Tag':'noindex, nofollow'}});
+}
 async function render(req:Request,env:CmsEnv,preview=false) {
  const url=new URL(req.url);url.searchParams.delete('preview');
+ const legacyService=url.pathname.match(/^\/services\/([a-z0-9-]+)\/?$/);
+ if(legacyService){url.pathname='/'+legacyService[1]+'/';return Response.redirect(url.toString(),301);}
+ const serviceMatch=url.pathname.match(/^\/([a-z0-9-]+)\/?$/);
+ const staticPage=catalog.documents.some(d=>!d.id.startsWith('services--')&&d.route===('/'+serviceMatch?.[1]+'/'));
+ if(serviceMatch&&!staticPage){const dynamic=await renderService(req,env,serviceMatch[1],preview);if(dynamic)return dynamic.status===404?notFound(req,env):dynamic;}
  const asset=await env.ASSETS.fetch(new Request(url,req));
+ if(asset.status===404||url.pathname==='/404.html'||url.pathname==='/404/')return notFound(req,env);
  if(!asset.headers.get('content-type')?.includes('text/html')||asset.status!==200) return asset;
  const route=url.pathname.endsWith('/index.html')?url.pathname.slice(0,-10):url.pathname.endsWith('/')?url.pathname:url.pathname+'/';
  const doc=catalog.documents.find(d=>d.route===route&&!['header','footer'].includes(d.id));
@@ -30,6 +46,7 @@ async function render(req:Request,env:CmsEnv,preview=false) {
   const schema=docs.get(row.id);
   await applyContent(rewriter,schema.fields,data);
  }
+ if(doc.id==='services-and-fees'){const services=await publishedServices(env,preview);if(services)rewriter.on('.services-cards',{element(el){el.setInnerContent(serviceCards(services),{html:true});}});}
  const result=rewriter.transform(asset);const headers=new Headers(result.headers);
  headers.set('Cache-Control','no-store');headers.set('Netlify-CDN-Cache-Control','no-store');headers.set('CDN-Cache-Control','no-store');headers.set('X-Content-Type-Options','nosniff');
  const publication=rows.results.filter(row=>row.published).sort((a,b)=>a.id.localeCompare(b.id)).map(row=>[row.id,row.published_at,row.published]);
@@ -60,6 +77,7 @@ export default {async fetch(req:Request,env:CmsEnv){
   if(p.startsWith('/api/')) {
    if(!['GET','HEAD'].includes(req.method)&&!trustedOrigin(req,env))return json({error:'Request origin not allowed'},403);
    if(Number(req.headers.get('content-length')||0)>6*1024*1024)return json({error:'Upload is too large'},413);
+   if(p==='/api/services'||p.startsWith('/api/services/'))return await serviceApi(req,env,email);
    if(p==='/api/session'&&req.method==='GET')return json({email,local:env.LOCAL_DEVELOPMENT==='true'});
    if(p==='/api/pages'&&req.method==='GET') {
     const rows=await env.DB.prepare('SELECT id,revision,updated_at,published_at FROM documents').all();
@@ -102,6 +120,8 @@ export default {async fetch(req:Request,env:CmsEnv){
    }
    return json({error:'API route not found'},404);
   }
+  const servicePreview=p.match(/^\/admin\/service-preview\/([a-z0-9-]+)\/?$/);
+  if(servicePreview)return (await renderService(req,env,servicePreview[1],true))||new Response("Save a services draft before previewing.",{status:404});
   if(p.startsWith('/admin/preview/')){const target=new URL(p.slice('/admin/preview'.length),url);return render(new Request(target,req),env,true);}
   if(url.searchParams.has('preview'))return render(req,env,true);
   if(p==='/admin'||p.startsWith('/admin/')) {

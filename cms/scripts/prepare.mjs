@@ -1,3 +1,4 @@
+import serviceSeeds from '../src/data/services.json' with {type:'json'};
 import {nameEditorSections} from './editor-labels.mjs';
 import {refinePageEditor} from './page-editor-schema.mjs';
 import {prepareEditorStructure,finaliseEditorSchema,decorateLinkArrows,orderEditorFields} from './editor-audit.mjs';
@@ -25,7 +26,7 @@ async function scan(dir) {
   if(e.name==='admin' || e.name==='admin-assets') continue;
   const file=path.join(dir,e.name);
   if(e.isDirectory()) await scan(file);
-  else if(e.name.endsWith('.html')) await instrument(file);
+  else if(e.name.endsWith('.html')&&e.name!=='404.html') await instrument(file);
  }
 }
 const globals = {};
@@ -33,7 +34,8 @@ async function instrument(file) {
  const html=(await readFile(file,'utf8')).replace(/\/_astro\/[^\"'\s<>]+/g, value=>value.toLowerCase()), $=load(html);
  const relative=path.relative(out,file).replaceAll('\\','/');
  const route='/'+relative.replace(/index\.html$/,'');
- const id=route==='/'?'home-new':route.replace(/^\/|\/$/g,'').replaceAll('/','--');
+ const serviceSlug=route.replace(/^\/|\/$/g,'');
+ const id=serviceSeeds.some(s=>s.slug===serviceSlug)?'services--'+serviceSlug:route==='/'?'home-new':route.replace(/^\/|\/$/g,'').replaceAll('/','--');
  const title=$('title').text().split('|')[0].trim();
  const doc={id,title: id==='home-new'?'Home':id==='v2'?'Home V2':title,route,fields:[]};
  for(const scope of ['header','main','footer']) {
@@ -143,12 +145,14 @@ async function instrument(file) {
     for(const field of fields)if(controlIds.has(field.id))field.hiddenFromEditor=true;
    }
    // Retire rendered elements after assigning IDs so saved CMS content stays aligned.
-   if(['services-and-fees','home-new','about-me','how-i-can-help-you','areas-covered','contact','off-market-homes-hertfordshire'].includes(id)){
+   if(id.startsWith('services--')||['services-and-fees','home-new','about-me','how-i-can-help-you','areas-covered','contact','off-market-homes-hertfordshire'].includes(id)){
     const retired=container.find('[data-retired]'),keys=new Set();
     retired.find('*').addBack().each((_,el)=>{for(const [attr,value]of Object.entries(el.attribs||{}))if(attr.startsWith('data-cms'))keys.add(value);});
     for(const field of fields)if(keys.has(field.id)||field.legacyIds?.some(key=>keys.has(key)))field.hiddenFromEditor=true;
     retired.remove();
    }
+   // Instrument new FAQs last to preserve saved field IDs, then place them before the CTA.
+   if(id==='services-and-fees')container.find('[data-services-faq]').insertBefore(container.find('.services-cta'));
    refinePageEditor({$,container,fields,id});
    finaliseEditorSchema({$,container,fields,id,scope});
    orderEditorFields({$,container,fields});

@@ -84,13 +84,13 @@ import SiteLayout from "../../layouts/SiteLayout.astro";
         <div><p class="eyebrow">Kind words from my clients</p><span class="rule"></span><h2 id="reviews-title">In their words.</h2></div>
 
       </div>
-      <div class="reviews__track" tabindex="0" aria-label="Client reviews">
+      <div class="reviews__slider"><button class="reviews__arrow reviews__arrow--prev" type="button" aria-label="Previous reviews" aria-controls="about-reviews"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m14 5-7 7 7 7"/></svg></button><div id="about-reviews" class="reviews__track" tabindex="0" aria-label="Client reviews">
         <article class="review"><div><span class="stars" aria-label="Five stars">★★★★★</span><blockquote>“Emma is quite simply exceptional at what she does.”</blockquote></div><cite><b>Mark Sheldon</b></cite></article>
         <article class="review"><div><span class="stars" aria-label="Five stars">★★★★★</span><blockquote>“Emma has been brilliant to have in our corner across two properties now.”</blockquote></div><cite><b>Oriel Gordon</b></cite></article>
         <article class="review"><div><span class="stars" aria-label="Five stars">★★★★★</span><blockquote>“Working with Emma was a great experience from start to finish.”</blockquote></div><cite><b>Andy Clark</b></cite></article>
         <article class="review"><div><span class="stars" aria-label="Five stars">★★★★★</span><blockquote>“Emma knew what we needed before even we did and we are so grateful.”</blockquote></div><cite><b>Anna Touschek</b></cite></article>
         <article class="review"><div><span class="stars" aria-label="Five stars">★★★★★</span><blockquote>“We would never even have thought to view our new house without Emma's guidance.”</blockquote></div><cite><b>Nick Daly</b></cite></article>
-      </div>
+      </div><button class="reviews__arrow reviews__arrow--next" type="button" aria-label="Next reviews" aria-controls="about-reviews"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m10 5 7 7-7 7"/></svg></button></div>
     </div>
   </section>
 
@@ -103,10 +103,10 @@ import SiteLayout from "../../layouts/SiteLayout.astro";
         <p>And if you would rather talk it through, I’m always happy to hear about your plans.</p>
       </div>
       <div class="reveal">
-        <details open=""><summary>Will I work with you directly?</summary><p>Yes. My business is personal: you work directly with me throughout the search. I take on a small number of clients and avoid searches that would put my clients in direct competition with each other.</p></details>
-        <details><summary>Can you help if I don’t know the area?</summary><p>Yes. We can start with what matters to you rather than a postcode. I help you focus your search across Hertfordshire, west Essex and South Cambridgeshire, considering how each location could work for your life.</p></details>
-        <details><summary>What does a buying agent do?</summary><p>I represent you, the buyer. I help define your brief, find and assess suitable homes, negotiate a purchase and support you through to completion. The selling agent represents the seller; I am there to look after your interests.</p></details>
-        <details><summary>How do I get started?</summary><p>Call or email me and tell me a little about your plans. We can discuss where you are looking, your timing and the support you need. I will explain my service and agree the fee arrangement with you before any work begins.</p></details>
+        <details name="about-faq" open=""><summary>Will I work with you directly?</summary><p>Yes. My business is personal: you work directly with me throughout the search. I take on a small number of clients and avoid searches that would put my clients in direct competition with each other.</p></details>
+        <details name="about-faq"><summary>Can you help if I don’t know the area?</summary><p>Yes. We can start with what matters to you rather than a postcode. I help you focus your search across Hertfordshire, west Essex and South Cambridgeshire, considering how each location could work for your life.</p></details>
+        <details name="about-faq"><summary>What does a buying agent do?</summary><p>I represent you, the buyer. I help define your brief, find and assess suitable homes, negotiate a purchase and support you through to completion. The selling agent represents the seller; I am there to look after your interests.</p></details>
+        <details name="about-faq"><summary>How do I get started?</summary><p>Call or email me and tell me a little about your plans. We can discuss where you are looking, your timing and the support you need. I will explain my service and agree the fee arrangement with you before any work begins.</p></details>
       </div>
     </div>
   </section>

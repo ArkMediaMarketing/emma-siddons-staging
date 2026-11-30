@@ -147,3 +147,16 @@ body.site-refined .offmarket-suitability~.offmarket-questions{margin-top:130px}
  body.site-refined .offmarket-suitability svg{width:30px;height:30px}
  body.site-refined .offmarket-cta__card{padding:28px 20px}
 }
+
+/* Tablet section spacing; desktop stays 130px and mobile stays 80px. */
+@media (min-width:761px) and (max-width:1024px){
+body.site-refined .offmarket-page>section+section,
+body.site-refined .offmarket-benefits+#how-it-works,
+body.site-refined .offmarket-process,
+body.site-refined .offmarket-process+section,
+body.site-refined .offmarket-suitability,
+body.site-refined .offmarket-suitability+section,
+body.site-refined .offmarket-suitability~.offmarket-questions{margin-top:100px}
+body.site-refined .offmarket-page>.offmarket-cta{padding-bottom:100px}
+body.site-refined .offmarket-page>.offmarket-benefits{margin-top:0}
+}

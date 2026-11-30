@@ -154,3 +154,10 @@ body.site-refined .areas-approach__steps li>div{grid-column:1/-1;padding-left:0;
 body.site-refined .areas-approach__quote{padding:24px 20px}
 body.site-refined .areas-cta__card{padding:28px 20px}
 }
+
+/* Tablet section spacing; desktop stays 130px and mobile stays 80px. */
+@media (min-width:761px) and (max-width:1024px){
+body.site-refined .areas-page .areas-overview{padding-top:100px}
+body.site-refined .areas-page .areas-approach{margin-top:100px}
+body.site-refined .areas-page .areas-cta{margin-top:100px;padding-bottom:100px}
+}

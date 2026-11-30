@@ -134,3 +134,14 @@
 .about-brief .review { justify-content: flex-start; gap: 16px; }
 .about-brief .review cite { margin-top: auto; font: 16px/1.5 var(--serif); }
 .about-brief .review cite b { font-size: 16px; }
+
+.about-brief .reviews__slider{position:relative}
+.about-brief .reviews__arrow{position:absolute;top:-78px;transform:none;width:44px;height:44px;display:grid;place-items:center;border:1px solid #344d3d;background:#fff;color:#344d3d;border-radius:50%;cursor:pointer;z-index:1}
+.about-brief .reviews__arrow--prev{right:56px}.about-brief .reviews__arrow--next{right:0}
+.about-brief .reviews__arrow:hover:not(:disabled){background:#344d3d;color:#fff}
+.about-brief .reviews__arrow:disabled{opacity:.35;cursor:default}
+.about-brief .reviews__arrow:focus-visible,.about-brief .reviews__track:focus-visible{outline:2px solid #344d3d;outline-offset:4px}
+.about-brief .reviews__track{cursor:grab}
+.about-brief .reviews__track.is-dragging{cursor:grabbing;scroll-behavior:auto;scroll-snap-type:none;user-select:none}
+@media(max-width:767px){.about-brief .reviews__slider{padding-top:0}.about-brief .reviews__arrow{display:none}}
+@media(prefers-reduced-motion:reduce){.about-brief .reviews__track{scroll-behavior:auto}}
