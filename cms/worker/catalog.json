@@ -22845,7 +22845,8 @@
           "label": "Button Text",
           "section": "Banner",
           "value": "Which sounds like you?",
-          "editorOrder": 10011
+          "hiddenFromEditor": true,
+          "editorOrder": 19000
         },
         {
           "id": "how-i-can-help-you-text-29",
@@ -22854,7 +22855,7 @@
           "section": "Your situation",
           "value": "Help with your home search",
           "editorGroup": "how-i-can-help-you-rich-22",
-          "editorOrder": 20014
+          "editorOrder": 20012
         },
         {
           "id": "how-i-can-help-you-text-30",
@@ -22863,7 +22864,7 @@
           "section": "Your situation",
           "value": "Which sounds like you?",
           "editorGroup": "how-i-can-help-you-rich-23",
-          "editorOrder": 20016
+          "editorOrder": 20014
         },
         {
           "id": "how-i-can-help-you-text-31",
@@ -22871,7 +22872,7 @@
           "label": "Finding time tab label",
           "section": "Your situation",
           "value": "I’m short of time",
-          "editorOrder": 20017
+          "editorOrder": 20015
         },
         {
           "id": "how-i-can-help-you-text-32",
@@ -22879,7 +22880,7 @@
           "label": "Choosing an area tab label",
           "section": "Your situation",
           "value": "I’m new to the area",
-          "editorOrder": 20018
+          "editorOrder": 20016
         },
         {
           "id": "how-i-can-help-you-text-33",
@@ -22887,7 +22888,7 @@
           "label": "Off-market opportunities tab label",
           "section": "Your situation",
           "value": "The right home hasn’t appeared",
-          "editorOrder": 20019
+          "editorOrder": 20017
         },
         {
           "id": "how-i-can-help-you-text-34",
@@ -22895,7 +22896,7 @@
           "label": "Privacy and discretion tab label",
           "section": "Your situation",
           "value": "I’d rather keep my search low-key",
-          "editorOrder": 20020
+          "editorOrder": 20018
         },
         {
           "id": "how-i-can-help-you-text-35",
@@ -22903,7 +22904,7 @@
           "label": "Independent support tab label",
           "section": "Your situation",
           "value": "I want someone to negotiate for me",
-          "editorOrder": 20021
+          "editorOrder": 20019
         },
         {
           "id": "how-i-can-help-you-text-36",
@@ -22912,7 +22913,7 @@
           "section": "Your situation",
           "value": "Time saved",
           "editorGroup": "how-i-can-help-you-rich-24",
-          "editorOrder": 20023
+          "editorOrder": 20021
         },
         {
           "id": "how-i-can-help-you-text-37",
@@ -22921,7 +22922,7 @@
           "section": "Your situation",
           "value": "House hunting is hugely time-consuming.",
           "editorGroup": "how-i-can-help-you-rich-25",
-          "editorOrder": 20025
+          "editorOrder": 20023
         },
         {
           "id": "how-i-can-help-you-text-38",
@@ -22930,7 +22931,7 @@
           "section": "Your situation",
           "value": "I research your search area, liaise with agents and preview properties on your behalf, so you can focus on the homes worth a closer look.",
           "editorGroup": "how-i-can-help-you-rich-26",
-          "editorOrder": 20028
+          "editorOrder": 20026
         },
         {
           "id": "how-i-can-help-you-text-39",
@@ -22939,7 +22940,7 @@
           "section": "Your situation",
           "value": "I can join you at viewings to discuss the layout, condition and questions to raise with the selling agent.",
           "editorGroup": "how-i-can-help-you-rich-27",
-          "editorOrder": 20030
+          "editorOrder": 20028
         },
         {
           "id": "how-i-can-help-you-text-40",
@@ -22948,7 +22949,7 @@
           "section": "Your situation",
           "value": "Search area researched for you",
           "editorGroup": "how-i-can-help-you-repeater-1",
-          "editorOrder": 20032
+          "editorOrder": 20030
         },
         {
           "id": "how-i-can-help-you-text-41",
@@ -22957,7 +22958,7 @@
           "section": "Your situation",
           "value": "Properties previewed on your behalf",
           "editorGroup": "how-i-can-help-you-repeater-1",
-          "editorOrder": 20033
+          "editorOrder": 20031
         },
         {
           "id": "how-i-can-help-you-text-42",
@@ -22966,7 +22967,7 @@
           "section": "Your situation",
           "value": "The purchase managed through exchange and completion",
           "editorGroup": "how-i-can-help-you-repeater-1",
-          "editorOrder": 20034
+          "editorOrder": 20032
         },
         {
           "id": "how-i-can-help-you-text-43",
@@ -22975,7 +22976,7 @@
           "section": "Your situation",
           "value": "Knowledge of the area",
           "editorGroup": "how-i-can-help-you-rich-28",
-          "editorOrder": 20037
+          "editorOrder": 20035
         },
         {
           "id": "how-i-can-help-you-text-44",
@@ -22984,7 +22985,7 @@
           "section": "Your situation",
           "value": "Get to know the area before you buy.",
           "editorGroup": "how-i-can-help-you-rich-29",
-          "editorOrder": 20039
+          "editorOrder": 20037
         },
         {
           "id": "how-i-can-help-you-text-45",
@@ -22993,7 +22994,7 @@
           "section": "Your situation",
           "value": "I have lived locally for more than 40 years. I know the villages, the communities, the schools, the commute, the shops and definitely the pubs and restaurants.",
           "editorGroup": "how-i-can-help-you-rich-30",
-          "editorOrder": 20042
+          "editorOrder": 20040
         },
         {
           "id": "how-i-can-help-you-text-46",
@@ -23002,7 +23003,7 @@
           "section": "Your situation",
           "value": "I help you assess a property beyond the sales description, including its layout and potential. Country homes can also raise questions about:",
           "editorGroup": "how-i-can-help-you-rich-31",
-          "editorOrder": 20044
+          "editorOrder": 20042
         },
         {
           "id": "how-i-can-help-you-text-47",
@@ -23011,7 +23012,7 @@
           "section": "Your situation",
           "value": "Listed buildings",
           "editorGroup": "how-i-can-help-you-repeater-2",
-          "editorOrder": 20046
+          "editorOrder": 20044
         },
         {
           "id": "how-i-can-help-you-text-48",
@@ -23020,7 +23021,7 @@
           "section": "Your situation",
           "value": "Land boundaries and classifications",
           "editorGroup": "how-i-can-help-you-repeater-2",
-          "editorOrder": 20047
+          "editorOrder": 20045
         },
         {
           "id": "how-i-can-help-you-text-49",
@@ -23029,7 +23030,7 @@
           "section": "Your situation",
           "value": "Off-mains drainage and public footpaths",
           "editorGroup": "how-i-can-help-you-repeater-2",
-          "editorOrder": 20048
+          "editorOrder": 20046
         },
         {
           "id": "how-i-can-help-you-text-50",
@@ -23038,7 +23039,7 @@
           "section": "Your situation",
           "value": "Access to off-market homes",
           "editorGroup": "how-i-can-help-you-rich-32",
-          "editorOrder": 20051
+          "editorOrder": 20049
         },
         {
           "id": "how-i-can-help-you-text-51",
@@ -23047,7 +23048,7 @@
           "section": "Your situation",
           "value": "Finding homes before they are advertised.",
           "editorGroup": "how-i-can-help-you-rich-33",
-          "editorOrder": 20053
+          "editorOrder": 20051
         },
         {
           "id": "how-i-can-help-you-text-52",
@@ -23056,7 +23057,7 @@
           "section": "Your situation",
           "value": "Not every home appears on a property portal. I work hard to find homes being sold “off” or “pre” market: through word of mouth, my existing relationships with other agents and direct approaches to homeowners.",
           "editorGroup": "how-i-can-help-you-rich-34",
-          "editorOrder": 20056
+          "editorOrder": 20054
         },
         {
           "id": "how-i-can-help-you-text-53",
@@ -23065,7 +23066,7 @@
           "section": "Your situation",
           "value": "Off-market availability varies, so I cannot promise a particular home will be available.",
           "editorGroup": "how-i-can-help-you-rich-35",
-          "editorOrder": 20058
+          "editorOrder": 20056
         },
         {
           "id": "how-i-can-help-you-text-54",
@@ -23074,7 +23075,7 @@
           "section": "Your situation",
           "value": "Independence and discretion",
           "editorGroup": "how-i-can-help-you-rich-36",
-          "editorOrder": 20061
+          "editorOrder": 20059
         },
         {
           "id": "how-i-can-help-you-text-55",
@@ -23083,7 +23084,7 @@
           "section": "Your situation",
           "value": "On your side, and discreet.",
           "editorGroup": "how-i-can-help-you-rich-37",
-          "editorOrder": 20063
+          "editorOrder": 20061
         },
         {
           "id": "how-i-can-help-you-text-56",
@@ -23092,7 +23093,7 @@
           "section": "Your situation",
           "value": "Selling agents serve the needs of sellers, not buyers. As an independent buying agent I have complete autonomy from selling agents, and I look out for you and you alone.",
           "editorGroup": "how-i-can-help-you-rich-38",
-          "editorOrder": 20066
+          "editorOrder": 20064
         },
         {
           "id": "how-i-can-help-you-text-57",
@@ -23101,7 +23102,7 @@
           "section": "Your situation",
           "value": "If you would rather remain anonymous or keep your search low-key, I offer complete discretion.",
           "editorGroup": "how-i-can-help-you-rich-39",
-          "editorOrder": 20068
+          "editorOrder": 20066
         },
         {
           "id": "how-i-can-help-you-text-58",
@@ -23110,7 +23111,7 @@
           "section": "Your situation",
           "value": "Negotiation",
           "editorGroup": "how-i-can-help-you-rich-40",
-          "editorOrder": 20071
+          "editorOrder": 20069
         },
         {
           "id": "how-i-can-help-you-text-59",
@@ -23119,7 +23120,7 @@
           "section": "Your situation",
           "value": "Help negotiating your purchase.",
           "editorGroup": "how-i-can-help-you-rich-41",
-          "editorOrder": 20073
+          "editorOrder": 20071
         },
         {
           "id": "how-i-can-help-you-text-60",
@@ -23128,7 +23129,7 @@
           "section": "Your situation",
           "value": "I negotiate the price and terms on your behalf, using research into the property and the circumstances of the sale.",
           "editorGroup": "how-i-can-help-you-rich-42",
-          "editorOrder": 20076
+          "editorOrder": 20074
         },
         {
           "id": "how-i-can-help-you-text-61",
@@ -23137,7 +23138,7 @@
           "section": "Your situation",
           "value": "Once you have found a home you want, it can help to have someone else handle negotiations. I research local prices and the circumstances of the sale before advising you.",
           "editorGroup": "how-i-can-help-you-rich-43",
-          "editorOrder": 20078
+          "editorOrder": 20076
         },
         {
           "id": "how-i-can-help-you-text-62",
@@ -23146,7 +23147,7 @@
           "section": "Your situation",
           "value": "I find out why the seller is moving and what terms matter to them. I use that information to negotiate, and advise you if the price or terms do not suit you.",
           "editorGroup": "how-i-can-help-you-rich-44",
-          "editorOrder": 20080
+          "editorOrder": 20078
         },
         {
           "id": "how-i-can-help-you-text-63",
@@ -23155,7 +23156,7 @@
           "section": "Working together",
           "value": "Working together",
           "editorGroup": "how-i-can-help-you-rich-45",
-          "editorOrder": 30083
+          "editorOrder": 30081
         },
         {
           "id": "how-i-can-help-you-text-64",
@@ -23164,7 +23165,7 @@
           "section": "Working together",
           "value": "From the first conversation to completion.",
           "editorGroup": "how-i-can-help-you-rich-46",
-          "editorOrder": 30085
+          "editorOrder": 30083
         },
         {
           "id": "how-i-can-help-you-text-65",
@@ -23173,7 +23174,7 @@
           "section": "Working together",
           "value": "We agree your requirements before the search starts. I then research homes, help you compare them and handle negotiations when you decide to buy.",
           "editorGroup": "how-i-can-help-you-rich-47",
-          "editorOrder": 30088
+          "editorOrder": 30086
         },
         {
           "id": "how-i-can-help-you-text-66",
@@ -23182,7 +23183,7 @@
           "section": "Working together",
           "value": "01",
           "hiddenFromEditor": true,
-          "editorOrder": 30089
+          "editorOrder": 30087
         },
         {
           "id": "how-i-can-help-you-text-67",
@@ -23190,7 +23191,7 @@
           "label": "Listening tab label",
           "section": "Working together",
           "value": "First, I listen",
-          "editorOrder": 30090
+          "editorOrder": 30088
         },
         {
           "id": "how-i-can-help-you-text-68",
@@ -23199,7 +23200,7 @@
           "section": "Working together",
           "value": "02",
           "hiddenFromEditor": true,
-          "editorOrder": 30091
+          "editorOrder": 30089
         },
         {
           "id": "how-i-can-help-you-text-69",
@@ -23207,7 +23208,7 @@
           "label": "Research tab label",
           "section": "Working together",
           "value": "I look beyond the listings",
-          "editorOrder": 30092
+          "editorOrder": 30090
         },
         {
           "id": "how-i-can-help-you-text-70",
@@ -23216,7 +23217,7 @@
           "section": "Working together",
           "value": "03",
           "hiddenFromEditor": true,
-          "editorOrder": 30093
+          "editorOrder": 30091
         },
         {
           "id": "how-i-can-help-you-text-71",
@@ -23224,7 +23225,7 @@
           "label": "Property assessment tab label",
           "section": "Working together",
           "value": "I help you make sense of the options",
-          "editorOrder": 30094
+          "editorOrder": 30092
         },
         {
           "id": "how-i-can-help-you-text-72",
@@ -23233,7 +23234,7 @@
           "section": "Working together",
           "value": "04",
           "hiddenFromEditor": true,
-          "editorOrder": 30095
+          "editorOrder": 30093
         },
         {
           "id": "how-i-can-help-you-text-73",
@@ -23241,7 +23242,7 @@
           "label": "Negotiation tab label",
           "section": "Working together",
           "value": "I negotiate on your behalf",
-          "editorOrder": 30096
+          "editorOrder": 30094
         },
         {
           "id": "how-i-can-help-you-text-74",
@@ -23250,7 +23251,7 @@
           "section": "Working together",
           "value": "05",
           "hiddenFromEditor": true,
-          "editorOrder": 30097
+          "editorOrder": 30095
         },
         {
           "id": "how-i-can-help-you-text-75",
@@ -23258,7 +23259,7 @@
           "label": "Completion tab label",
           "section": "Working together",
           "value": "I stay involved through completion",
-          "editorOrder": 30098
+          "editorOrder": 30096
         },
         {
           "id": "how-i-can-help-you-text-76",
@@ -23267,7 +23268,7 @@
           "section": "Working together",
           "value": "01",
           "hiddenFromEditor": true,
-          "editorOrder": 30099
+          "editorOrder": 30097
         },
         {
           "id": "how-i-can-help-you-text-77",
@@ -23276,7 +23277,7 @@
           "section": "Working together",
           "value": "First, I listen",
           "editorGroup": "how-i-can-help-you-rich-48",
-          "editorOrder": 30101
+          "editorOrder": 30099
         },
         {
           "id": "how-i-can-help-you-text-78",
@@ -23285,7 +23286,7 @@
           "section": "Working together",
           "value": "We talk about the home you want, the way you live and the areas you are considering. I help you turn your priorities into a clear search brief, including what you can be flexible about.",
           "editorGroup": "how-i-can-help-you-rich-49",
-          "editorOrder": 30104
+          "editorOrder": 30102
         },
         {
           "id": "how-i-can-help-you-text-79",
@@ -23294,7 +23295,7 @@
           "section": "Working together",
           "value": "02",
           "hiddenFromEditor": true,
-          "editorOrder": 30105
+          "editorOrder": 30103
         },
         {
           "id": "how-i-can-help-you-text-80",
@@ -23303,7 +23304,7 @@
           "section": "Working together",
           "value": "I look beyond the listings",
           "editorGroup": "how-i-can-help-you-rich-50",
-          "editorOrder": 30107
+          "editorOrder": 30105
         },
         {
           "id": "how-i-can-help-you-text-81",
@@ -23312,7 +23313,7 @@
           "section": "Working together",
           "value": "I research the market and speak with local agents and contacts. Alongside publicly advertised homes, I look for opportunities being discussed privately or before they come to market.",
           "editorGroup": "how-i-can-help-you-rich-51",
-          "editorOrder": 30110
+          "editorOrder": 30108
         },
         {
           "id": "how-i-can-help-you-text-82",
@@ -23321,7 +23322,7 @@
           "section": "Working together",
           "value": "03",
           "hiddenFromEditor": true,
-          "editorOrder": 30111
+          "editorOrder": 30109
         },
         {
           "id": "how-i-can-help-you-text-83",
@@ -23330,7 +23331,7 @@
           "section": "Working together",
           "value": "I help you make sense of the options",
           "editorGroup": "how-i-can-help-you-rich-52",
-          "editorOrder": 30113
+          "editorOrder": 30111
         },
         {
           "id": "how-i-can-help-you-text-84",
@@ -23339,7 +23340,7 @@
           "section": "Working together",
           "value": "I can preview homes to save you time and join you at viewings. We compare each property with your brief and discuss any questions that need further investigation.",
           "editorGroup": "how-i-can-help-you-rich-53",
-          "editorOrder": 30116
+          "editorOrder": 30114
         },
         {
           "id": "how-i-can-help-you-text-85",
@@ -23348,7 +23349,7 @@
           "section": "Working together",
           "value": "04",
           "hiddenFromEditor": true,
-          "editorOrder": 30117
+          "editorOrder": 30115
         },
         {
           "id": "how-i-can-help-you-text-86",
@@ -23357,7 +23358,7 @@
           "section": "Working together",
           "value": "I negotiate on your behalf",
           "editorGroup": "how-i-can-help-you-rich-54",
-          "editorOrder": 30119
+          "editorOrder": 30117
         },
         {
           "id": "how-i-can-help-you-text-87",
@@ -23366,7 +23367,7 @@
           "section": "Working together",
           "value": "When you decide to make an offer, I research the sale and negotiate the price and terms on your behalf.",
           "editorGroup": "how-i-can-help-you-rich-55",
-          "editorOrder": 30122
+          "editorOrder": 30120
         },
         {
           "id": "how-i-can-help-you-text-88",
@@ -23375,7 +23376,7 @@
           "section": "Working together",
           "value": "05",
           "hiddenFromEditor": true,
-          "editorOrder": 30123
+          "editorOrder": 30121
         },
         {
           "id": "how-i-can-help-you-text-89",
@@ -23384,7 +23385,7 @@
           "section": "Working together",
           "value": "I stay involved through completion",
           "editorGroup": "how-i-can-help-you-rich-56",
-          "editorOrder": 30125
+          "editorOrder": 30123
         },
         {
           "id": "how-i-can-help-you-text-90",
@@ -23393,7 +23394,7 @@
           "section": "Working together",
           "value": "I stay in touch with the agents, solicitors and other professionals, follow up on progress and help you understand what needs to happen before exchange and completion.",
           "editorGroup": "how-i-can-help-you-rich-57",
-          "editorOrder": 30128
+          "editorOrder": 30126
         },
         {
           "id": "how-i-can-help-you-text-91",
@@ -23402,7 +23403,7 @@
           "section": "Independent advice",
           "value": "As a buying agent, I work for you. My advice is independent of the seller and the selling agent.",
           "editorGroup": "how-i-can-help-you-rich-58",
-          "editorOrder": 40131
+          "editorOrder": 40129
         },
         {
           "id": "how-i-can-help-you-text-92",
@@ -23410,7 +23411,7 @@
           "label": "Button Text",
           "section": "Independent advice",
           "value": "Read about my service and fees ",
-          "editorOrder": 40133
+          "editorOrder": 40131
         },
         {
           "id": "how-i-can-help-you-text-93",
@@ -23419,7 +23420,7 @@
           "section": "Contact CTA",
           "value": "Let’s talk about your next home.",
           "editorGroup": "how-i-can-help-you-rich-59",
-          "editorOrder": 50135
+          "editorOrder": 50133
         },
         {
           "id": "how-i-can-help-you-text-94",
@@ -23428,7 +23429,7 @@
           "section": "Contact CTA",
           "value": "Tell me what you are looking for, and I’ll explain how I can help.",
           "editorGroup": "how-i-can-help-you-rich-60",
-          "editorOrder": 50138
+          "editorOrder": 50136
         },
         {
           "id": "how-i-can-help-you-text-95",
@@ -23436,7 +23437,7 @@
           "label": "Phone number",
           "section": "Contact CTA",
           "value": "07702 630983",
-          "editorOrder": 50140
+          "editorOrder": 50138
         },
         {
           "id": "how-i-can-help-you-text-96",
@@ -23444,7 +23445,7 @@
           "label": "Email address",
           "section": "Contact CTA",
           "value": "info@emmasiddons.com",
-          "editorOrder": 50142
+          "editorOrder": 50140
         },
         {
           "id": "how-i-can-help-you-image-0",
@@ -23467,7 +23468,7 @@
             "src": "/images/help-hero-country-house-6bae513f.webp",
             "alt": "An ivy-covered country house with a landscaped garden"
           },
-          "editorOrder": 10012
+          "editorOrder": 10010
         },
         {
           "id": "how-i-can-help-you-image-2",
@@ -23478,7 +23479,7 @@
             "src": "/images/chp-6781-emma-viewing-home.webp",
             "alt": "Emma Siddons looking at a home from the pavement"
           },
-          "editorOrder": 20035
+          "editorOrder": 20033
         },
         {
           "id": "how-i-can-help-you-image-3",
@@ -23489,7 +23490,7 @@
             "src": "/images/help-situations-2.webp",
             "alt": "Much Hadham village sign beside a traditional house"
           },
-          "editorOrder": 20049
+          "editorOrder": 20047
         },
         {
           "id": "how-i-can-help-you-image-4",
@@ -23500,7 +23501,7 @@
             "src": "/images/help-situations-3.webp",
             "alt": "A country house beyond a pond and a tree-lined garden"
           },
-          "editorOrder": 20059
+          "editorOrder": 20057
         },
         {
           "id": "how-i-can-help-you-image-5",
@@ -23511,7 +23512,7 @@
             "src": "/images/help-situations-4.webp",
             "alt": "Emma Siddons outdoors in Hertfordshire"
           },
-          "editorOrder": 20069
+          "editorOrder": 20067
         },
         {
           "id": "how-i-can-help-you-image-6",
@@ -23522,7 +23523,7 @@
             "src": "/images/help-situations-5.webp",
             "alt": "Emma Siddons seated on a leather sofa with her laptop"
           },
-          "editorOrder": 20081
+          "editorOrder": 20079
         },
         {
           "id": "how-i-can-help-you-link-0",
@@ -23592,7 +23593,8 @@
           "label": "Button URL",
           "section": "Banner",
           "value": "#situations",
-          "editorOrder": 10010
+          "hiddenFromEditor": true,
+          "editorOrder": 19000
         },
         {
           "id": "how-i-can-help-you-link-6",
@@ -23603,7 +23605,7 @@
           "label": "Button URL",
           "section": "Independent advice",
           "value": "/services-and-fees/",
-          "editorOrder": 40132
+          "editorOrder": 40130
         },
         {
           "id": "how-i-can-help-you-link-7",
@@ -23614,7 +23616,7 @@
           "label": "Button URL",
           "section": "Contact CTA",
           "value": "tel:+447702630983",
-          "editorOrder": 50139
+          "editorOrder": 50137
         },
         {
           "id": "how-i-can-help-you-link-8",
@@ -23625,7 +23627,7 @@
           "label": "Button URL",
           "section": "Contact CTA",
           "value": "mailto:info@emmasiddons.com",
-          "editorOrder": 50141
+          "editorOrder": 50139
         },
         {
           "id": "how-i-can-help-you-rich-0",
@@ -23959,7 +23961,7 @@
             "how-i-can-help-you-text-29"
           ],
           "paragraph": false,
-          "editorOrder": 20013
+          "editorOrder": 20011
         },
         {
           "id": "how-i-can-help-you-rich-23",
@@ -23972,7 +23974,7 @@
             "how-i-can-help-you-text-30"
           ],
           "paragraph": false,
-          "editorOrder": 20015
+          "editorOrder": 20013
         },
         {
           "id": "how-i-can-help-you-rich-24",
@@ -23985,7 +23987,7 @@
             "how-i-can-help-you-text-36"
           ],
           "paragraph": false,
-          "editorOrder": 20022
+          "editorOrder": 20020
         },
         {
           "id": "how-i-can-help-you-rich-25",
@@ -23998,7 +24000,7 @@
             "how-i-can-help-you-text-37"
           ],
           "paragraph": false,
-          "editorOrder": 20024
+          "editorOrder": 20022
         },
         {
           "id": "how-i-can-help-you-rich-26",
@@ -24012,7 +24014,7 @@
           ],
           "paragraph": true,
           "editorGroup": "how-i-can-help-you-prose-9",
-          "editorOrder": 20027
+          "editorOrder": 20025
         },
         {
           "id": "how-i-can-help-you-rich-27",
@@ -24026,7 +24028,7 @@
           ],
           "paragraph": true,
           "editorGroup": "how-i-can-help-you-prose-9",
-          "editorOrder": 20029
+          "editorOrder": 20027
         },
         {
           "id": "how-i-can-help-you-rich-28",
@@ -24039,7 +24041,7 @@
             "how-i-can-help-you-text-43"
           ],
           "paragraph": false,
-          "editorOrder": 20036
+          "editorOrder": 20034
         },
         {
           "id": "how-i-can-help-you-rich-29",
@@ -24052,7 +24054,7 @@
             "how-i-can-help-you-text-44"
           ],
           "paragraph": false,
-          "editorOrder": 20038
+          "editorOrder": 20036
         },
         {
           "id": "how-i-can-help-you-rich-30",
@@ -24066,7 +24068,7 @@
           ],
           "paragraph": true,
           "editorGroup": "how-i-can-help-you-prose-10",
-          "editorOrder": 20041
+          "editorOrder": 20039
         },
         {
           "id": "how-i-can-help-you-rich-31",
@@ -24080,7 +24082,7 @@
           ],
           "paragraph": true,
           "editorGroup": "how-i-can-help-you-prose-10",
-          "editorOrder": 20043
+          "editorOrder": 20041
         },
         {
           "id": "how-i-can-help-you-rich-32",
@@ -24093,7 +24095,7 @@
             "how-i-can-help-you-text-50"
           ],
           "paragraph": false,
-          "editorOrder": 20050
+          "editorOrder": 20048
         },
         {
           "id": "how-i-can-help-you-rich-33",
@@ -24106,7 +24108,7 @@
             "how-i-can-help-you-text-51"
           ],
           "paragraph": false,
-          "editorOrder": 20052
+          "editorOrder": 20050
         },
         {
           "id": "how-i-can-help-you-rich-34",
@@ -24120,7 +24122,7 @@
           ],
           "paragraph": true,
           "editorGroup": "how-i-can-help-you-prose-11",
-          "editorOrder": 20055
+          "editorOrder": 20053
         },
         {
           "id": "how-i-can-help-you-rich-35",
@@ -24134,7 +24136,7 @@
           ],
           "paragraph": true,
           "editorGroup": "how-i-can-help-you-prose-11",
-          "editorOrder": 20057
+          "editorOrder": 20055
         },
         {
           "id": "how-i-can-help-you-rich-36",
@@ -24147,7 +24149,7 @@
             "how-i-can-help-you-text-54"
           ],
           "paragraph": false,
-          "editorOrder": 20060
+          "editorOrder": 20058
         },
         {
           "id": "how-i-can-help-you-rich-37",
@@ -24160,7 +24162,7 @@
             "how-i-can-help-you-text-55"
           ],
           "paragraph": false,
-          "editorOrder": 20062
+          "editorOrder": 20060
         },
         {
           "id": "how-i-can-help-you-rich-38",
@@ -24174,7 +24176,7 @@
           ],
           "paragraph": true,
           "editorGroup": "how-i-can-help-you-prose-12",
-          "editorOrder": 20065
+          "editorOrder": 20063
         },
         {
           "id": "how-i-can-help-you-rich-39",
@@ -24188,7 +24190,7 @@
           ],
           "paragraph": true,
           "editorGroup": "how-i-can-help-you-prose-12",
-          "editorOrder": 20067
+          "editorOrder": 20065
         },
         {
           "id": "how-i-can-help-you-rich-40",
@@ -24201,7 +24203,7 @@
             "how-i-can-help-you-text-58"
           ],
           "paragraph": false,
-          "editorOrder": 20070
+          "editorOrder": 20068
         },
         {
           "id": "how-i-can-help-you-rich-41",
@@ -24214,7 +24216,7 @@
             "how-i-can-help-you-text-59"
           ],
           "paragraph": false,
-          "editorOrder": 20072
+          "editorOrder": 20070
         },
         {
           "id": "how-i-can-help-you-rich-42",
@@ -24228,7 +24230,7 @@
           ],
           "paragraph": true,
           "editorGroup": "how-i-can-help-you-prose-13",
-          "editorOrder": 20075
+          "editorOrder": 20073
         },
         {
           "id": "how-i-can-help-you-rich-43",
@@ -24242,7 +24244,7 @@
           ],
           "paragraph": true,
           "editorGroup": "how-i-can-help-you-prose-13",
-          "editorOrder": 20077
+          "editorOrder": 20075
         },
         {
           "id": "how-i-can-help-you-rich-44",
@@ -24256,7 +24258,7 @@
           ],
           "paragraph": true,
           "editorGroup": "how-i-can-help-you-prose-13",
-          "editorOrder": 20079
+          "editorOrder": 20077
         },
         {
           "id": "how-i-can-help-you-rich-45",
@@ -24269,7 +24271,7 @@
             "how-i-can-help-you-text-63"
           ],
           "paragraph": false,
-          "editorOrder": 30082
+          "editorOrder": 30080
         },
         {
           "id": "how-i-can-help-you-rich-46",
@@ -24282,7 +24284,7 @@
             "how-i-can-help-you-text-64"
           ],
           "paragraph": false,
-          "editorOrder": 30084
+          "editorOrder": 30082
         },
         {
           "id": "how-i-can-help-you-rich-47",
@@ -24296,7 +24298,7 @@
           ],
           "paragraph": true,
           "editorGroup": "how-i-can-help-you-prose-14",
-          "editorOrder": 30087
+          "editorOrder": 30085
         },
         {
           "id": "how-i-can-help-you-rich-48",
@@ -24309,7 +24311,7 @@
             "how-i-can-help-you-text-77"
           ],
           "paragraph": false,
-          "editorOrder": 30100
+          "editorOrder": 30098
         },
         {
           "id": "how-i-can-help-you-rich-49",
@@ -24323,7 +24325,7 @@
           ],
           "paragraph": true,
           "editorGroup": "how-i-can-help-you-prose-15",
-          "editorOrder": 30103
+          "editorOrder": 30101
         },
         {
           "id": "how-i-can-help-you-rich-50",
@@ -24336,7 +24338,7 @@
             "how-i-can-help-you-text-80"
           ],
           "paragraph": false,
-          "editorOrder": 30106
+          "editorOrder": 30104
         },
         {
           "id": "how-i-can-help-you-rich-51",
@@ -24350,7 +24352,7 @@
           ],
           "paragraph": true,
           "editorGroup": "how-i-can-help-you-prose-16",
-          "editorOrder": 30109
+          "editorOrder": 30107
         },
         {
           "id": "how-i-can-help-you-rich-52",
@@ -24363,7 +24365,7 @@
             "how-i-can-help-you-text-83"
           ],
           "paragraph": false,
-          "editorOrder": 30112
+          "editorOrder": 30110
         },
         {
           "id": "how-i-can-help-you-rich-53",
@@ -24377,7 +24379,7 @@
           ],
           "paragraph": true,
           "editorGroup": "how-i-can-help-you-prose-17",
-          "editorOrder": 30115
+          "editorOrder": 30113
         },
         {
           "id": "how-i-can-help-you-rich-54",
@@ -24390,7 +24392,7 @@
             "how-i-can-help-you-text-86"
           ],
           "paragraph": false,
-          "editorOrder": 30118
+          "editorOrder": 30116
         },
         {
           "id": "how-i-can-help-you-rich-55",
@@ -24404,7 +24406,7 @@
           ],
           "paragraph": true,
           "editorGroup": "how-i-can-help-you-prose-18",
-          "editorOrder": 30121
+          "editorOrder": 30119
         },
         {
           "id": "how-i-can-help-you-rich-56",
@@ -24417,7 +24419,7 @@
             "how-i-can-help-you-text-89"
           ],
           "paragraph": false,
-          "editorOrder": 30124
+          "editorOrder": 30122
         },
         {
           "id": "how-i-can-help-you-rich-57",
@@ -24431,7 +24433,7 @@
           ],
           "paragraph": true,
           "editorGroup": "how-i-can-help-you-prose-19",
-          "editorOrder": 30127
+          "editorOrder": 30125
         },
         {
           "id": "how-i-can-help-you-rich-58",
@@ -24445,7 +24447,7 @@
           ],
           "paragraph": true,
           "editorGroup": "how-i-can-help-you-prose-20",
-          "editorOrder": 40130
+          "editorOrder": 40128
         },
         {
           "id": "how-i-can-help-you-rich-59",
@@ -24458,7 +24460,7 @@
             "how-i-can-help-you-text-93"
           ],
           "paragraph": false,
-          "editorOrder": 50134
+          "editorOrder": 50132
         },
         {
           "id": "how-i-can-help-you-rich-60",
@@ -24472,7 +24474,7 @@
           ],
           "paragraph": true,
           "editorGroup": "how-i-can-help-you-prose-21",
-          "editorOrder": 50137
+          "editorOrder": 50135
         },
         {
           "id": "how-i-can-help-you-prose-0",
@@ -24665,7 +24667,7 @@
             "how-i-can-help-you-text-38",
             "how-i-can-help-you-text-39"
           ],
-          "editorOrder": 20026
+          "editorOrder": 20024
         },
         {
           "id": "how-i-can-help-you-prose-10",
@@ -24687,7 +24689,7 @@
             "how-i-can-help-you-text-45",
             "how-i-can-help-you-text-46"
           ],
-          "editorOrder": 20040
+          "editorOrder": 20038
         },
         {
           "id": "how-i-can-help-you-prose-11",
@@ -24709,7 +24711,7 @@
             "how-i-can-help-you-text-52",
             "how-i-can-help-you-text-53"
           ],
-          "editorOrder": 20054
+          "editorOrder": 20052
         },
         {
           "id": "how-i-can-help-you-prose-12",
@@ -24731,7 +24733,7 @@
             "how-i-can-help-you-text-56",
             "how-i-can-help-you-text-57"
           ],
-          "editorOrder": 20064
+          "editorOrder": 20062
         },
         {
           "id": "how-i-can-help-you-prose-13",
@@ -24758,7 +24760,7 @@
             "how-i-can-help-you-text-61",
             "how-i-can-help-you-text-62"
           ],
-          "editorOrder": 20074
+          "editorOrder": 20072
         },
         {
           "id": "how-i-can-help-you-prose-14",
@@ -24775,7 +24777,7 @@
           "legacyIds": [
             "how-i-can-help-you-text-65"
           ],
-          "editorOrder": 30086
+          "editorOrder": 30084
         },
         {
           "id": "how-i-can-help-you-prose-15",
@@ -24792,7 +24794,7 @@
           "legacyIds": [
             "how-i-can-help-you-text-78"
           ],
-          "editorOrder": 30102
+          "editorOrder": 30100
         },
         {
           "id": "how-i-can-help-you-prose-16",
@@ -24809,7 +24811,7 @@
           "legacyIds": [
             "how-i-can-help-you-text-81"
           ],
-          "editorOrder": 30108
+          "editorOrder": 30106
         },
         {
           "id": "how-i-can-help-you-prose-17",
@@ -24826,7 +24828,7 @@
           "legacyIds": [
             "how-i-can-help-you-text-84"
           ],
-          "editorOrder": 30114
+          "editorOrder": 30112
         },
         {
           "id": "how-i-can-help-you-prose-18",
@@ -24843,7 +24845,7 @@
           "legacyIds": [
             "how-i-can-help-you-text-87"
           ],
-          "editorOrder": 30120
+          "editorOrder": 30118
         },
         {
           "id": "how-i-can-help-you-prose-19",
@@ -24860,7 +24862,7 @@
           "legacyIds": [
             "how-i-can-help-you-text-90"
           ],
-          "editorOrder": 30126
+          "editorOrder": 30124
         },
         {
           "id": "how-i-can-help-you-prose-20",
@@ -24877,7 +24879,7 @@
           "legacyIds": [
             "how-i-can-help-you-text-91"
           ],
-          "editorOrder": 40129
+          "editorOrder": 40127
         },
         {
           "id": "how-i-can-help-you-prose-21",
@@ -24894,7 +24896,7 @@
           "legacyIds": [
             "how-i-can-help-you-text-94"
           ],
-          "editorOrder": 50136
+          "editorOrder": 50134
         },
         {
           "id": "how-i-can-help-you-repeater-0",
@@ -25495,7 +25497,7 @@
             "how-i-can-help-you-text-41",
             "how-i-can-help-you-text-42"
           ],
-          "editorOrder": 20031
+          "editorOrder": 20029
         },
         {
           "id": "how-i-can-help-you-repeater-2",
@@ -25581,7 +25583,7 @@
             "how-i-can-help-you-text-48",
             "how-i-can-help-you-text-49"
           ],
-          "editorOrder": 20045
+          "editorOrder": 20043
         }
       ]
     },
