@@ -2368,7 +2368,7 @@
           "label": "Main heading",
           "section": "Banner",
           "value": null,
-          "template": "<cms-text data-cms=\"home-new-text-1\">The right home.</cms-text><br><cms-text data-cms=\"home-new-text-2\">The right place.</cms-text><br><em><cms-text data-cms=\"home-new-text-3\">With me by your side.</cms-text></em>",
+          "template": "<span class=\"nh-hero__line\"><cms-text data-cms=\"home-new-text-1\">The right home.</cms-text></span><span class=\"nh-hero__line\"><cms-text data-cms=\"home-new-text-2\">The right place.</cms-text></span><em><cms-text data-cms=\"home-new-text-3\">With me by your side.</cms-text></em>",
           "legacyIds": [
             "home-new-text-1",
             "home-new-text-2",
