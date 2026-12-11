@@ -53,7 +53,7 @@ body.site-refined .offmarket-page>.offmarket-cta{padding:0 0 80px}
 }
 
 /* Off-market banner: inset portrait and quiet green backdrop. */
-body.site-refined .offmarket-page .offmarket-hero{width:100%;max-width:none;margin:0;padding:26px max(var(--content-gutter),calc((100vw - 1440px)/2));background:#233f30;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:70px;align-items:center;color:#fff}
+body.site-refined .offmarket-page .offmarket-hero{width:100%;max-width:none;margin:0;padding:26px max(var(--content-gutter),calc((100vw - var(--content-width))/2));background:#233f30;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:70px;align-items:center;color:#fff}
 body.site-refined .offmarket-hero .page-intro__copy{padding:24px 0;background:transparent;max-width:560px}
 body.site-refined .offmarket-hero .eyebrow{color:#fff;font-size:11px;letter-spacing:2px}
 body.site-refined .offmarket-hero .rule{background:#9cad98;margin:20px 0 28px}
