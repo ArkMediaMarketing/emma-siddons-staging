@@ -3,16 +3,16 @@
     "slug": "consultation-search-brief",
     "title": "Consultation & search brief",
     "heading": "A clear brief. A better starting point.",
-    "intro": "Every good search starts with a conversation. We explore what matters to you, so I can shape a property search around your life, priorities and plans.",
+    "intro": "We discuss where you want to live, what you can spend and what you need from a property, then agree a search brief.",
     "image": "emma-conversation-1600.webp",
     "alt": "Emma in conversation over coffee",
     "label": "Start with what matters",
-    "about": "Your move, understood from the outset.",
+    "about": "Agreeing your requirements",
     "paragraphs": [
-      "We begin by talking through the home you want and the way you want to live. Your preferred locations, budget and timing are part of the picture, alongside the everyday details that make a place feel right.",
-      "Together, we turn those conversations into a focused search brief. We identify your essentials, where you can be flexible and what needs a closer look before the search begins."
+      "We discuss your preferred locations, budget, timing and property requirements. We also cover practical details such as your commute, schools and the space you need.",
+      "We put those requirements into a search brief, separating essentials from preferences. We also agree any questions to resolve before looking at properties."
     ],
-    "included": "A thoughtful foundation for your search.",
+    "included": "What we agree before the search",
     "items": [
       [
         "Your priorities",
@@ -39,7 +39,7 @@
         "Tell me about your move, your buying position and what you hope to find."
       ],
       [
-        "Explore the possibilities",
+        "Compare locations",
         "We discuss locations, essential requirements and the choices you would like help making."
       ],
       [
@@ -65,28 +65,28 @@
   {
     "slug": "home-search-service",
     "title": "Home search service",
-    "heading": "A wider search. A more considered shortlist.",
-    "intro": "Finding the right home takes more than watching the property portals. I combine local knowledge, research and conversations to find opportunities that fit your brief.",
+    "heading": "Finding homes that meet your brief.",
+    "intro": "I research advertised homes and speak to local agents and contacts about properties that may meet your requirements.",
     "image": "braughing.webp",
     "alt": "Character homes in the Hertfordshire village of Braughing",
     "label": "Looking beyond the listings",
-    "about": "Local knowledge, put to work for you.",
+    "about": "Researching your search area",
     "paragraphs": [
-      "I research suitable homes in Hertfordshire, west Essex and South Cambridgeshire, considering publicly marketed properties alongside private and pre-market opportunities where they arise.",
-      "I speak with local agents and contacts, assess the options against your brief and help you focus on homes worth exploring. Availability changes, so the search stays responsive to both the market and your priorities."
+      "I research advertised properties in Hertfordshire, west Essex and South Cambridgeshire, and ask agents and local contacts about homes that may be available privately.",
+      "I assess properties against your brief and discuss which ones to view. We can adjust the search if your requirements or the homes available change."
     ],
     "included": "More focus, with less searching on your own.",
     "items": [
       [
         "Market research",
-        "Review suitable homes and monitor opportunities across your chosen areas."
+        "Check new listings and follow up on suitable homes in your chosen areas."
       ],
       [
         "Local conversations",
-        "Draw on relationships with agents and contacts to explore relevant possibilities."
+        "Ask agents and local contacts about properties that could meet your requirements."
       ],
       [
-        "A considered shortlist",
+        "A shortlist to review",
         "Weigh up location, setting and suitability before deciding which homes deserve your time."
       ],
       [
@@ -94,7 +94,7 @@
         "Discuss the options as they emerge and refine the brief where your priorities develop."
       ]
     ],
-    "cta": "Let’s find the right opportunities.",
+    "cta": "Discuss your property search.",
     "ctacopy": "Tell me about the home and locations you are considering.",
     "steps": [
       [
@@ -103,7 +103,7 @@
       ],
       [
         "Explore and assess",
-        "I research the market, speak with contacts and assess opportunities against your brief."
+        "I research properties and speak with local contacts, then compare suitable homes with your brief."
       ],
       [
         "Refine your shortlist",
@@ -128,15 +128,15 @@
   {
     "slug": "accompanied-viewings",
     "title": "Accompanied viewings",
-    "heading": "See the property. Understand the possibilities.",
-    "intro": "A viewing is a chance to look beyond the particulars. I bring an independent perspective to help you assess a home, its setting and how it could work for you.",
+    "heading": "Help assessing a property at a viewing.",
+    "intro": "I can preview properties and join you at viewings. We compare each home with your requirements and note any questions for the agent, surveyor or solicitor.",
     "image": "country-property.webp",
     "alt": "A country property surrounded by a mature garden",
     "label": "An independent perspective",
-    "about": "Look closely, with someone on your side.",
+    "about": "Deciding whether a home suits you",
     "paragraphs": [
-      "I can preview homes to help you decide whether they merit a visit and accompany you on viewings. We look at how each property meets your brief, from the layout and surroundings to the practical details of everyday living.",
-      "Afterwards, I help you compare the options and identify questions to follow up. Where specialist advice is needed, such as a survey or legal assessment, that remains a separate part of your purchase."
+      "I can visit a property before you travel and join you at viewings. We check its layout, location and practical features against your requirements.",
+      "After a viewing, we compare the property with other homes and list any questions to follow up. A surveyor or solicitor should handle specialist questions about condition or legal matters."
     ],
     "included": "Make the most of every visit.",
     "items": [
@@ -146,7 +146,7 @@
       ],
       [
         "Accompanied visits",
-        "View together with your priorities in mind and an independent sounding board alongside you."
+        "Visit the property together and discuss how well it meets your requirements."
       ],
       [
         "A closer look",
@@ -157,7 +157,7 @@
         "Discuss what you have seen, compare the options and decide what to investigate further."
       ]
     ],
-    "cta": "View with a clearer perspective.",
+    "cta": "Arrange help with your viewings.",
     "ctacopy": "Let’s discuss how I can support your property search.",
     "steps": [
       [
@@ -191,17 +191,17 @@
   {
     "slug": "negotiation-completion",
     "title": "Negotiation & completion",
-    "heading": "From the right home to the next chapter.",
+    "heading": "Negotiating and completing your purchase.",
     "intro": "When you find a home you want to buy, I represent your interests in negotiations and help keep the purchase moving through exchange and completion.",
     "image": "country-home.jpg",
     "alt": "A characterful country home and garden",
     "label": "Support through the purchase",
-    "about": "A clear head at an important stage.",
+    "about": "Agreeing an offer and following it through",
     "paragraphs": [
-      "I help you consider the opportunity and negotiate the price and terms on your behalf. The approach reflects the property, the circumstances of the sale and your priorities as the buyer.",
-      "Once an offer is agreed, I liaise with the people involved and help you stay informed as the purchase progresses. Your solicitor handles the legal work and your surveyor provides specialist property advice; I remain your point of support throughout."
+      "I research the property and the circumstances of the sale, discuss an offer with you and negotiate the price and terms on your behalf.",
+      "After an offer is agreed, I follow up with the agents and solicitors and keep you informed of progress. Your solicitor handles the legal work and your surveyor advises on the property’s condition."
     ],
-    "included": "Practical support, through to the keys.",
+    "included": "Help with offers and the purchase",
     "items": [
       [
         "Assessing the opportunity",
@@ -243,7 +243,7 @@
       ],
       [
         "Can you guarantee that an offer will be accepted?",
-        "No. Acceptance depends on the seller and the circumstances of the sale. I help you put forward a considered offer and represent your interests in the discussion."
+        "No. The seller decides whether to accept. I help you decide what to offer and negotiate on your behalf."
       ],
       [
         "How are fees agreed?",

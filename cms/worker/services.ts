@@ -5,10 +5,10 @@ import {applyContent} from './content.ts';
 import type {CmsEnv} from './types.ts';
 
 const collectionId='managed-services';
-const withSectionHeadings=(s:any)=>({journeyHeading:'A clear path, at your pace.',journeyIntro:'Personal support, shaped around your move and the decisions ahead.',faqHeading:'A little more about this service.',...s});
+const withSectionHeadings=(s:any)=>({journeyHeading:'The steps involved',journeyIntro:'Here is how I handle this part of your purchase.',faqHeading:'Questions about this service',...s});
 const escape=(v:unknown)=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const paragraphs=(items:string[])=>items.map(p=>`<p>${escape(p)}</p>`).join('');
-const initial=()=>seed.map(s=>({...structuredClone(s),id:'seed-'+s.slug,enabled:true,journeyHeading:'A clear path, at your pace.',journeyIntro:'Personal support, shaped around your move and the decisions ahead.',faqHeading:'A little more about this service.',image:'/images/'+s.image,cardDescription:s.paragraphs[0],buttonText:'Talk to me about your search',buttonUrl:'/contact/'}));
+const initial=()=>seed.map(s=>({...structuredClone(s),id:'seed-'+s.slug,enabled:true,journeyHeading:'The steps involved',journeyIntro:'Here is how I handle this part of your purchase.',faqHeading:'Questions about this service',image:'/images/'+s.image,cardDescription:s.paragraphs[0],buttonText:'Talk to me about your search',buttonUrl:'/contact/'}));
 export async function serviceState(env:CmsEnv){
  const row=await env.DB.prepare('SELECT * FROM documents WHERE id=?').bind(collectionId).first();
  return row?{services:JSON.parse(row.draft).services.map(withSectionHeadings),published:row.published?JSON.parse(row.published).services.map(withSectionHeadings):null,revision:row.revision,updatedAt:row.updated_at}:{services:initial(),published:null,revision:0,updatedAt:null};
@@ -31,7 +31,7 @@ function validateServices(value:any,previous:any[]){
   const result:any={id,slug,title,enabled:s.enabled};
   for(const key of ['heading','intro','alt','label','about','included','cta','ctacopy','cardDescription','buttonText'])result[key]=text(s[key],key==='intro'||key==='cardDescription'?2000:5000);
   if(!result.heading||!result.intro)throw new Error('Invalid service: heading and introduction are required.');
-  result.journeyHeading=text(s.journeyHeading??'A clear path, at your pace.',300);result.journeyIntro=text(s.journeyIntro??'Personal support, shaped around your move and the decisions ahead.',2000);result.faqHeading=text(s.faqHeading??'A little more about this service.',300);
+  result.journeyHeading=text(s.journeyHeading??'The steps involved',300);result.journeyIntro=text(s.journeyIntro??'Here is how I handle this part of your purchase.',2000);result.faqHeading=text(s.faqHeading??'Questions about this service',300);
   result.image=text(s.image,2048);result.buttonUrl=text(s.buttonUrl,2048);
   if(!Array.isArray(s.paragraphs)||s.paragraphs.length>20)throw new Error('Invalid service description.');
   result.paragraphs=s.paragraphs.map(p=>text(p));
