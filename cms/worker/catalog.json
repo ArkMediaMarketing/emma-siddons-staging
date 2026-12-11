@@ -31328,7 +31328,7 @@
           "value": null,
           "items": [
             {
-              "template": "<li><img src=\"/images/braughing.webp\" alt=\"Village homes in Braughing\" width=\"800\" height=\"540\" loading=\"lazy\" data-cms=\"services-and-fees-image-3\"><div><h3 data-cms-rich=\"services-and-fees-rich-33\"><cms-text data-cms=\"services-and-fees-text-41\">Consultation &amp; search brief</cms-text></h3><p data-cms-rich=\"services-and-fees-rich-34\" data-cms-prose=\"services-and-fees-prose-11\"><cms-text data-cms=\"services-and-fees-text-42\">We discuss your budget, preferred areas, timing and requirements, then agree a search brief.</cms-text></p><a class=\"service-text-link\" href=\"/consultation-search-brief/\" data-cms-link=\"services-and-fees-link-7\" data-link-arrow=\"right\"><cms-text data-cms=\"services-and-fees-text-43\">Find out more </cms-text><span aria-hidden=\"true\"><cms-text data-cms=\"services-and-fees-text-44\"></cms-text></span></a></div></li>",
+              "template": "<li><img src=\"/images/braughing.webp\" alt=\"Village homes in Braughing\" width=\"800\" height=\"540\" loading=\"lazy\" data-cms=\"services-and-fees-image-3\"><div><h3 data-cms-rich=\"services-and-fees-rich-33\"><cms-text data-cms=\"services-and-fees-text-41\">Consultation &amp; search brief</cms-text></h3><p data-cms-rich=\"services-and-fees-rich-34\" data-cms-prose=\"services-and-fees-prose-11\"><cms-text data-cms=\"services-and-fees-text-42\">We discuss your budget, preferred areas, timing and requirements, then agree a search brief.</cms-text></p><a data-retired=\"\" class=\"service-text-link\" href=\"/consultation-search-brief/\" data-cms-link=\"services-and-fees-link-7\" data-link-arrow=\"right\"><cms-text data-cms=\"services-and-fees-text-43\">Find out more </cms-text><span aria-hidden=\"true\"><cms-text data-cms=\"services-and-fees-text-44\"></cms-text></span></a></div></li>",
               "fields": [
                 {
                   "id": "services-and-fees-image-3",
@@ -31484,7 +31484,7 @@
               "icon": null
             },
             {
-              "template": "<li><img src=\"/images/country-property.webp\" alt=\"A country property and garden\" width=\"800\" height=\"540\" loading=\"lazy\" data-cms=\"services-and-fees-image-4\"><div><h3 data-cms-rich=\"services-and-fees-rich-35\"><cms-text data-cms=\"services-and-fees-text-45\">Home search service</cms-text></h3><p data-cms-rich=\"services-and-fees-rich-36\" data-cms-prose=\"services-and-fees-prose-12\"><cms-text data-cms=\"services-and-fees-text-46\">I use my local knowledge and established relationships to find suitable homes, including opportunities that may not be publicly advertised.</cms-text></p><a class=\"service-text-link\" href=\"/home-search-service/\" data-cms-link=\"services-and-fees-link-8\" data-link-arrow=\"right\"><cms-text data-cms=\"services-and-fees-text-47\">Find out more </cms-text><span aria-hidden=\"true\"><cms-text data-cms=\"services-and-fees-text-48\"></cms-text></span></a></div></li>",
+              "template": "<li><img src=\"/images/country-property.webp\" alt=\"A country property and garden\" width=\"800\" height=\"540\" loading=\"lazy\" data-cms=\"services-and-fees-image-4\"><div><h3 data-cms-rich=\"services-and-fees-rich-35\"><cms-text data-cms=\"services-and-fees-text-45\">Home search service</cms-text></h3><p data-cms-rich=\"services-and-fees-rich-36\" data-cms-prose=\"services-and-fees-prose-12\"><cms-text data-cms=\"services-and-fees-text-46\">I use my local knowledge and established relationships to find suitable homes, including opportunities that may not be publicly advertised.</cms-text></p><a data-retired=\"\" class=\"service-text-link\" href=\"/home-search-service/\" data-cms-link=\"services-and-fees-link-8\" data-link-arrow=\"right\"><cms-text data-cms=\"services-and-fees-text-47\">Find out more </cms-text><span aria-hidden=\"true\"><cms-text data-cms=\"services-and-fees-text-48\"></cms-text></span></a></div></li>",
               "fields": [
                 {
                   "id": "services-and-fees-image-4",
@@ -31640,7 +31640,7 @@
               "icon": null
             },
             {
-              "template": "<li><img src=\"/images/oilseed-rape-hero.jpg\" alt=\"A path through open countryside\" width=\"800\" height=\"540\" loading=\"lazy\" data-cms=\"services-and-fees-image-5\"><div><h3 data-cms-rich=\"services-and-fees-rich-37\"><cms-text data-cms=\"services-and-fees-text-49\">Accompanied viewings</cms-text></h3><p data-cms-rich=\"services-and-fees-rich-38\" data-cms-prose=\"services-and-fees-prose-13\"><cms-text data-cms=\"services-and-fees-text-50\">I can visit properties before you travel and join you at viewings to assess them against your brief.</cms-text></p><a class=\"service-text-link\" href=\"/accompanied-viewings/\" data-cms-link=\"services-and-fees-link-9\" data-link-arrow=\"right\"><cms-text data-cms=\"services-and-fees-text-51\">Find out more </cms-text><span aria-hidden=\"true\"><cms-text data-cms=\"services-and-fees-text-52\"></cms-text></span></a></div></li>",
+              "template": "<li><img src=\"/images/oilseed-rape-hero.jpg\" alt=\"A path through open countryside\" width=\"800\" height=\"540\" loading=\"lazy\" data-cms=\"services-and-fees-image-5\"><div><h3 data-cms-rich=\"services-and-fees-rich-37\"><cms-text data-cms=\"services-and-fees-text-49\">Accompanied viewings</cms-text></h3><p data-cms-rich=\"services-and-fees-rich-38\" data-cms-prose=\"services-and-fees-prose-13\"><cms-text data-cms=\"services-and-fees-text-50\">I can visit properties before you travel and join you at viewings to assess them against your brief.</cms-text></p><a data-retired=\"\" class=\"service-text-link\" href=\"/accompanied-viewings/\" data-cms-link=\"services-and-fees-link-9\" data-link-arrow=\"right\"><cms-text data-cms=\"services-and-fees-text-51\">Find out more </cms-text><span aria-hidden=\"true\"><cms-text data-cms=\"services-and-fees-text-52\"></cms-text></span></a></div></li>",
               "fields": [
                 {
                   "id": "services-and-fees-image-5",
@@ -31796,7 +31796,7 @@
               "icon": null
             },
             {
-              "template": "<li><img src=\"/images/country-home.jpg\" alt=\"A characterful country home\" width=\"800\" height=\"540\" loading=\"lazy\" data-cms=\"services-and-fees-image-6\"><div><h3 data-cms-rich=\"services-and-fees-rich-39\"><cms-text data-cms=\"services-and-fees-text-53\">Negotiation &amp; completion</cms-text></h3><p data-cms-rich=\"services-and-fees-rich-40\" data-cms-prose=\"services-and-fees-prose-14\"><cms-text data-cms=\"services-and-fees-text-54\">When you find the right home, I negotiate the price and terms on your behalf and liaise with those involved through exchange and completion.</cms-text></p><a class=\"service-text-link\" href=\"/negotiation-completion/\" data-cms-link=\"services-and-fees-link-10\" data-link-arrow=\"right\"><cms-text data-cms=\"services-and-fees-text-55\">Find out more </cms-text><span aria-hidden=\"true\"><cms-text data-cms=\"services-and-fees-text-56\"></cms-text></span></a></div></li>",
+              "template": "<li><img src=\"/images/country-home.jpg\" alt=\"A characterful country home\" width=\"800\" height=\"540\" loading=\"lazy\" data-cms=\"services-and-fees-image-6\"><div><h3 data-cms-rich=\"services-and-fees-rich-39\"><cms-text data-cms=\"services-and-fees-text-53\">Negotiation &amp; completion</cms-text></h3><p data-cms-rich=\"services-and-fees-rich-40\" data-cms-prose=\"services-and-fees-prose-14\"><cms-text data-cms=\"services-and-fees-text-54\">When you find the right home, I negotiate the price and terms on your behalf and liaise with those involved through exchange and completion.</cms-text></p><a data-retired=\"\" class=\"service-text-link\" href=\"/negotiation-completion/\" data-cms-link=\"services-and-fees-link-10\" data-link-arrow=\"right\"><cms-text data-cms=\"services-and-fees-text-55\">Find out more </cms-text><span aria-hidden=\"true\"><cms-text data-cms=\"services-and-fees-text-56\"></cms-text></span></a></div></li>",
               "fields": [
                 {
                   "id": "services-and-fees-image-6",
@@ -32008,8 +32008,8 @@
             "services-and-fees-text-55",
             "services-and-fees-text-56"
           ],
-          "editorOrder": 30034,
-          "hiddenFromEditor": true
+          "hiddenFromEditor": true,
+          "editorOrder": 30034
         },
         {
           "id": "services-and-fees-text-43",
@@ -32018,7 +32018,8 @@
           "section": "My services",
           "value": "Find out more ",
           "editorGroup": "services-and-fees-services",
-          "editorOrder": 30042
+          "hiddenFromEditor": true,
+          "editorOrder": 39000
         },
         {
           "id": "services-and-fees-text-44",
@@ -32029,7 +32030,7 @@
           "hiddenFromEditor": true,
           "decorativeArrow": true,
           "editorGroup": "services-and-fees-services",
-          "editorOrder": 30043
+          "editorOrder": 39000
         },
         {
           "id": "services-and-fees-text-47",
@@ -32038,7 +32039,8 @@
           "section": "My services",
           "value": "Find out more ",
           "editorGroup": "services-and-fees-services",
-          "editorOrder": 30051
+          "hiddenFromEditor": true,
+          "editorOrder": 39000
         },
         {
           "id": "services-and-fees-text-48",
@@ -32049,7 +32051,7 @@
           "hiddenFromEditor": true,
           "decorativeArrow": true,
           "editorGroup": "services-and-fees-services",
-          "editorOrder": 30052
+          "editorOrder": 39000
         },
         {
           "id": "services-and-fees-text-51",
@@ -32058,7 +32060,8 @@
           "section": "My services",
           "value": "Find out more ",
           "editorGroup": "services-and-fees-services",
-          "editorOrder": 30060
+          "hiddenFromEditor": true,
+          "editorOrder": 39000
         },
         {
           "id": "services-and-fees-text-52",
@@ -32069,7 +32072,7 @@
           "hiddenFromEditor": true,
           "decorativeArrow": true,
           "editorGroup": "services-and-fees-services",
-          "editorOrder": 30061
+          "editorOrder": 39000
         },
         {
           "id": "services-and-fees-text-55",
@@ -32078,7 +32081,8 @@
           "section": "My services",
           "value": "Find out more ",
           "editorGroup": "services-and-fees-services",
-          "editorOrder": 30069
+          "hiddenFromEditor": true,
+          "editorOrder": 39000
         },
         {
           "id": "services-and-fees-text-56",
@@ -32089,7 +32093,7 @@
           "hiddenFromEditor": true,
           "decorativeArrow": true,
           "editorGroup": "services-and-fees-services",
-          "editorOrder": 30070
+          "editorOrder": 39000
         },
         {
           "id": "services-and-fees-link-7",
@@ -32101,7 +32105,8 @@
           "section": "My services",
           "value": "/consultation-search-brief/",
           "editorGroup": "services-and-fees-services",
-          "editorOrder": 30041
+          "hiddenFromEditor": true,
+          "editorOrder": 39000
         },
         {
           "id": "services-and-fees-link-8",
@@ -32113,7 +32118,8 @@
           "section": "My services",
           "value": "/home-search-service/",
           "editorGroup": "services-and-fees-services",
-          "editorOrder": 30050
+          "hiddenFromEditor": true,
+          "editorOrder": 39000
         },
         {
           "id": "services-and-fees-link-9",
@@ -32125,7 +32131,8 @@
           "section": "My services",
           "value": "/accompanied-viewings/",
           "editorGroup": "services-and-fees-services",
-          "editorOrder": 30059
+          "hiddenFromEditor": true,
+          "editorOrder": 39000
         },
         {
           "id": "services-and-fees-link-10",
@@ -32137,7 +32144,8 @@
           "section": "My services",
           "value": "/negotiation-completion/",
           "editorGroup": "services-and-fees-services",
-          "editorOrder": 30068
+          "hiddenFromEditor": true,
+          "editorOrder": 39000
         },
         {
           "id": "services-and-fees-text-39",
@@ -32182,7 +32190,7 @@
           "section": "My services",
           "value": "Home search service",
           "editorGroup": "services-and-fees-services",
-          "editorOrder": 30046
+          "editorOrder": 30043
         },
         {
           "id": "services-and-fees-text-46",
@@ -32191,7 +32199,7 @@
           "section": "My services",
           "value": "I use my local knowledge and established relationships to find suitable homes, including opportunities that may not be publicly advertised.",
           "editorGroup": "services-and-fees-services",
-          "editorOrder": 30049
+          "editorOrder": 30046
         },
         {
           "id": "services-and-fees-text-49",
@@ -32200,7 +32208,7 @@
           "section": "My services",
           "value": "Accompanied viewings",
           "editorGroup": "services-and-fees-services",
-          "editorOrder": 30055
+          "editorOrder": 30049
         },
         {
           "id": "services-and-fees-text-50",
@@ -32209,7 +32217,7 @@
           "section": "My services",
           "value": "I can visit properties before you travel and join you at viewings to assess them against your brief.",
           "editorGroup": "services-and-fees-services",
-          "editorOrder": 30058
+          "editorOrder": 30052
         },
         {
           "id": "services-and-fees-text-53",
@@ -32218,7 +32226,7 @@
           "section": "My services",
           "value": "Negotiation & completion",
           "editorGroup": "services-and-fees-services",
-          "editorOrder": 30064
+          "editorOrder": 30055
         },
         {
           "id": "services-and-fees-text-54",
@@ -32227,7 +32235,7 @@
           "section": "My services",
           "value": "When you find the right home, I negotiate the price and terms on your behalf and liaise with those involved through exchange and completion.",
           "editorGroup": "services-and-fees-services",
-          "editorOrder": 30067
+          "editorOrder": 30058
         },
         {
           "id": "services-and-fees-image-3",
@@ -32251,7 +32259,7 @@
             "alt": "A country property and garden"
           },
           "editorGroup": "services-and-fees-services",
-          "editorOrder": 30044
+          "editorOrder": 30041
         },
         {
           "id": "services-and-fees-image-5",
@@ -32263,7 +32271,7 @@
             "alt": "A path through open countryside"
           },
           "editorGroup": "services-and-fees-services",
-          "editorOrder": 30053
+          "editorOrder": 30047
         },
         {
           "id": "services-and-fees-image-6",
@@ -32275,7 +32283,7 @@
             "alt": "A characterful country home"
           },
           "editorGroup": "services-and-fees-services",
-          "editorOrder": 30062
+          "editorOrder": 30053
         },
         {
           "id": "services-and-fees-rich-33",
@@ -32317,7 +32325,7 @@
           ],
           "paragraph": false,
           "editorGroup": "services-and-fees-services",
-          "editorOrder": 30045
+          "editorOrder": 30042
         },
         {
           "id": "services-and-fees-rich-36",
@@ -32331,7 +32339,7 @@
           ],
           "paragraph": true,
           "editorGroup": "services-and-fees-services",
-          "editorOrder": 30048
+          "editorOrder": 30045
         },
         {
           "id": "services-and-fees-rich-37",
@@ -32345,7 +32353,7 @@
           ],
           "paragraph": false,
           "editorGroup": "services-and-fees-services",
-          "editorOrder": 30054
+          "editorOrder": 30048
         },
         {
           "id": "services-and-fees-rich-38",
@@ -32359,7 +32367,7 @@
           ],
           "paragraph": true,
           "editorGroup": "services-and-fees-services",
-          "editorOrder": 30057
+          "editorOrder": 30051
         },
         {
           "id": "services-and-fees-rich-39",
@@ -32373,7 +32381,7 @@
           ],
           "paragraph": false,
           "editorGroup": "services-and-fees-services",
-          "editorOrder": 30063
+          "editorOrder": 30054
         },
         {
           "id": "services-and-fees-rich-40",
@@ -32387,7 +32395,7 @@
           ],
           "paragraph": true,
           "editorGroup": "services-and-fees-services",
-          "editorOrder": 30066
+          "editorOrder": 30057
         },
         {
           "id": "services-and-fees-prose-11",
@@ -32423,7 +32431,7 @@
             "services-and-fees-text-46"
           ],
           "editorGroup": "services-and-fees-services",
-          "editorOrder": 30047
+          "editorOrder": 30044
         },
         {
           "id": "services-and-fees-prose-13",
@@ -32441,7 +32449,7 @@
             "services-and-fees-text-50"
           ],
           "editorGroup": "services-and-fees-services",
-          "editorOrder": 30056
+          "editorOrder": 30050
         },
         {
           "id": "services-and-fees-prose-14",
@@ -32459,7 +32467,7 @@
             "services-and-fees-text-54"
           ],
           "editorGroup": "services-and-fees-services",
-          "editorOrder": 30065
+          "editorOrder": 30056
         },
         {
           "id": "services-and-fees-rich-41",
@@ -32472,7 +32480,7 @@
             "services-and-fees-text-57"
           ],
           "paragraph": false,
-          "editorOrder": 40071
+          "editorOrder": 40059
         },
         {
           "id": "services-and-fees-rich-42",
@@ -32486,7 +32494,7 @@
             "services-and-fees-text-59"
           ],
           "paragraph": false,
-          "editorOrder": 40073
+          "editorOrder": 40061
         },
         {
           "id": "services-and-fees-prose-15",
@@ -32503,7 +32511,7 @@
           "legacyIds": [
             "services-and-fees-text-60"
           ],
-          "editorOrder": 40076
+          "editorOrder": 40064
         },
         {
           "id": "services-and-fees-fees",
@@ -32817,7 +32825,7 @@
             "services-and-fees-text-65",
             "services-and-fees-text-66"
           ],
-          "editorOrder": 40079
+          "editorOrder": 40067
         },
         {
           "id": "services-and-fees-text-57",
@@ -32826,7 +32834,7 @@
           "section": "Fees & process",
           "value": "Fees & process",
           "editorGroup": "services-and-fees-rich-41",
-          "editorOrder": 40072
+          "editorOrder": 40060
         },
         {
           "id": "services-and-fees-text-58",
@@ -32835,7 +32843,7 @@
           "section": "Fees & process",
           "value": "Fees explained ",
           "editorGroup": "services-and-fees-rich-42",
-          "editorOrder": 40074
+          "editorOrder": 40062
         },
         {
           "id": "services-and-fees-text-59",
@@ -32844,7 +32852,7 @@
           "section": "Fees & process",
           "value": "simply.",
           "editorGroup": "services-and-fees-rich-42",
-          "editorOrder": 40075
+          "editorOrder": 40063
         },
         {
           "id": "services-and-fees-text-60",
@@ -32853,7 +32861,7 @@
           "section": "Fees & process",
           "value": "My service has an initial retainer and a success fee when you buy. We agree both in writing before work begins.",
           "editorGroup": "services-and-fees-rich-43",
-          "editorOrder": 40078
+          "editorOrder": 40066
         },
         {
           "id": "services-and-fees-text-61",
@@ -32862,7 +32870,7 @@
           "section": "Fees & process",
           "value": "Initial retainer",
           "editorGroup": "services-and-fees-fees",
-          "editorOrder": 40081
+          "editorOrder": 40069
         },
         {
           "id": "services-and-fees-text-62",
@@ -32871,7 +32879,7 @@
           "section": "Fees & process",
           "value": "An upfront retainer begins the search and covers the time and research involved in understanding your needs. The amount is agreed before I start work.",
           "editorGroup": "services-and-fees-fees",
-          "editorOrder": 40084
+          "editorOrder": 40072
         },
         {
           "id": "services-and-fees-text-63",
@@ -32880,7 +32888,7 @@
           "section": "Fees & process",
           "value": "Success fee",
           "editorGroup": "services-and-fees-fees",
-          "editorOrder": 40086
+          "editorOrder": 40074
         },
         {
           "id": "services-and-fees-text-64",
@@ -32889,7 +32897,7 @@
           "section": "Fees & process",
           "value": "A success fee is payable when you purchase a property. The exact fee and payment terms are agreed with you in advance.",
           "editorGroup": "services-and-fees-fees",
-          "editorOrder": 40089
+          "editorOrder": 40077
         },
         {
           "id": "services-and-fees-text-65",
@@ -32898,7 +32906,7 @@
           "section": "Fees & process",
           "value": "Agreed in advance",
           "editorGroup": "services-and-fees-fees",
-          "editorOrder": 40091
+          "editorOrder": 40079
         },
         {
           "id": "services-and-fees-text-66",
@@ -32907,7 +32915,7 @@
           "section": "Fees & process",
           "value": "I confirm the scope of my service, the full fee arrangement and payment terms for your search in writing before we begin.",
           "editorGroup": "services-and-fees-fees",
-          "editorOrder": 40094
+          "editorOrder": 40082
         },
         {
           "id": "services-and-fees-rich-43",
@@ -32921,7 +32929,7 @@
           ],
           "paragraph": true,
           "editorGroup": "services-and-fees-prose-15",
-          "editorOrder": 40077
+          "editorOrder": 40065
         },
         {
           "id": "services-and-fees-rich-44",
@@ -32935,7 +32943,7 @@
           ],
           "paragraph": false,
           "editorGroup": "services-and-fees-fees",
-          "editorOrder": 40080
+          "editorOrder": 40068
         },
         {
           "id": "services-and-fees-rich-45",
@@ -32949,7 +32957,7 @@
           ],
           "paragraph": true,
           "editorGroup": "services-and-fees-fees",
-          "editorOrder": 40083
+          "editorOrder": 40071
         },
         {
           "id": "services-and-fees-rich-46",
@@ -32963,7 +32971,7 @@
           ],
           "paragraph": false,
           "editorGroup": "services-and-fees-fees",
-          "editorOrder": 40085
+          "editorOrder": 40073
         },
         {
           "id": "services-and-fees-rich-47",
@@ -32977,7 +32985,7 @@
           ],
           "paragraph": true,
           "editorGroup": "services-and-fees-fees",
-          "editorOrder": 40088
+          "editorOrder": 40076
         },
         {
           "id": "services-and-fees-rich-48",
@@ -32991,7 +32999,7 @@
           ],
           "paragraph": false,
           "editorGroup": "services-and-fees-fees",
-          "editorOrder": 40090
+          "editorOrder": 40078
         },
         {
           "id": "services-and-fees-rich-49",
@@ -33005,7 +33013,7 @@
           ],
           "paragraph": true,
           "editorGroup": "services-and-fees-fees",
-          "editorOrder": 40093
+          "editorOrder": 40081
         },
         {
           "id": "services-and-fees-prose-16",
@@ -33023,7 +33031,7 @@
             "services-and-fees-text-62"
           ],
           "editorGroup": "services-and-fees-fees",
-          "editorOrder": 40082
+          "editorOrder": 40070
         },
         {
           "id": "services-and-fees-prose-17",
@@ -33041,7 +33049,7 @@
             "services-and-fees-text-64"
           ],
           "editorGroup": "services-and-fees-fees",
-          "editorOrder": 40087
+          "editorOrder": 40075
         },
         {
           "id": "services-and-fees-prose-18",
@@ -33059,7 +33067,7 @@
             "services-and-fees-text-66"
           ],
           "editorGroup": "services-and-fees-fees",
-          "editorOrder": 40092
+          "editorOrder": 40080
         },
         {
           "id": "services-and-fees-rich-50",
@@ -33072,7 +33080,7 @@
             "services-and-fees-text-67"
           ],
           "paragraph": false,
-          "editorOrder": 50095
+          "editorOrder": 50083
         },
         {
           "id": "services-and-fees-rich-51",
@@ -33085,7 +33093,7 @@
             "services-and-fees-text-68"
           ],
           "paragraph": false,
-          "editorOrder": 50097
+          "editorOrder": 50085
         },
         {
           "id": "services-and-fees-prose-19",
@@ -33107,7 +33115,7 @@
             "services-and-fees-text-69",
             "services-and-fees-text-70"
           ],
-          "editorOrder": 50099
+          "editorOrder": 50087
         },
         {
           "id": "services-and-fees-rich-53",
@@ -33121,7 +33129,7 @@
           ],
           "paragraph": true,
           "editorGroup": "services-and-fees-prose-19",
-          "editorOrder": 50102
+          "editorOrder": 50090
         },
         {
           "id": "services-and-fees-rich-54",
@@ -33134,7 +33142,7 @@
             "services-and-fees-text-71"
           ],
           "paragraph": false,
-          "editorOrder": 50104
+          "editorOrder": 50092
         },
         {
           "id": "services-and-fees-rich-56",
@@ -33148,7 +33156,7 @@
           ],
           "paragraph": true,
           "editorGroup": "services-and-fees-prose-20",
-          "editorOrder": 50109
+          "editorOrder": 50097
         },
         {
           "id": "services-and-fees-prose-20",
@@ -33170,7 +33178,7 @@
             "services-and-fees-text-72",
             "services-and-fees-text-73"
           ],
-          "editorOrder": 50106
+          "editorOrder": 50094
         },
         {
           "id": "services-and-fees-text-67",
@@ -33179,7 +33187,7 @@
           "section": "Who this service is for",
           "value": "Who this service is for",
           "editorGroup": "services-and-fees-rich-50",
-          "editorOrder": 50096
+          "editorOrder": 50084
         },
         {
           "id": "services-and-fees-text-68",
@@ -33188,7 +33196,7 @@
           "section": "Who this service is for",
           "value": "Is it right for you?",
           "editorGroup": "services-and-fees-rich-51",
-          "editorOrder": 50098
+          "editorOrder": 50086
         },
         {
           "id": "services-and-fees-text-69",
@@ -33197,7 +33205,7 @@
           "section": "Who this service is for",
           "value": "I can help if you are short on time, new to the area or want someone to research properties and negotiate for you.",
           "editorGroup": "services-and-fees-rich-52",
-          "editorOrder": 50101
+          "editorOrder": 50089
         },
         {
           "id": "services-and-fees-text-70",
@@ -33206,7 +33214,7 @@
           "section": "Who this service is for",
           "value": "You may be relocating, moving to a larger or smaller home, or buying a second property. We can discuss the help you need before agreeing any work.",
           "editorGroup": "services-and-fees-rich-53",
-          "editorOrder": 50103
+          "editorOrder": 50091
         },
         {
           "id": "services-and-fees-text-71",
@@ -33215,7 +33223,7 @@
           "section": "Who this service is for",
           "value": "Emma is quite simply exceptional at what she does.",
           "editorGroup": "services-and-fees-rich-54",
-          "editorOrder": 50105
+          "editorOrder": 50093
         },
         {
           "id": "services-and-fees-text-72",
@@ -33224,7 +33232,7 @@
           "section": "Who this service is for",
           "value": "Mark Sheldon",
           "editorGroup": "services-and-fees-rich-55",
-          "editorOrder": 50108
+          "editorOrder": 50096
         },
         {
           "id": "services-and-fees-text-73",
@@ -33233,7 +33241,7 @@
           "section": "Who this service is for",
           "value": "Buying client",
           "editorGroup": "services-and-fees-rich-56",
-          "editorOrder": 50110
+          "editorOrder": 50098
         },
         {
           "id": "services-and-fees-rich-52",
@@ -33247,7 +33255,7 @@
           ],
           "paragraph": true,
           "editorGroup": "services-and-fees-prose-19",
-          "editorOrder": 50100
+          "editorOrder": 50088
         },
         {
           "id": "services-and-fees-rich-55",
@@ -33261,7 +33269,7 @@
           ],
           "paragraph": true,
           "editorGroup": "services-and-fees-prose-20",
-          "editorOrder": 50107
+          "editorOrder": 50095
         },
         {
           "id": "services-and-fees-rich-57",
@@ -33274,7 +33282,7 @@
             "services-and-fees-text-74"
           ],
           "paragraph": false,
-          "editorOrder": 70133
+          "editorOrder": 70121
         },
         {
           "id": "services-and-fees-prose-21",
@@ -33291,7 +33299,7 @@
           "legacyIds": [
             "services-and-fees-text-75"
           ],
-          "editorOrder": 70135
+          "editorOrder": 70123
         },
         {
           "id": "services-and-fees-link-11",
@@ -33302,7 +33310,7 @@
           "label": "Button URL",
           "section": "Contact CTA",
           "value": "tel:+447702630983",
-          "editorOrder": 70138
+          "editorOrder": 70126
         },
         {
           "id": "services-and-fees-link-12",
@@ -33313,7 +33321,7 @@
           "label": "Button URL",
           "section": "Contact CTA",
           "value": "mailto:info@emmasiddons.com",
-          "editorOrder": 70140
+          "editorOrder": 70128
         },
         {
           "id": "services-and-fees-text-74",
@@ -33322,7 +33330,7 @@
           "section": "Contact CTA",
           "value": "Let’s talk about your next home.",
           "editorGroup": "services-and-fees-rich-57",
-          "editorOrder": 70134
+          "editorOrder": 70122
         },
         {
           "id": "services-and-fees-text-75",
@@ -33331,7 +33339,7 @@
           "section": "Contact CTA",
           "value": "Tell me what you are looking for, and I’ll explain how I can help.",
           "editorGroup": "services-and-fees-rich-58",
-          "editorOrder": 70137
+          "editorOrder": 70125
         },
         {
           "id": "services-and-fees-text-76",
@@ -33339,7 +33347,7 @@
           "label": "Phone number",
           "section": "Contact CTA",
           "value": "07702 630983",
-          "editorOrder": 70139
+          "editorOrder": 70127
         },
         {
           "id": "services-and-fees-text-77",
@@ -33347,7 +33355,7 @@
           "label": "Email address",
           "section": "Contact CTA",
           "value": "info@emmasiddons.com",
-          "editorOrder": 70141
+          "editorOrder": 70129
         },
         {
           "id": "services-and-fees-image-7",
@@ -33358,7 +33366,7 @@
             "src": "/images/about-brief-2.webp",
             "alt": ""
           },
-          "editorOrder": 70132
+          "editorOrder": 70120
         },
         {
           "id": "services-and-fees-rich-58",
@@ -33372,7 +33380,7 @@
           ],
           "paragraph": true,
           "editorGroup": "services-and-fees-prose-21",
-          "editorOrder": 70136
+          "editorOrder": 70124
         },
         {
           "id": "services-and-fees-text-3",
@@ -33707,7 +33715,7 @@
           "section": "Frequently asked questions",
           "value": "Your questions",
           "editorGroup": "services-and-fees-rich-59",
-          "editorOrder": 60112
+          "editorOrder": 60100
         },
         {
           "id": "services-and-fees-text-79",
@@ -33716,7 +33724,7 @@
           "section": "Frequently asked questions",
           "value": "Questions about services and fees",
           "editorGroup": "services-and-fees-rich-60",
-          "editorOrder": 60114
+          "editorOrder": 60102
         },
         {
           "id": "services-and-fees-text-80",
@@ -33725,7 +33733,7 @@
           "section": "Frequently asked questions",
           "value": "How are your fees agreed?",
           "editorGroup": "services-and-fees-service-faqs",
-          "editorOrder": 60116
+          "editorOrder": 60104
         },
         {
           "id": "services-and-fees-text-81",
@@ -33734,7 +33742,7 @@
           "section": "Frequently asked questions",
           "value": "My service has an initial retainer and a success fee when you purchase. We discuss the scope of your search and agree the full fee arrangement and payment terms in writing before I start work.",
           "editorGroup": "services-and-fees-service-faqs",
-          "editorOrder": 60119
+          "editorOrder": 60107
         },
         {
           "id": "services-and-fees-text-82",
@@ -33743,7 +33751,7 @@
           "section": "Frequently asked questions",
           "value": "How long does a property search take?",
           "editorGroup": "services-and-fees-service-faqs",
-          "editorOrder": 60120
+          "editorOrder": 60108
         },
         {
           "id": "services-and-fees-text-83",
@@ -33752,7 +33760,7 @@
           "section": "Frequently asked questions",
           "value": "Every search is different. Timing depends on your brief, your buying position and the homes available. We discuss your circumstances at the outset and review opportunities as the search progresses.",
           "editorGroup": "services-and-fees-service-faqs",
-          "editorOrder": 60123
+          "editorOrder": 60111
         },
         {
           "id": "services-and-fees-text-84",
@@ -33761,7 +33769,7 @@
           "section": "Frequently asked questions",
           "value": "Will you consider off-market homes as well?",
           "editorGroup": "services-and-fees-service-faqs",
-          "editorOrder": 60124
+          "editorOrder": 60112
         },
         {
           "id": "services-and-fees-text-85",
@@ -33770,7 +33778,7 @@
           "section": "Frequently asked questions",
           "value": "Yes. I consider suitable homes on the open market alongside private and pre-market opportunities. The focus is on finding a home that fits your priorities, wherever it is being offered.",
           "editorGroup": "services-and-fees-service-faqs",
-          "editorOrder": 60127
+          "editorOrder": 60115
         },
         {
           "id": "services-and-fees-text-86",
@@ -33779,7 +33787,7 @@
           "section": "Frequently asked questions",
           "value": "How do I get started?",
           "editorGroup": "services-and-fees-service-faqs",
-          "editorOrder": 60128
+          "editorOrder": 60116
         },
         {
           "id": "services-and-fees-text-87",
@@ -33788,7 +33796,7 @@
           "section": "Frequently asked questions",
           "value": "Get in touch for an initial conversation about your plans, preferred areas and timing. We can then discuss the support you need and agree the next steps together.",
           "editorGroup": "services-and-fees-service-faqs",
-          "editorOrder": 60131
+          "editorOrder": 60119
         },
         {
           "id": "services-and-fees-image-0",
@@ -34144,7 +34152,7 @@
             "services-and-fees-text-78"
           ],
           "paragraph": false,
-          "editorOrder": 60111
+          "editorOrder": 60099
         },
         {
           "id": "services-and-fees-rich-60",
@@ -34157,7 +34165,7 @@
             "services-and-fees-text-79"
           ],
           "paragraph": false,
-          "editorOrder": 60113
+          "editorOrder": 60101
         },
         {
           "id": "services-and-fees-rich-61",
@@ -34171,7 +34179,7 @@
           ],
           "paragraph": true,
           "editorGroup": "services-and-fees-service-faqs",
-          "editorOrder": 60118
+          "editorOrder": 60106
         },
         {
           "id": "services-and-fees-rich-62",
@@ -34185,7 +34193,7 @@
           ],
           "paragraph": true,
           "editorGroup": "services-and-fees-service-faqs",
-          "editorOrder": 60122
+          "editorOrder": 60110
         },
         {
           "id": "services-and-fees-rich-63",
@@ -34199,7 +34207,7 @@
           ],
           "paragraph": true,
           "editorGroup": "services-and-fees-service-faqs",
-          "editorOrder": 60126
+          "editorOrder": 60114
         },
         {
           "id": "services-and-fees-rich-64",
@@ -34213,7 +34221,7 @@
           ],
           "paragraph": true,
           "editorGroup": "services-and-fees-service-faqs",
-          "editorOrder": 60130
+          "editorOrder": 60118
         },
         {
           "id": "services-and-fees-prose-0",
@@ -34383,7 +34391,7 @@
             "services-and-fees-text-81"
           ],
           "editorGroup": "services-and-fees-service-faqs",
-          "editorOrder": 60117
+          "editorOrder": 60105
         },
         {
           "id": "services-and-fees-prose-23",
@@ -34401,7 +34409,7 @@
             "services-and-fees-text-83"
           ],
           "editorGroup": "services-and-fees-service-faqs",
-          "editorOrder": 60121
+          "editorOrder": 60109
         },
         {
           "id": "services-and-fees-prose-24",
@@ -34419,7 +34427,7 @@
             "services-and-fees-text-85"
           ],
           "editorGroup": "services-and-fees-service-faqs",
-          "editorOrder": 60125
+          "editorOrder": 60113
         },
         {
           "id": "services-and-fees-prose-25",
@@ -34437,7 +34445,7 @@
             "services-and-fees-text-87"
           ],
           "editorGroup": "services-and-fees-service-faqs",
-          "editorOrder": 60129
+          "editorOrder": 60117
         },
         {
           "id": "services-and-fees-service-faqs",
@@ -34775,7 +34783,7 @@
             "services-and-fees-text-86",
             "services-and-fees-text-87"
           ],
-          "editorOrder": 60115
+          "editorOrder": 60103
         }
       ]
     }

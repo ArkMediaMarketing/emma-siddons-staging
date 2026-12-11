@@ -20,12 +20,13 @@ test('Managed services create private dynamic pages, publish cards in order, rej
   const conflict=await fetch(origin+'/api/services',{method:'PUT',headers:{Origin:origin,'Content-Type':'application/json'},body:JSON.stringify({revision:initial.revision,services})});assert.equal(conflict.status,409);
   const published=await call('/api/services/publish','POST',{revision:saved.revision});
   assert.ok((await(await fetch(origin+'/managed-service-test/')).text()).includes('A new dynamic page'));
-  let $=load(await(await fetch(origin+'/services-and-fees/')).text());assert.equal($('.services-cards a').first().attr('href'),'/managed-service-test/');
+  let $=load(await(await fetch(origin+'/services-and-fees/')).text());assert.equal($('.services-cards h3').first().text(),'Managed service test');assert.equal($('.services-cards a').length,0);
+  for(const s of initial.services)assert.equal((await fetch(origin+'/'+s.slug+'/')).status,410);
   const reordered=[...published.services.slice(1),{...published.services[0],heading:'Draft changed heading'}];
   const reorderedDraft=await call('/api/services','PUT',{revision:published.revision,services:reordered});
   assert.ok(!(await(await fetch(origin+'/managed-service-test/')).text()).includes('Draft changed heading'));
   const next=await call('/api/services/publish','POST',{revision:reorderedDraft.revision});
-  $=load(await(await fetch(origin+'/services-and-fees/')).text());assert.equal($('.services-cards a').last().attr('href'),'/managed-service-test/');
+  $=load(await(await fetch(origin+'/services-and-fees/')).text());assert.equal($('.services-cards h3').last().text(),'Managed service test');assert.equal($('.services-cards a').length,0);
   const unsafe=structuredClone(next.services);unsafe[0].image='javascript:alert(1)';
   const invalid=await fetch(origin+'/api/services',{method:'PUT',headers:{Origin:origin,'Content-Type':'application/json'},body:JSON.stringify({revision:next.revision,services:unsafe})});assert.equal(invalid.status,400);
   const hidden=next.services.map(s=>s.id===service.id?{...s,enabled:false}:s);

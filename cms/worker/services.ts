@@ -64,7 +64,7 @@ export async function serviceApi(req:Request,env:CmsEnv,email:string){
  return response(await serviceState(env));
 }
 export async function publishedServices(env:CmsEnv,preview=false){const state=await serviceState(env);return preview?state.services:state.published;}
-export function serviceCards(services:any[]){return services.filter(s=>s.enabled).map(s=>`<li><img src="${escape(s.image)}" alt="${escape(s.alt)}" width="800" height="540" loading="lazy"><div><h3>${escape(s.title)}</h3><p>${escape(s.cardDescription)}</p><a class="service-text-link" data-link-arrow="right" href="/${escape(s.slug)}/">Find out more</a></div></li>`).join('');}
+export function serviceCards(services:any[]){return services.filter(s=>s.enabled).map(s=>`<li><img src="${escape(s.image)}" alt="${escape(s.alt)}" width="800" height="540" loading="lazy"><div><h3>${escape(s.title)}</h3><p>${escape(s.cardDescription)}</p></div></li>`).join('');}
 function main(s:any){
  const rule='<span class="rule" aria-hidden="true"></span>';
  const pairs=(items:any[])=>items.map(([h,p])=>`<li><h3>${escape(h)}</h3><p>${escape(p)}</p></li>`).join('');

@@ -47,7 +47,10 @@ async function render(req:Request,env:CmsEnv,preview=false) {
   await applyContent(rewriter,schema.fields,data);
  }
  if(doc.id==='services-and-fees'){const services=await publishedServices(env,preview);if(services)rewriter.on('.services-cards',{element(el){el.setInnerContent(serviceCards(services),{html:true});}});}
- const result=rewriter.transform(asset);const headers=new Headers(result.headers);
+ const rewritten=rewriter.transform(asset);
+ // Saved repeater content must not restore links removed from the service cards.
+ const result=doc.id==='services-and-fees'?new HTMLRewriter().on('.services-cards a',{element(el){el.remove();}}).transform(rewritten):rewritten;
+ const headers=new Headers(result.headers);
  headers.set('Cache-Control','no-store');headers.set('Netlify-CDN-Cache-Control','no-store');headers.set('CDN-Cache-Control','no-store');headers.set('X-Content-Type-Options','nosniff');
  const publication=rows.results.filter(row=>row.published).sort((a,b)=>a.id.localeCompare(b.id)).map(row=>[row.id,row.published_at,row.published]);
  const digest=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(JSON.stringify(publication)));
@@ -58,6 +61,7 @@ async function render(req:Request,env:CmsEnv,preview=false) {
 }
 export default {async fetch(req:Request,env:CmsEnv){
  const url=new URL(req.url), p=url.pathname;
+ if(/^\/(?:services\/)?(?:consultation-search-brief|home-search-service|accompanied-viewings|negotiation-completion)(?:\/index\.html|\/|\.html)?$/.test(p))return new Response('This page is no longer available.',{status:410,headers:{'Content-Type':'text/plain; charset=utf-8','Cache-Control':'no-store','X-Robots-Tag':'noindex, nofollow'}});
  if(['/home-new','/home-new/','/home-new/index.html'].includes(p)){url.pathname='/';return Response.redirect(url,301);}
  if(/^\/(?:blog|post)(?:\/|\.html(?:\/|$)|$)/i.test(p))return new Response('This page is no longer available.',{status:410,headers:{'Content-Type':'text/plain; charset=utf-8','Cache-Control':'no-store','X-Robots-Tag':'noindex, nofollow'}});
  try {
