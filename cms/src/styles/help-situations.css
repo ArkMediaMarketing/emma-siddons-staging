@@ -120,3 +120,7 @@
 .help-situations .stepper__controls svg { width: 22px; height: 22px; }
 @media(max-width:760px) { .help-situations .s-hero__copy { padding-inline: var(--content-gutter); } }
 @media(prefers-reduced-motion:reduce) { .help-situations *, .help-situations *:before, .help-situations *:after { animation: none !important; transition: none !important; } }
+
+/* Match the Areas covered hero label and divider, rather than the hero body copy. */
+.help-situations .s-hero .eyebrow{font-weight:400;line-height:1.6!important;letter-spacing:2.6px;color:#d2dfcb;max-width:none;margin:0 0 22px}
+.help-situations .s-hero .rule{flex:none;width:44px;height:1px;background:#aabb9f;margin:0 0 30px}
