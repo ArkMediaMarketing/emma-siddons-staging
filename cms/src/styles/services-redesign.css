@@ -121,3 +121,7 @@ body.site-refined .services-faq summary:focus-visible{outline:2px solid #344d3d;
 body.site-refined .services-faq details p{padding:0 26px 26px;margin:0;font-size:18px;line-height:1.65}
 @media(min-width:761px) and (max-width:1024px){body.site-refined .services-faq{margin-top:100px;gap:32px}}
 @media(max-width:760px){body.site-refined .services-faq{margin-top:80px;grid-template-columns:minmax(0,1fr);gap:28px}body.site-refined .services-faq summary{font-size:20px;padding:22px 56px 22px 20px}body.site-refined .services-faq details p{padding:0 20px 22px}}
+
+/* Match the hero label and divider spacing used on the other pages. */
+body.site-refined .services-hero .eyebrow{margin:0 0 22px}
+body.site-refined .services-hero .rule{margin:0 0 30px}
