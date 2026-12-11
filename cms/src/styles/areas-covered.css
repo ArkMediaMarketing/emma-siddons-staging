@@ -161,3 +161,8 @@ body.site-refined .areas-page .areas-overview{padding-top:100px}
 body.site-refined .areas-page .areas-approach{margin-top:100px}
 body.site-refined .areas-page .areas-cta{margin-top:100px;padding-bottom:100px}
 }
+
+/* Full-width hero, with copy aligned to the shared content gutter. */
+body.site-refined .areas-page .page-intro.inset-banner{width:100%;max-width:none;margin:0;padding:0}
+body.site-refined .areas-page .page-intro__copy{padding-left:max(var(--content-gutter),calc((100vw - var(--content-width))/2))}
+@media(max-width:760px){body.site-refined .areas-page .page-intro__copy{padding-inline:var(--content-gutter)}}
