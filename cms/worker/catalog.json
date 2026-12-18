@@ -2050,7 +2050,7 @@
           "label": "Section image",
           "section": "Buying process",
           "value": {
-            "src": "/images/search-step-1.webp",
+            "src": "/images/search-brief.webp",
             "alt": ""
           },
           "editorGroup": "home-new-search-steps",
@@ -2062,7 +2062,7 @@
           "label": "Section image",
           "section": "Buying process",
           "value": {
-            "src": "/images/search-step-2.webp",
+            "src": "/images/search-cottage.webp",
             "alt": ""
           },
           "editorGroup": "home-new-search-steps",
@@ -2074,7 +2074,7 @@
           "label": "Section image",
           "section": "Buying process",
           "value": {
-            "src": "/images/search-step-3.webp",
+            "src": "/images/search-viewing.webp",
             "alt": ""
           },
           "editorGroup": "home-new-search-steps",
@@ -2086,7 +2086,7 @@
           "label": "Section image",
           "section": "Buying process",
           "value": {
-            "src": "/images/search-step-4.webp",
+            "src": "/images/search-negotiation.webp",
             "alt": ""
           },
           "editorGroup": "home-new-search-steps",
@@ -2098,7 +2098,7 @@
           "label": "Section image",
           "section": "Buying process",
           "value": {
-            "src": "/images/search-step-5.webp",
+            "src": "/images/search-completion.webp",
             "alt": ""
           },
           "editorGroup": "home-new-search-steps",
@@ -4373,7 +4373,7 @@
           "value": null,
           "items": [
             {
-              "template": "<li><a href=\"/how-i-can-help-you/#step-1\" data-cms-link=\"home-new-link-5\"><span class=\"nh-index\" aria-hidden=\"true\"><cms-text data-cms=\"home-new-text-41\" data-cms-auto-number=\"2\">01</cms-text></span><div><img loading=\"lazy\" alt=\"\" src=\"/images/search-step-1.webp\" data-cms=\"home-new-image-1\"><h3 data-cms-rich=\"home-new-rich-22\"><cms-text data-cms=\"home-new-text-42\">Define your search</cms-text></h3><p data-cms-rich=\"home-new-rich-23\" data-cms-prose=\"home-new-prose-7\"><cms-text data-cms=\"home-new-text-43\">Get to know the area and agree a clear brief for your search.</cms-text></p></div></a></li>",
+              "template": "<li><a href=\"/how-i-can-help-you/#step-1\" data-cms-link=\"home-new-link-5\"><span class=\"nh-index\" aria-hidden=\"true\"><cms-text data-cms=\"home-new-text-41\" data-cms-auto-number=\"2\">01</cms-text></span><div><img loading=\"lazy\" alt=\"\" src=\"/images/search-brief.webp\" data-cms=\"home-new-image-1\"><h3 data-cms-rich=\"home-new-rich-22\"><cms-text data-cms=\"home-new-text-42\">Define your search</cms-text></h3><p data-cms-rich=\"home-new-rich-23\" data-cms-prose=\"home-new-prose-7\"><cms-text data-cms=\"home-new-text-43\">Get to know the area and agree a clear brief for your search.</cms-text></p></div></a></li>",
               "fields": [
                 {
                   "id": "home-new-link-5",
@@ -4393,7 +4393,7 @@
                   "label": "Image",
                   "section": "Buying process",
                   "value": {
-                    "src": "/images/search-step-1.webp",
+                    "src": "/images/search-brief.webp",
                     "alt": ""
                   }
                 },
@@ -4458,7 +4458,7 @@
                   "label": "Buying process image",
                   "section": "Buying process",
                   "value": {
-                    "src": "/images/search-step-1.webp",
+                    "src": "/images/search-brief.webp",
                     "alt": ""
                   }
                 },
@@ -4519,7 +4519,7 @@
               "icon": null
             },
             {
-              "template": "<li><a href=\"/how-i-can-help-you/#step-2\" data-cms-link=\"home-new-link-6\"><span class=\"nh-index\" aria-hidden=\"true\"><cms-text data-cms=\"home-new-text-44\" data-cms-auto-number=\"2\">02</cms-text></span><div><img loading=\"lazy\" alt=\"\" src=\"/images/search-step-2.webp\" data-cms=\"home-new-image-2\"><h3 data-cms-rich=\"home-new-rich-24\"><cms-text data-cms=\"home-new-text-45\">Find the right properties</cms-text></h3><p data-cms-rich=\"home-new-rich-25\" data-cms-prose=\"home-new-prose-8\"><cms-text data-cms=\"home-new-text-46\">Explore the whole market, including homes being sold privately.</cms-text></p></div></a></li>",
+              "template": "<li><a href=\"/how-i-can-help-you/#step-2\" data-cms-link=\"home-new-link-6\"><span class=\"nh-index\" aria-hidden=\"true\"><cms-text data-cms=\"home-new-text-44\" data-cms-auto-number=\"2\">02</cms-text></span><div><img loading=\"lazy\" alt=\"\" src=\"/images/search-cottage.webp\" data-cms=\"home-new-image-2\"><h3 data-cms-rich=\"home-new-rich-24\"><cms-text data-cms=\"home-new-text-45\">Find the right properties</cms-text></h3><p data-cms-rich=\"home-new-rich-25\" data-cms-prose=\"home-new-prose-8\"><cms-text data-cms=\"home-new-text-46\">Explore the whole market, including homes being sold privately.</cms-text></p></div></a></li>",
               "fields": [
                 {
                   "id": "home-new-link-6",
@@ -4539,7 +4539,7 @@
                   "label": "Image",
                   "section": "Buying process",
                   "value": {
-                    "src": "/images/search-step-2.webp",
+                    "src": "/images/search-cottage.webp",
                     "alt": ""
                   }
                 },
@@ -4604,7 +4604,7 @@
                   "label": "Buying process image",
                   "section": "Buying process",
                   "value": {
-                    "src": "/images/search-step-2.webp",
+                    "src": "/images/search-cottage.webp",
                     "alt": ""
                   }
                 },
@@ -4665,7 +4665,7 @@
               "icon": null
             },
             {
-              "template": "<li><a href=\"/how-i-can-help-you/#step-3\" data-cms-link=\"home-new-link-7\"><span class=\"nh-index\" aria-hidden=\"true\"><cms-text data-cms=\"home-new-text-47\" data-cms-auto-number=\"2\">03</cms-text></span><div><img loading=\"lazy\" alt=\"\" src=\"/images/search-step-3.webp\" data-cms=\"home-new-image-3\"><h3 data-cms-rich=\"home-new-rich-26\"><cms-text data-cms=\"home-new-text-48\">Preview and view</cms-text></h3><p data-cms-rich=\"home-new-rich-27\" data-cms-prose=\"home-new-prose-9\"><cms-text data-cms=\"home-new-text-49\">Emma can view properties for you or join you at viewings to assess the shortlist.</cms-text></p></div></a></li>",
+              "template": "<li><a href=\"/how-i-can-help-you/#step-3\" data-cms-link=\"home-new-link-7\"><span class=\"nh-index\" aria-hidden=\"true\"><cms-text data-cms=\"home-new-text-47\" data-cms-auto-number=\"2\">03</cms-text></span><div><img loading=\"lazy\" alt=\"\" style=\"object-position:85% center\" src=\"/images/search-viewing.webp\" data-cms=\"home-new-image-3\"><h3 data-cms-rich=\"home-new-rich-26\"><cms-text data-cms=\"home-new-text-48\">Preview and view</cms-text></h3><p data-cms-rich=\"home-new-rich-27\" data-cms-prose=\"home-new-prose-9\"><cms-text data-cms=\"home-new-text-49\">Emma can view properties for you or join you at viewings to assess the shortlist.</cms-text></p></div></a></li>",
               "fields": [
                 {
                   "id": "home-new-link-7",
@@ -4685,7 +4685,7 @@
                   "label": "Image",
                   "section": "Buying process",
                   "value": {
-                    "src": "/images/search-step-3.webp",
+                    "src": "/images/search-viewing.webp",
                     "alt": ""
                   }
                 },
@@ -4750,7 +4750,7 @@
                   "label": "Buying process image",
                   "section": "Buying process",
                   "value": {
-                    "src": "/images/search-step-3.webp",
+                    "src": "/images/search-viewing.webp",
                     "alt": ""
                   }
                 },
@@ -4811,7 +4811,7 @@
               "icon": null
             },
             {
-              "template": "<li><a href=\"/how-i-can-help-you/#step-4\" data-cms-link=\"home-new-link-8\"><span class=\"nh-index\" aria-hidden=\"true\"><cms-text data-cms=\"home-new-text-50\" data-cms-auto-number=\"2\">04</cms-text></span><div><img loading=\"lazy\" alt=\"\" src=\"/images/search-step-4.webp\" data-cms=\"home-new-image-4\"><h3 data-cms-rich=\"home-new-rich-28\"><cms-text data-cms=\"home-new-text-51\">Negotiate the purchase</cms-text></h3><p data-cms-rich=\"home-new-rich-29\" data-cms-prose=\"home-new-prose-10\"><cms-text data-cms=\"home-new-text-52\">Emma uses her experience and local knowledge to negotiate the price and terms.</cms-text></p></div></a></li>",
+              "template": "<li><a href=\"/how-i-can-help-you/#step-4\" data-cms-link=\"home-new-link-8\"><span class=\"nh-index\" aria-hidden=\"true\"><cms-text data-cms=\"home-new-text-50\" data-cms-auto-number=\"2\">04</cms-text></span><div><img loading=\"lazy\" alt=\"\" src=\"/images/search-negotiation.webp\" data-cms=\"home-new-image-4\"><h3 data-cms-rich=\"home-new-rich-28\"><cms-text data-cms=\"home-new-text-51\">Negotiate the purchase</cms-text></h3><p data-cms-rich=\"home-new-rich-29\" data-cms-prose=\"home-new-prose-10\"><cms-text data-cms=\"home-new-text-52\">Emma uses her experience and local knowledge to negotiate the price and terms.</cms-text></p></div></a></li>",
               "fields": [
                 {
                   "id": "home-new-link-8",
@@ -4831,7 +4831,7 @@
                   "label": "Image",
                   "section": "Buying process",
                   "value": {
-                    "src": "/images/search-step-4.webp",
+                    "src": "/images/search-negotiation.webp",
                     "alt": ""
                   }
                 },
@@ -4896,7 +4896,7 @@
                   "label": "Buying process image",
                   "section": "Buying process",
                   "value": {
-                    "src": "/images/search-step-4.webp",
+                    "src": "/images/search-negotiation.webp",
                     "alt": ""
                   }
                 },
@@ -4957,7 +4957,7 @@
               "icon": null
             },
             {
-              "template": "<li><a href=\"/how-i-can-help-you/#step-5\" data-cms-link=\"home-new-link-9\"><span class=\"nh-index\" aria-hidden=\"true\"><cms-text data-cms=\"home-new-text-53\" data-cms-auto-number=\"2\">05</cms-text></span><div><img loading=\"lazy\" alt=\"\" src=\"/images/search-step-5.webp\" data-cms=\"home-new-image-5\"><h3 data-cms-rich=\"home-new-rich-30\"><cms-text data-cms=\"home-new-text-54\">Progress to completion</cms-text></h3><p data-cms-rich=\"home-new-rich-31\" data-cms-prose=\"home-new-prose-11\"><cms-text data-cms=\"home-new-text-55\">Emma works with agents and solicitors to keep the purchase moving through exchange and completion.</cms-text></p></div></a></li>",
+              "template": "<li><a href=\"/how-i-can-help-you/#step-5\" data-cms-link=\"home-new-link-9\"><span class=\"nh-index\" aria-hidden=\"true\"><cms-text data-cms=\"home-new-text-53\" data-cms-auto-number=\"2\">05</cms-text></span><div><img loading=\"lazy\" alt=\"\" src=\"/images/search-completion.webp\" data-cms=\"home-new-image-5\"><h3 data-cms-rich=\"home-new-rich-30\"><cms-text data-cms=\"home-new-text-54\">Progress to completion</cms-text></h3><p data-cms-rich=\"home-new-rich-31\" data-cms-prose=\"home-new-prose-11\"><cms-text data-cms=\"home-new-text-55\">Emma works with agents and solicitors to keep the purchase moving through exchange and completion.</cms-text></p></div></a></li>",
               "fields": [
                 {
                   "id": "home-new-link-9",
@@ -4977,7 +4977,7 @@
                   "label": "Image",
                   "section": "Buying process",
                   "value": {
-                    "src": "/images/search-step-5.webp",
+                    "src": "/images/search-completion.webp",
                     "alt": ""
                   }
                 },
@@ -5042,7 +5042,7 @@
                   "label": "Buying process image",
                   "section": "Buying process",
                   "value": {
-                    "src": "/images/search-step-5.webp",
+                    "src": "/images/search-completion.webp",
                     "alt": ""
                   }
                 },
@@ -34758,24 +34758,24 @@
       "name": "emma-at-home-960.webp"
     },
     {
-      "src": "/images/search-step-1.webp",
-      "name": "search-step-1.webp"
+      "src": "/images/search-brief.webp",
+      "name": "search-brief.webp"
     },
     {
-      "src": "/images/search-step-2.webp",
-      "name": "search-step-2.webp"
+      "src": "/images/search-cottage.webp",
+      "name": "search-cottage.webp"
     },
     {
-      "src": "/images/search-step-3.webp",
-      "name": "search-step-3.webp"
+      "src": "/images/search-viewing.webp",
+      "name": "search-viewing.webp"
     },
     {
-      "src": "/images/search-step-4.webp",
-      "name": "search-step-4.webp"
+      "src": "/images/search-negotiation.webp",
+      "name": "search-negotiation.webp"
     },
     {
-      "src": "/images/search-step-5.webp",
-      "name": "search-step-5.webp"
+      "src": "/images/search-completion.webp",
+      "name": "search-completion.webp"
     },
     {
       "src": "/images/offmarket-house-garden-41e52701.webp",
