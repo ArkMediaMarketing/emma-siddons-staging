@@ -1,7 +1,7 @@
 /** Editorial names are explicit metadata, independent of editable copy. */
 const sections={
  home:['Hero','Client reviews','Property search service','About me','Areas covered','Off-market homes','Contact'],
- 'home-new':['Hero','Credentials','About Emma','Buyer benefits','Off-market homes','Buying process','Services & fees','Areas covered','Client testimonial','Off-market guide','Frequently asked questions','Contact','Client reviews'],
+ 'home-new':['Hero','Credentials','About Emma','Buyer benefits','Buying process','Off-market homes','Services & fees','Areas covered','Client testimonial','Off-market guide','Frequently asked questions','Contact','Client reviews'],
  v2:['Hero','Property search service','About Emma','Off-market homes','Areas covered','Client testimonial','Frequently asked questions','Contact'],
  'about-me':['Introduction','Local knowledge & background','Personal service','Contact','Profile','Emma in brief','What I bring','Client reviews','Working with me','Contact'],
  'areas-covered':['Introduction','Hertfordshire','Neighbouring counties','Choosing an area','Contact'],
@@ -9,7 +9,7 @@ const sections={
  'guides--finding-off-market-homes':['Guide introduction','Contact'],
  'how-i-can-help-you':['Introduction','Buying process','Contact','Search introduction','Your situation','Working together','Independent advice','Contact'],
  'off-market-homes-hertfordshire':['Introduction','Understanding off-market homes','Finding the right fit','Private buying guide','Contact'],
- 'services-and-fees':['Introduction','Property search service','Fees & payment','Contact','Frequently asked questions'],
+ 'services-and-fees':['Introduction','Property search service','Fees & payment','Contact','Contact CTA','Frequently asked questions'],
 };
 const columns={
  'about-me':[[1,0,'Local knowledge'],[1,1,'Professional background']],

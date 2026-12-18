@@ -36,5 +36,14 @@ const steps = connectTabs('.help-situations .stepper__btn', (index, count) => {
   if (previous) previous.disabled = index === 0;
   if (next) next.disabled = index === count - 1;
 });
+// Homepage cards link directly to the relevant stage of the search.
+function openLinkedStep() {
+  const match = /^#step-([1-5])$/.exec(location.hash);
+  if (!match || !steps.count) return;
+  steps.show(Number(match[1]) - 1);
+  document.querySelector('.stepper__btn[aria-selected="true"]')?.scrollIntoView({block:'center'});
+}
+openLinkedStep();
+window.addEventListener('hashchange', openLinkedStep);
 previous?.addEventListener('click', () => steps.show(Math.max(0, current - 1)));
 next?.addEventListener('click', () => steps.show(Math.min(steps.count - 1, current + 1)));

@@ -60,7 +60,10 @@
         "Will we discuss fees before work starts?",
         "Yes. The scope of my involvement and the fee arrangement are agreed with you before I start work."
       ]
-    ]
+    ],
+    "cardImage": "braughing.webp",
+    "cardAlt": "Village homes in Braughing",
+    "cardDescription": "Emma explores your budget, your preferred areas, your home and work life, as well as what you want from your new life and your new home."
   },
   {
     "slug": "home-search-service",
@@ -123,7 +126,10 @@
         "Which areas do you cover?",
         "My main focus is Hertfordshire. I also help buyers searching in west Essex and South Cambridgeshire."
       ]
-    ]
+    ],
+    "cardImage": "country-property.webp",
+    "cardAlt": "A country property and garden",
+    "cardDescription": "Emma uses her knowledge, expertise and established relationships to find suitable homes, including opportunities that may not be publicly advertised."
   },
   {
     "slug": "accompanied-viewings",
@@ -186,7 +192,10 @@
         "Can you help compare different homes?",
         "Yes. We can review how each home fits your priorities and discuss the practical trade-offs before you decide what to pursue."
       ]
-    ]
+    ],
+    "cardImage": "oilseed-rape-hero.jpg",
+    "cardAlt": "A path through open countryside",
+    "cardDescription": "Emma can visit properties before you travel, provide remote viewings and join you at viewings. She assesses each home against your brief, looking for potential and any hidden issues."
   },
   {
     "slug": "negotiation-completion",
@@ -249,6 +258,9 @@
         "How are fees agreed?",
         "The full fee arrangement, scope of support and payment terms are confirmed with you in writing before work begins."
       ]
-    ]
+    ],
+    "cardImage": "much-hadham-sign-and-house-1080.webp",
+    "cardAlt": "A traditional house in Much Hadham, Hertfordshire",
+    "cardDescription": "When you find the right home, Emma will negotiate the price and terms on your behalf and drive the process through exchange and completion."
   }
 ]

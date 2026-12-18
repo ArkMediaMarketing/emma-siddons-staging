@@ -8,7 +8,7 @@ const collectionId='managed-services';
 const withSectionHeadings=(s:any)=>({journeyHeading:'The steps involved',journeyIntro:'Here is how I handle this part of your purchase.',faqHeading:'Questions about this service',...s});
 const escape=(v:unknown)=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const paragraphs=(items:string[])=>items.map(p=>`<p>${escape(p)}</p>`).join('');
-const initial=()=>seed.map(s=>({...structuredClone(s),id:'seed-'+s.slug,enabled:true,journeyHeading:'The steps involved',journeyIntro:'Here is how I handle this part of your purchase.',faqHeading:'Questions about this service',image:'/images/'+s.image,cardDescription:s.paragraphs[0],buttonText:'Talk to me about your search',buttonUrl:'/contact/'}));
+const initial=()=>seed.map(s=>({...structuredClone(s),id:'seed-'+s.slug,enabled:true,journeyHeading:'The steps involved',journeyIntro:'Here is how I handle this part of your purchase.',faqHeading:'Questions about this service',image:'/images/'+s.cardImage,alt:s.cardAlt,cardDescription:s.cardDescription,buttonText:'Talk to me about your search',buttonUrl:'/contact/'}));
 export async function serviceState(env:CmsEnv){
  const row=await env.DB.prepare('SELECT * FROM documents WHERE id=?').bind(collectionId).first();
  return row?{services:JSON.parse(row.draft).services.map(withSectionHeadings),published:row.published?JSON.parse(row.published).services.map(withSectionHeadings):null,revision:row.revision,updatedAt:row.updated_at}:{services:initial(),published:null,revision:0,updatedAt:null};

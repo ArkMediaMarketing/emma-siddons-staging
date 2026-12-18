@@ -15,8 +15,8 @@ test('Paragraph groups preserve paragraph boundaries without forced line breaks'
  assert.equal(sanitizeProse('<p>A<br>B</p><p>C</p>'),'<p>A B</p><p>C</p>');
  assert.deepEqual(proseParagraphs('<p>A</p><p>B</p>'),['A','B']);
  const initial=await call('/api/pages/home-new'),original=structuredClone(initial.values);
- const field=initial.document.fields.find(f=>f.type==='prose'&&f.section==='About Emma'&&f.blocks.length===3);
- assert.ok(field,'About paragraphs must share one field');
+ const field=initial.document.fields.find(f=>f.type==='prose'&&f.section==='Off-market homes'&&f.blocks.length===2);
+ assert.ok(field,'Off-market paragraphs must share one field');
  const content='<p>Paragraph verification one.</p><p>Paragraph <em>verification</em> two.</p><p>Paragraph verification three.</p>';
  try{
   const saved=await call('/api/pages/home-new','PUT',{revision:initial.revision,values:{...original,[field.id]:content}});
@@ -25,7 +25,7 @@ test('Paragraph groups preserve paragraph boundaries without forced line breaks'
   const $=load(await (await fetch(origin+'/')).text());
   const paragraphs=$('main p').toArray().filter(el=>$(el).text().startsWith('Paragraph verification'));
   assert.equal(paragraphs.length,3);assert.equal($('p p').length,0);
-  assert.equal($('main').text().includes('My background in law, accountancy and investment banking'),false);
+  assert.equal($('main').text().includes('Many homes never appear on a property portal'),false);
  }finally{
   const state=await call('/api/pages/home-new');const saved=await call('/api/pages/home-new','PUT',{revision:state.revision,values:original});await call('/api/pages/home-new/publish','POST',{revision:saved.revision});
  }

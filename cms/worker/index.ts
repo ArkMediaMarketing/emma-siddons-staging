@@ -63,7 +63,7 @@ export default {async fetch(req:Request,env:CmsEnv){
  const url=new URL(req.url), p=url.pathname;
  if(/^\/(?:services\/)?(?:consultation-search-brief|home-search-service|accompanied-viewings|negotiation-completion)(?:\/index\.html|\/|\.html)?$/.test(p))return new Response('This page is no longer available.',{status:410,headers:{'Content-Type':'text/plain; charset=utf-8','Cache-Control':'no-store','X-Robots-Tag':'noindex, nofollow'}});
  if(['/home-new','/home-new/','/home-new/index.html'].includes(p)){url.pathname='/';return Response.redirect(url,301);}
- if(/^\/(?:blog|post)(?:\/|\.html(?:\/|$)|$)/i.test(p))return new Response('This page is no longer available.',{status:410,headers:{'Content-Type':'text/plain; charset=utf-8','Cache-Control':'no-store','X-Robots-Tag':'noindex, nofollow'}});
+ if(/^\/(?:blog|post|areas-covered|guides\/finding-off-market-homes)(?:\/|\.html(?:\/|$)|$)/i.test(p))return new Response('This page is no longer available.',{status:410,headers:{'Content-Type':'text/plain; charset=utf-8','Cache-Control':'no-store','X-Robots-Tag':'noindex, nofollow'}});
  try {
   const auth=await authRoute(req,env);if(auth)return auth;
   if(['/admin/login','/admin/login/','/admin/setup','/admin/setup/'].includes(p)) {
@@ -85,7 +85,7 @@ export default {async fetch(req:Request,env:CmsEnv){
    if(p==='/api/session'&&req.method==='GET')return json({email,local:env.LOCAL_DEVELOPMENT==='true'});
    if(p==='/api/pages'&&req.method==='GET') {
     const rows=await env.DB.prepare('SELECT id,revision,updated_at,published_at FROM documents').all();
-    return json(catalog.documents.map(({id,title,route,fields})=>({id,title,route,fieldCount:fields.length,...rows.results.find(r=>r.id===id)})));
+    return json(catalog.documents.filter(d=>!['areas-covered','guides--finding-off-market-homes'].includes(d.id)).map(({id,title,route,fields})=>({id,title,route,fieldCount:fields.length,...rows.results.find(r=>r.id===id)})));
    }
    if(p==='/api/media'&&req.method==='GET') {
     const rows=await env.DB.prepare('SELECT id,name,type,created_at FROM media ORDER BY created_at DESC').all();

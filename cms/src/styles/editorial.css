@@ -1,0 +1,156 @@
+/* Shared picture-led banners. Keep text over the opaque side of each photograph. */
+#main {
+  --section-space: clamp(36px,4.3vw,68px);
+  --edge: max(var(--content-gutter),calc((100vw - var(--content-width))/2));
+}
+.home-new-page #main {
+  --edge:max(var(--site-gutter),calc((100cqw - var(--site-container-max))/2 + var(--site-gutter)));
+}
+#main .wide-hero {
+  --tint: 32 59 44;
+  position:relative;
+  isolation:isolate;
+  display:grid;
+  grid-template-columns:1fr;
+  align-items:center;
+  width:100%;
+  max-width:none;
+  margin:0;
+  padding:0;
+  background:rgb(var(--tint));
+  overflow:hidden;
+  min-height:clamp(480px,37vw,640px);
+}
+#main .light-hero { --tint:248 247 244; }
+#main .wide-hero .wide-photo {
+  position:absolute;
+  inset:0 0 0 auto;
+  width:66%;
+  height:100%;
+  max-height:none;
+  min-height:0;
+  margin:0;
+  border-radius:0;
+  z-index:-2;
+}
+#main .wide-hero :is(img.wide-photo,.wide-photo img) {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:50% 36%;
+  max-height:none;
+  border-radius:0;
+}
+#main .wide-hero img.wide-photo { width:66%; }
+#main .wide-hero::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  background:linear-gradient(90deg,rgb(var(--tint)) 34%,rgb(var(--tint) / .90) 46%,transparent 62%);
+}
+#main .wide-hero .wide-copy {
+  box-sizing:content-box;
+  width:min(43vw,625px);
+  max-width:none;
+  padding:clamp(44px,4.5vw,72px) 0;
+  margin:0 0 0 var(--edge);
+  background:none;
+}
+#main .wide-hero .eyebrow {font:400 11px/1.6 Arial,Helvetica,sans-serif;letter-spacing:2.6px;margin:0 0 22px}
+#main .wide-hero .rule {display:block;width:44px;height:1px;margin:0 0 30px}
+#main .wide-hero h1 {font-size:clamp(40px,4.15vw,66px);line-height:1.06;margin:0 0 22px;max-width:none;text-wrap:balance}
+#main .wide-hero .wide-copy :is(p:not(.eyebrow),blockquote) {font-size:clamp(17px,1.35vw,21px);line-height:1.5;max-width:32em;margin:0 0 26px}
+#main .wide-hero .wide-copy :is(.b-hero__actions,.services-actions,.nh-actions) {margin:0;flex-direction:row;flex-wrap:wrap;gap:12px}
+#main .wide-hero .wide-copy .button {white-space:normal;text-align:center}
+#main .nh-actions .button {padding:14px 18px;font-size:16px}
+#main .nh-actions .about-link {background:transparent;border:1px solid #344d3d;color:#344d3d}
+#main .nh-actions .about-link:hover {background:#e0e8dd}
+#main .wide-hero :is(.nh-lead,.lead), #main .light-hero .wide-copy p:not(.eyebrow) {color:#172431}
+#main blockquote, #main blockquote p, #main .emma-quote {font-style:italic}
+#main :is(cite,figcaption) {font-style:normal}
+#main .landscape {
+  background:linear-gradient(90deg,rgba(25,49,35,.96),rgba(25,49,35,.83) 38%,rgba(25,49,35,.08) 90%),url('/images/oilseed-rape-hero.jpg') center 51% / cover;
+  padding:var(--section-space) var(--edge);
+  color:white;
+  margin:0;
+  text-align:left;
+}
+#main .landscape h2 {font-size:clamp(31px,3vw,46px);font-weight:400;line-height:1.14;margin:0 0 14px;color:white}
+#main .landscape p {font-size:19px;color:white;margin:0 0 24px;max-width:31em}
+#main .landscape p.emma-quote {font-size:clamp(23px,2vw,32px);line-height:1.4;max-width:26em}
+#main .landscape-links {display:flex;gap:14px;flex-wrap:wrap}
+#main .landscape-links a {display:block;color:#fff;background:#233f30a6;border:1px solid #fffc;padding:13px 22px;line-height:1.4;font-size:18px;text-decoration:none}
+#main .landscape-links a:hover {background:#fff;color:#233f30}
+#main .new-home {--nh-section-space:var(--section-space)}
+#main .nh-reviews {grid-template-rows:auto;padding-block:28px;border:0}
+#main .nh-review-rating a {text-decoration:underline;text-underline-offset:4px}
+#main .search-steps {text-align:center;background:#f8f7f4;box-shadow:0 0 0 100vmax #f8f7f4;clip-path:inset(0 -100vmax)}
+#main .steps-heading {max-width:760px;margin:auto}
+#main .steps-heading h2 {margin:0 0 14px}
+#main .steps-heading p:last-child {max-width:620px;margin:auto}
+#main .nh-journey {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(18px,2vw,32px);margin:52px 0 30px;text-align:left}
+#main .nh-journey li {display:block;border:0;padding:0;position:relative}
+#main .nh-journey a {display:block;height:100%;color:inherit;text-decoration:none}
+#main .nh-journey a:hover h3 {text-decoration:underline;text-underline-offset:4px}
+#main .nh-journey img {width:100%;aspect-ratio:1.48;object-fit:cover;display:block;margin-bottom:18px}
+#main .nh-journey .nh-index {position:absolute;top:-22px;left:50%;transform:translateX(-50%);display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#ebe2d8;border:2px solid #f8f7f4;padding:0;color:#172431;font:20px Georgia,serif}
+#main .nh-journey h3 {font-size:clamp(21px,1.55vw,26px);line-height:1.2;margin-bottom:10px}
+#main .nh-journey p {font-size:16px;color:black}
+#main .nh-offmarket__photo {min-height:440px}
+#main .nh-offmarket__copy {padding-block:var(--section-space)}
+#main .map-band {background:#e2e9e2}
+#main .nh-places {padding-block:32px}
+#main .search-map {width:100%;height:auto;max-width:560px;justify-self:center}
+#main .nh-testimonial {background:white}
+#main .nh-testimonial blockquote {margin-bottom:0}
+#main .about-brief :is(.story,.qa,.reviews),#main .stepper {padding-block:var(--section-space)}
+#main .story__grid {display:block}
+#main .principle h2 {font-size:26px;margin:0 0 12px}
+#main .stepper__head {margin-bottom:26px}
+#main .stepper__panel {max-width:1040px}
+#main .offmarket-process {margin-top:var(--section-space)}
+#main .offmarket-process__panel {grid-template-columns:1fr 1.2fr}
+#main .offmarket-process__methods {grid-column:auto}
+#main .offmarket-questions {margin-block:var(--section-space);padding-block:0}
+#main .offmarket-questions .faq p,#main .services-cards p,#main .services-fees p,#main .qa details p {color:black}
+#main :is(.services-offer,.services-fees) {padding-block:var(--section-space) 0}
+#main .fee-reviews {margin-top:var(--section-space);padding-block:var(--section-space);background:#e6ece4}
+#main .fee-reviews>div {display:grid;grid-template-columns:1.45fr 1fr;gap:5vw;align-items:center}
+#main .fee-reviews figure {margin:0}
+#main .fee-reviews blockquote {font-size:clamp(24px,2.25vw,36px);line-height:1.3;color:#233f30;margin:0 0 14px}
+#main .contact-enquiry {margin-block:var(--section-space)}
+#main .services-cards p {margin-bottom:0}
+#main .offmarket-process__heading>p {color:#000}
+@media(min-width:761px) {
+  #main .b-hero .wide-photo, #main .wide-hero.services-hero img.wide-photo {width:56%}
+  #main .b-hero .wide-photo img, #main .wide-hero.services-hero img.wide-photo {object-position:5% 20%}
+  #main .b-hero::after,#main .services-hero::after {background:linear-gradient(90deg,rgb(var(--tint)) 44%,rgb(var(--tint) / .87) 49%,transparent 61%)}
+}
+@media(max-width:1050px) {
+  #main .nh-journey {grid-template-columns:repeat(3,minmax(0,1fr));row-gap:46px}
+  #main .wide-hero .wide-copy {width:48vw}
+  #main .wide-hero .wide-photo, #main .wide-hero img.wide-photo {width:60%}
+  #main .wide-hero::after {background:linear-gradient(90deg,rgb(var(--tint)) 44%,rgb(var(--tint) / .93) 52%,transparent 68%)}
+}
+@media(max-width:760px) {
+  #main .wide-hero,#main .wide-grid {display:flex;flex-direction:column;min-height:0;width:100%;gap:0}
+  #main .wide-hero::after {display:none}
+  #main .wide-hero img.wide-photo {order:0}
+  #main .wide-hero .wide-copy {width:auto;align-self:stretch;margin:0;padding:36px var(--edge)}
+  #main .wide-hero .wide-photo,#main .wide-hero img.wide-photo {position:relative;inset:auto;z-index:auto;width:100%;height:clamp(250px,65vw,400px);min-height:0}
+  #main .wide-hero h1 {font-size:clamp(35px,8vw,48px)}
+  #main .nh-journey {grid-template-columns:repeat(2,minmax(0,1fr))}
+  #main .landscape {background-image:linear-gradient(#192f22d9,#192f228c),url('/images/oilseed-rape-hero.jpg')}
+  #main .landscape-links a {width:100%;text-align:center;overflow-wrap:anywhere}
+  #main .fee-reviews>div,#main .offmarket-process__panel {grid-template-columns:1fr}
+  #main .offmarket-process__panel>img {height:250px;min-height:0}
+  #main .nh-offmarket__photo {min-height:260px}
+}
+@media(max-width:520px) {
+  #main .nh-journey {grid-template-columns:1fr;gap:26px;margin-top:34px}
+  #main .nh-journey a>div {display:grid;grid-template-columns:30% 1fr;column-gap:16px}
+  #main .nh-journey img {grid-row:1/3;aspect-ratio:1; margin:0}
+  #main .nh-journey .nh-index {left:15%;top:-14px;width:32px;height:32px;font-size:15px}
+  #main .nh-actions .button {width:100%;justify-content:center}
+}

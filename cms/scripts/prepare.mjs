@@ -151,8 +151,6 @@ async function instrument(file) {
     for(const field of fields)if(keys.has(field.id)||field.legacyIds?.some(key=>keys.has(key)))field.hiddenFromEditor=true;
     retired.remove();
    }
-   // Instrument new FAQs last to preserve saved field IDs, then place them before the CTA.
-   if(id==='services-and-fees')container.find('[data-services-faq]').insertBefore(container.find('.services-cta'));
    refinePageEditor({$,container,fields,id});
    finaliseEditorSchema({$,container,fields,id,scope});
    orderEditorFields({$,container,fields});
