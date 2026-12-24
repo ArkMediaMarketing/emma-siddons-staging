@@ -38,9 +38,9 @@
     z-index: 1;
     display: block;
     flex: none;
-    margin-top: -10svh;
-    padding: 5svh var(--inset) 0;
-    background: linear-gradient(transparent,#17362aea 5svh,var(--green-panel) 10svh);
+    margin-top: calc(-1 * var(--hero-overlap));
+    padding: calc(var(--hero-overlap) - 5svh) var(--inset) 0;
+    background: var(--hero-blend);
     color: white;
     --accent: #e6ddc9;
     --button: #faf7ef;

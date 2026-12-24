@@ -134,6 +134,19 @@
   #main .wide-hero::after {background:linear-gradient(90deg,rgb(var(--tint)) 44%,rgb(var(--tint) / .93) 52%,transparent 68%)}
 }
 @media(max-width:760px) {
+  /* Start the fade well above the first line of copy. Finish before
+     the edge of the photo so fractional pixel rounding cannot leave a seam. */
+  #main .wide-hero {
+    --hero-overlap: clamp(108px,21svh,195px);
+    --hero-blend: linear-gradient(to bottom,
+      rgb(23 54 42 / 0),
+      rgb(23 54 42 / .06) calc(var(--hero-overlap) * .15),
+      rgb(23 54 42 / .25) calc(var(--hero-overlap) * .33),
+      rgb(23 54 42 / .60) calc(var(--hero-overlap) * .52),
+      rgb(23 54 42 / .88) calc(var(--hero-overlap) * .70),
+      rgb(23 54 42 / .98) calc(var(--hero-overlap) * .87),
+      #17362a calc(var(--hero-overlap) - 3px));
+  }
   #main .wide-hero,#main .wide-grid {display:flex;flex-direction:column;min-height:0;width:100%;gap:0}
   #main .wide-hero::after {display:none}
   #main .wide-hero img.wide-photo {order:0}

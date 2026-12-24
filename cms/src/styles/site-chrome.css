@@ -133,11 +133,11 @@ body .footer.site-chrome .footer-socials a:hover { border-color:var(--green); ba
  body .footer.site-chrome .page-footer__inner { grid-template-columns:minmax(0,1fr) minmax(0,1fr); grid-template-areas:"brand navigation" "summary navigation" "contact contact" "meta meta"; gap:20px 40px; }
  body .footer.site-chrome .footer-contact { margin-top:12px; }
 }
-@media(max-width:600px) {
- body .footer.site-chrome { padding-top:42px; }
+@media(max-width:760px) {
+ body .footer.site-chrome { padding-top:32px; }
  body .footer.site-chrome .page-footer__inner { grid-template-columns:minmax(0,1fr); grid-template-areas:"brand" "summary" "navigation" "contact" "meta"; gap:22px; }
- body .footer.site-chrome nav { padding-top:2px; gap:4px 20px; }
- body .footer.site-chrome nav a { min-height:44px; padding:10px 0; font-size:17px; }
+ body .footer.site-chrome nav { grid-template-columns: minmax(0,1fr); gap:0; border-top:1px solid #dce2da; }
+ body .footer.site-chrome nav a { width:100%; min-height:44px; padding:10px 0; font-size:17px; border-bottom:1px solid #dce2da; }
  body .footer.site-chrome .footer-contact { margin-top:2px; gap:10px; }
  body .footer.site-chrome .footer-meta { margin-top:10px; padding-top:22px; align-items:flex-start; flex-direction:column-reverse; gap:18px; }
  body .footer.site-chrome .footer-socials { gap:12px; }
@@ -148,6 +148,23 @@ body .footer.site-chrome .footer-copyright .copyright { white-space:nowrap; }
 body .footer.site-chrome .footer-credit { white-space:nowrap; }
 body .footer.site-chrome .footer-credit a { color:#000; text-decoration:underline; text-underline-offset:3px; }
 body .footer.site-chrome .footer-credit a:hover { color:var(--green); }
+
+@media (max-width:760px) {
+  body .footer.site-chrome .footer-copyright {
+    flex-wrap: nowrap;
+    align-self: center;
+    width: max-content;
+    max-width: 96vw;
+    font: min(2.78vw,12px)/1.5 Arial,sans-serif;
+    gap: .55em;
+    letter-spacing: -.01em;
+  }
+  body .footer.site-chrome .footer-copyright cms-text { white-space: nowrap; }
+  body .footer.site-chrome .footer-copyright :is(.copyright,.footer-credit,.footer-credit a) {
+    font: inherit;
+    letter-spacing: inherit;
+  }
+}
 
 /* Compact header for pages with mobile heroes. */
 @media (max-width: 760px) {

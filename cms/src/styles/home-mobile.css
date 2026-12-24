@@ -15,9 +15,9 @@
   #main .nh-hero.wide-hero .wide-photo img { object-position: 50% 26%; }
   #main .nh-hero.wide-hero .wide-copy {
     position: relative;
-    margin: -10svh 0 0;
-    padding: 5svh 6vw 0;
-    background: linear-gradient(transparent, #17362ae8 6svh, var(--forest) 10svh);
+    margin: calc(-1 * var(--hero-overlap)) 0 0;
+    padding: calc(var(--hero-overlap) - 5svh) 6vw 0;
+    background: var(--hero-blend);
   }
   #main .nh-hero .wide-copy :is(.eyebrow,.nh-lead,.nh-actions) { display: none; }
   #main .nh-hero .portrait-only { display: block; }
@@ -77,4 +77,65 @@
   #main .nh-hero.wide-hero h1 { font-size: clamp(32px,min(10.8vw,6.75svh),44px); }
   #main .nh-hero.wide-hero .wide-copy .portrait-enquiry p { font-size: 16px; line-height: 1.28; }
   #main .nh-reviews .nh-reviews__summary { min-height: 46px; }
+}
+
+@media (max-width: 760px) {
+  #main .nh-journey h3 {
+    color: #101e19;
+    font-weight: 700;
+    margin: 0 0 8px;
+  }
+  #main .nh-journey p { font-size: 16px; line-height: 1.45; margin: 0; }
+  #main .nh-journey a > div { align-content: start; }
+  #main .nh-fees__inner {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding-block: 32px;
+  }
+  #main .nh-fees__inner > div:first-child { display: contents; }
+  #main .nh-fees__inner .eyebrow { margin-bottom: 12px; }
+  #main .nh-fees__inner h2 { margin-bottom: 14px; }
+  #main .nh-fees__inner > div:first-child p:not(.eyebrow) {
+    margin: 0 0 22px;
+    font-size: 17px;
+    line-height: 1.5;
+  }
+  #main .nh-fees__figures { grid-template-columns: minmax(0,1fr); gap: 0; }
+  #main .nh-fees__figures > div { padding: 20px 0; border-top: 1px solid #bcc8bd; }
+  #main .nh-fees__figures h3 {
+    color: #263e32;
+    font: 600 11px/1.4 Arial,sans-serif;
+    letter-spacing: .15em;
+    margin: 0 0 7px;
+  }
+  #main .nh-fees__figures .nh-fee-value {
+    display: flex;
+    align-items: baseline;
+    gap: 0 12px;
+    white-space: nowrap;
+    margin: 0 0 7px;
+    color: #284735;
+    font: 400 32px/1.2 Georgia,serif;
+  }
+  #main .nh-fee-value > cms-text { white-space: nowrap; }
+  #main .nh-fee-value span {
+    white-space: normal;
+    color: black;
+    margin: 0;
+    font: 16px/1.35 Georgia,serif;
+    text-wrap: balance;
+  }
+  #main .nh-fees__figures p:last-child { margin: 0; color: black; font-size: 16px; line-height: 1.45; }
+  #main .nh-fees__inner .nh-text-link {
+    order: 1;
+    align-self: flex-start;
+    margin: 0;
+    padding: 10px 0;
+    min-height: 44px;
+  }
+}
+@media (max-width: 520px) {
+  #main .nh-journey a > div { grid-template-rows: max-content 1fr; }
 }
