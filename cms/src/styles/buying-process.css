@@ -2,7 +2,7 @@
 @media(min-width:901px) and (min-height:650px){
  .site-refined .editorial-grid:has(>.numbered-list)>div:first-child{
   position:sticky;
-  top:32px;
+  top:calc(var(--site-header-space) + 32px);
   align-self:start;
  }
 }
