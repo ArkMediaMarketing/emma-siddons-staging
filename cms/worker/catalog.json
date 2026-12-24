@@ -1164,7 +1164,7 @@
           "type": "text",
           "label": "Content",
           "section": "Buying process",
-          "value": "Emma can view properties for you or join you at viewings to assess the shortlist.",
+          "value": "Emma can preview, provide virtual viewings or join you at viewings, providing expert and experienced assessments.",
           "editorGroup": "home-new-search-steps",
           "editorOrder": 30082
         },
@@ -1222,7 +1222,7 @@
           "type": "text",
           "label": "Content",
           "section": "Buying process",
-          "value": "Emma works with agents and solicitors to keep the purchase moving through exchange and completion.",
+          "value": "Emma works with all parties from offer stage through exchange and completion, providing momentum and experienced advice.",
           "editorGroup": "home-new-search-steps",
           "editorOrder": 30096
         },
@@ -2046,7 +2046,7 @@
           "type": "text",
           "label": "Introduction",
           "section": "Banner",
-          "value": "Emma searches for homes across Hertfordshire, including private sales, and negotiates on your behalf.",
+          "value": "Emma finds and secures the best homes in Hertfordshire, providing access to the whole market, not just the portals.",
           "editorGroup": "home-new-rich-73",
           "editorOrder": 10009
         },
@@ -2807,7 +2807,7 @@
           "label": "Content",
           "section": "Buying process",
           "value": null,
-          "template": "<cms-text data-cms=\"home-new-text-49\">Emma can view properties for you or join you at viewings to assess the shortlist.</cms-text>",
+          "template": "<cms-text data-cms=\"home-new-text-49\">Emma can preview, provide virtual viewings or join you at viewings, providing expert and experienced assessments.</cms-text>",
           "legacyIds": [
             "home-new-text-49"
           ],
@@ -2863,7 +2863,7 @@
           "label": "Content",
           "section": "Buying process",
           "value": null,
-          "template": "<cms-text data-cms=\"home-new-text-55\">Emma works with agents and solicitors to keep the purchase moving through exchange and completion.</cms-text>",
+          "template": "<cms-text data-cms=\"home-new-text-55\">Emma works with all parties from offer stage through exchange and completion, providing momentum and experienced advice.</cms-text>",
           "legacyIds": [
             "home-new-text-55"
           ],
@@ -3448,7 +3448,7 @@
           "label": "Introduction",
           "section": "Banner",
           "value": null,
-          "template": "<cms-text data-cms=\"home-new-text-146\">Emma searches for homes across Hertfordshire, including private sales, and negotiates on your behalf.</cms-text>",
+          "template": "<cms-text data-cms=\"home-new-text-146\">Emma finds and secures the best homes in Hertfordshire, providing access to the whole market, not just the portals.</cms-text>",
           "legacyIds": [
             "home-new-text-146"
           ],
@@ -4664,7 +4664,7 @@
               "icon": null
             },
             {
-              "template": "<li><span class=\"nh-index\" aria-hidden=\"true\"><cms-text data-cms=\"home-new-text-47\" data-cms-auto-number=\"2\">03</cms-text></span><div><img loading=\"lazy\" alt=\"\" style=\"object-position:85% center\" src=\"/images/search-viewing.webp\" data-cms=\"home-new-image-3\"><h3 data-cms-rich=\"home-new-rich-26\"><cms-text data-cms=\"home-new-text-48\">Preview and view</cms-text></h3><p data-cms-rich=\"home-new-rich-27\" data-cms-prose=\"home-new-prose-9\"><cms-text data-cms=\"home-new-text-49\">Emma can view properties for you or join you at viewings to assess the shortlist.</cms-text></p></div></li>",
+              "template": "<li><span class=\"nh-index\" aria-hidden=\"true\"><cms-text data-cms=\"home-new-text-47\" data-cms-auto-number=\"2\">03</cms-text></span><div><img loading=\"lazy\" alt=\"\" style=\"object-position:85% center\" src=\"/images/search-viewing.webp\" data-cms=\"home-new-image-3\"><h3 data-cms-rich=\"home-new-rich-26\"><cms-text data-cms=\"home-new-text-48\">Preview and view</cms-text></h3><p data-cms-rich=\"home-new-rich-27\" data-cms-prose=\"home-new-prose-9\"><cms-text data-cms=\"home-new-text-49\">Emma can preview, provide virtual viewings or join you at viewings, providing expert and experienced assessments.</cms-text></p></div></li>",
               "fields": [
                 {
                   "id": "home-new-image-3",
@@ -4728,7 +4728,7 @@
                   "type": "text",
                   "label": "Buying process content",
                   "section": "Buying process",
-                  "value": "Emma can view properties for you or join you at viewings to assess the shortlist.",
+                  "value": "Emma can preview, provide virtual viewings or join you at viewings, providing expert and experienced assessments.",
                   "editorGroup": "home-new-rich-27"
                 },
                 {
@@ -4759,7 +4759,7 @@
                   "label": "Buying process content",
                   "section": "Buying process",
                   "value": null,
-                  "template": "<cms-text data-cms=\"home-new-text-49\">Emma can view properties for you or join you at viewings to assess the shortlist.</cms-text>",
+                  "template": "<cms-text data-cms=\"home-new-text-49\">Emma can preview, provide virtual viewings or join you at viewings, providing expert and experienced assessments.</cms-text>",
                   "legacyIds": [
                     "home-new-text-49"
                   ],
@@ -4908,7 +4908,7 @@
               "icon": null
             },
             {
-              "template": "<li><span class=\"nh-index\" aria-hidden=\"true\"><cms-text data-cms=\"home-new-text-53\" data-cms-auto-number=\"2\">05</cms-text></span><div><img loading=\"lazy\" alt=\"\" src=\"/images/search-completion.webp\" data-cms=\"home-new-image-5\"><h3 data-cms-rich=\"home-new-rich-30\"><cms-text data-cms=\"home-new-text-54\">Progress to completion</cms-text></h3><p data-cms-rich=\"home-new-rich-31\" data-cms-prose=\"home-new-prose-11\"><cms-text data-cms=\"home-new-text-55\">Emma works with agents and solicitors to keep the purchase moving through exchange and completion.</cms-text></p></div></li>",
+              "template": "<li><span class=\"nh-index\" aria-hidden=\"true\"><cms-text data-cms=\"home-new-text-53\" data-cms-auto-number=\"2\">05</cms-text></span><div><img loading=\"lazy\" alt=\"\" src=\"/images/search-completion.webp\" data-cms=\"home-new-image-5\"><h3 data-cms-rich=\"home-new-rich-30\"><cms-text data-cms=\"home-new-text-54\">Progress to completion</cms-text></h3><p data-cms-rich=\"home-new-rich-31\" data-cms-prose=\"home-new-prose-11\"><cms-text data-cms=\"home-new-text-55\">Emma works with all parties from offer stage through exchange and completion, providing momentum and experienced advice.</cms-text></p></div></li>",
               "fields": [
                 {
                   "id": "home-new-image-5",
@@ -4972,7 +4972,7 @@
                   "type": "text",
                   "label": "Buying process content",
                   "section": "Buying process",
-                  "value": "Emma works with agents and solicitors to keep the purchase moving through exchange and completion.",
+                  "value": "Emma works with all parties from offer stage through exchange and completion, providing momentum and experienced advice.",
                   "editorGroup": "home-new-rich-31"
                 },
                 {
@@ -5003,7 +5003,7 @@
                   "label": "Buying process content",
                   "section": "Buying process",
                   "value": null,
-                  "template": "<cms-text data-cms=\"home-new-text-55\">Emma works with agents and solicitors to keep the purchase moving through exchange and completion.</cms-text>",
+                  "template": "<cms-text data-cms=\"home-new-text-55\">Emma works with all parties from offer stage through exchange and completion, providing momentum and experienced advice.</cms-text>",
                   "legacyIds": [
                     "home-new-text-55"
                   ],
@@ -8574,7 +8574,7 @@
           "type": "text",
           "label": "Content",
           "section": "What I bring",
-          "value": "Emma is an independent property finder specialising in Hertfordshire. Although she has excellent relationships with selling agents, her role is to represent the interests of the buyer and the buyer alone.",
+          "value": "Emma is the only independent property finder specialising in Hertfordshire. Her role is to act in the interests of the buyer and the buyer alone.",
           "editorGroup": "about-me-principles",
           "editorOrder": 40033
         },
@@ -8592,7 +8592,7 @@
           "type": "text",
           "label": "Content",
           "section": "What I bring",
-          "value": "Emma has a law degree from University College London, qualified as a chartered accountant and worked in investment banking in the City for ten years. Her heart lies in finding the right homes for her clients. In the past six years she has helped clients buy more than £100m worth of homes.",
+          "value": "Emma has a law degree from University College London, qualified as a chartered accountant and worked in investment banking in the City for ten years. In the past six years she has helped clients buy more than £100m worth of homes. Emma represents HNWs, celebrities, professionals, families and downsizers.",
           "editorGroup": "about-me-principles",
           "editorOrder": 40038
         },
@@ -9458,7 +9458,7 @@
           "label": "Content",
           "section": "What I bring",
           "value": null,
-          "template": "<cms-text data-cms=\"about-me-text-38\">Emma is an independent property finder specialising in Hertfordshire. Although she has excellent relationships with selling agents, her role is to represent the interests of the buyer and the buyer alone.</cms-text>",
+          "template": "<cms-text data-cms=\"about-me-text-38\">Emma is the only independent property finder specialising in Hertfordshire. Her role is to act in the interests of the buyer and the buyer alone.</cms-text>",
           "legacyIds": [
             "about-me-text-38"
           ],
@@ -9486,7 +9486,7 @@
           "label": "Content",
           "section": "What I bring",
           "value": null,
-          "template": "<cms-text data-cms=\"about-me-text-40\">Emma has a law degree from University College London, qualified as a chartered accountant and worked in investment banking in the City for ten years. Her heart lies in finding the right homes for her clients. In the past six years she has helped clients buy more than £100m worth of homes.</cms-text>",
+          "template": "<cms-text data-cms=\"about-me-text-40\">Emma has a law degree from University College London, qualified as a chartered accountant and worked in investment banking in the City for ten years. In the past six years she has helped clients buy more than £100m worth of homes. Emma represents HNWs, celebrities, professionals, families and downsizers.</cms-text>",
           "legacyIds": [
             "about-me-text-40"
           ],
@@ -10353,7 +10353,7 @@
           "value": null,
           "items": [
             {
-              "template": "<article class=\"principle reveal\">\n          <svg viewBox=\"0 0 48 48\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M24 5 39 11v12c0 10-6 16-15 20-9-4-15-10-15-20V11Z\"></path><path d=\"m17 24 5 5 10-11\"></path></svg>\n          <h2 data-cms-rich=\"about-me-rich-22\"><cms-text data-cms=\"about-me-text-37\">Independent</cms-text></h2>\n          <p data-cms-rich=\"about-me-rich-23\" data-cms-prose=\"about-me-prose-7\"><cms-text data-cms=\"about-me-text-38\">Emma is an independent property finder specialising in Hertfordshire. Although she has excellent relationships with selling agents, her role is to represent the interests of the buyer and the buyer alone.</cms-text></p>\n        </article>",
+              "template": "<article class=\"principle reveal\">\n          <svg viewBox=\"0 0 48 48\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M24 5 39 11v12c0 10-6 16-15 20-9-4-15-10-15-20V11Z\"></path><path d=\"m17 24 5 5 10-11\"></path></svg>\n          <h2 data-cms-rich=\"about-me-rich-22\"><cms-text data-cms=\"about-me-text-37\">Independent</cms-text></h2>\n          <p data-cms-rich=\"about-me-rich-23\" data-cms-prose=\"about-me-prose-7\"><cms-text data-cms=\"about-me-text-38\">Emma is the only independent property finder specialising in Hertfordshire. Her role is to act in the interests of the buyer and the buyer alone.</cms-text></p>\n        </article>",
               "fields": [
                 {
                   "id": "about-me-rich-22",
@@ -10398,7 +10398,7 @@
                   "type": "text",
                   "label": "What I bring content",
                   "section": "What I bring",
-                  "value": "Emma is an independent property finder specialising in Hertfordshire. Although she has excellent relationships with selling agents, her role is to represent the interests of the buyer and the buyer alone.",
+                  "value": "Emma is the only independent property finder specialising in Hertfordshire. Her role is to act in the interests of the buyer and the buyer alone.",
                   "editorGroup": "about-me-rich-23"
                 },
                 {
@@ -10419,7 +10419,7 @@
                   "label": "What I bring content",
                   "section": "What I bring",
                   "value": null,
-                  "template": "<cms-text data-cms=\"about-me-text-38\">Emma is an independent property finder specialising in Hertfordshire. Although she has excellent relationships with selling agents, her role is to represent the interests of the buyer and the buyer alone.</cms-text>",
+                  "template": "<cms-text data-cms=\"about-me-text-38\">Emma is the only independent property finder specialising in Hertfordshire. Her role is to act in the interests of the buyer and the buyer alone.</cms-text>",
                   "legacyIds": [
                     "about-me-text-38"
                   ],
@@ -10446,7 +10446,7 @@
               "icon": null
             },
             {
-              "template": "<article class=\"principle reveal\">\n          <svg viewBox=\"0 0 48 48\" fill=\"none\" stroke=\"currentColor\" aria-hidden=\"true\"><circle cx=\"24\" cy=\"16\" r=\"7\"></circle><path d=\"M10 42c0-8 6-14 14-14s14 6 14 14\"></path></svg>\n          <h2 data-cms-rich=\"about-me-rich-24\"><cms-text data-cms=\"about-me-text-39\">Qualified</cms-text></h2>\n          <p data-cms-rich=\"about-me-rich-25\" data-cms-prose=\"about-me-prose-8\"><cms-text data-cms=\"about-me-text-40\">Emma has a law degree from University College London, qualified as a chartered accountant and worked in investment banking in the City for ten years. Her heart lies in finding the right homes for her clients. In the past six years she has helped clients buy more than £100m worth of homes.</cms-text></p>\n        </article>",
+              "template": "<article class=\"principle reveal\">\n          <svg viewBox=\"0 0 48 48\" fill=\"none\" stroke=\"currentColor\" aria-hidden=\"true\"><circle cx=\"24\" cy=\"16\" r=\"7\"></circle><path d=\"M10 42c0-8 6-14 14-14s14 6 14 14\"></path></svg>\n          <h2 data-cms-rich=\"about-me-rich-24\"><cms-text data-cms=\"about-me-text-39\">Qualified</cms-text></h2>\n          <p data-cms-rich=\"about-me-rich-25\" data-cms-prose=\"about-me-prose-8\"><cms-text data-cms=\"about-me-text-40\">Emma has a law degree from University College London, qualified as a chartered accountant and worked in investment banking in the City for ten years. In the past six years she has helped clients buy more than £100m worth of homes. Emma represents HNWs, celebrities, professionals, families and downsizers.</cms-text></p>\n        </article>",
               "fields": [
                 {
                   "id": "about-me-rich-24",
@@ -10491,7 +10491,7 @@
                   "type": "text",
                   "label": "What I bring content",
                   "section": "What I bring",
-                  "value": "Emma has a law degree from University College London, qualified as a chartered accountant and worked in investment banking in the City for ten years. Her heart lies in finding the right homes for her clients. In the past six years she has helped clients buy more than £100m worth of homes.",
+                  "value": "Emma has a law degree from University College London, qualified as a chartered accountant and worked in investment banking in the City for ten years. In the past six years she has helped clients buy more than £100m worth of homes. Emma represents HNWs, celebrities, professionals, families and downsizers.",
                   "editorGroup": "about-me-rich-25"
                 },
                 {
@@ -10512,7 +10512,7 @@
                   "label": "What I bring content",
                   "section": "What I bring",
                   "value": null,
-                  "template": "<cms-text data-cms=\"about-me-text-40\">Emma has a law degree from University College London, qualified as a chartered accountant and worked in investment banking in the City for ten years. Her heart lies in finding the right homes for her clients. In the past six years she has helped clients buy more than £100m worth of homes.</cms-text>",
+                  "template": "<cms-text data-cms=\"about-me-text-40\">Emma has a law degree from University College London, qualified as a chartered accountant and worked in investment banking in the City for ten years. In the past six years she has helped clients buy more than £100m worth of homes. Emma represents HNWs, celebrities, professionals, families and downsizers.</cms-text>",
                   "legacyIds": [
                     "about-me-text-40"
                   ],
@@ -23511,7 +23511,7 @@
           "type": "text",
           "label": "Content",
           "section": "Mobile hero",
-          "value": "Short on time or moving from abroad? Emma can shortlist homes, view them for you and negotiate the purchase.",
+          "value": "You may live in London or overseas, be new to the area or need discretion. Emma can save you time and money, while giving you access to the best houses.",
           "editorGroup": "how-i-can-help-you-rich-58",
           "editorOrder": 10006
         },
@@ -24506,7 +24506,7 @@
           "label": "Content",
           "section": "Mobile hero",
           "value": null,
-          "template": "<cms-text data-cms=\"how-i-can-help-you-text-95\">Short on time or moving from abroad? Emma can shortlist homes, view them for you and negotiate the purchase.</cms-text>",
+          "template": "<cms-text data-cms=\"how-i-can-help-you-text-95\">You may live in London or overseas, be new to the area or need discretion. Emma can save you time and money, while giving you access to the best houses.</cms-text>",
           "legacyIds": [
             "how-i-can-help-you-text-95"
           ],
@@ -27798,7 +27798,7 @@
           "type": "text",
           "label": "Introduction",
           "section": "Banner",
-          "value": "A good buying agent looks beyond the open market and knows how to find out which other homes might be available to buy.",
+          "value": "Emma will share her knowledge of off-market listings, and seek out further off-market homes on your behalf.",
           "editorGroup": "off-market-homes-hertfordshire-rich-2",
           "editorOrder": 10015
         },
@@ -28372,7 +28372,7 @@
           "type": "text",
           "label": "Content",
           "section": "Banner",
-          "value": "Emma asks local agents about private sales and contacts owners directly in the streets you’re interested in.",
+          "value": "Emma will share her knowledge of off-market listings, and seek out further off-market homes on your behalf.",
           "editorGroup": "off-market-homes-hertfordshire-rich-51",
           "editorOrder": 10006
         },
@@ -28517,7 +28517,7 @@
           "label": "Introduction",
           "section": "Banner",
           "value": null,
-          "template": "<cms-text data-cms=\"off-market-homes-hertfordshire-text-2\">A good buying agent looks beyond the open market and knows how to find out which other homes might be available to buy.</cms-text>",
+          "template": "<cms-text data-cms=\"off-market-homes-hertfordshire-text-2\">Emma will share her knowledge of off-market listings, and seek out further off-market homes on your behalf.</cms-text>",
           "legacyIds": [
             "off-market-homes-hertfordshire-text-2"
           ],
@@ -29216,7 +29216,7 @@
           "label": "Content",
           "section": "Mobile hero",
           "value": null,
-          "template": "<cms-text data-cms=\"off-market-homes-hertfordshire-text-63\">Emma asks local agents about private sales and contacts owners directly in the streets you’re interested in.</cms-text>",
+          "template": "<cms-text data-cms=\"off-market-homes-hertfordshire-text-63\">Emma will share her knowledge of off-market listings, and seek out further off-market homes on your behalf.</cms-text>",
           "legacyIds": [
             "off-market-homes-hertfordshire-text-63"
           ],
@@ -33933,7 +33933,7 @@
           "type": "text",
           "label": "Mobile hero supporting text",
           "section": "Mobile hero",
-          "value": "A full search or ",
+          "value": "Support at every ",
           "editorOrder": 10002
         },
         {
@@ -33941,7 +33941,7 @@
           "type": "text",
           "label": "Mobile hero supporting text",
           "section": "Mobile hero",
-          "value": "a second opinion",
+          "value": "stage of your search",
           "editorOrder": 10003
         },
         {
@@ -33949,7 +33949,7 @@
           "type": "text",
           "label": "Mobile hero content",
           "section": "Mobile hero",
-          "value": "Emma can manage the whole search or advise on a home you’ve found. Fees are agreed in writing before work starts.",
+          "value": "Emma supports at every stage of the search from the initial conversation to completion, but she can also provide discrete advice on a house that you have already found.",
           "editorGroup": "services-and-fees-rich-68",
           "editorOrder": 10006
         },
@@ -34442,7 +34442,7 @@
           "label": "Mobile hero content",
           "section": "Mobile hero",
           "value": null,
-          "template": "<cms-text data-cms=\"services-and-fees-text-92\">Emma can manage the whole search or advise on a home you’ve found. Fees are agreed in writing before work starts.</cms-text>",
+          "template": "<cms-text data-cms=\"services-and-fees-text-92\">Emma supports at every stage of the search from the initial conversation to completion, but she can also provide discrete advice on a house that you have already found.</cms-text>",
           "legacyIds": [
             "services-and-fees-text-92"
           ],

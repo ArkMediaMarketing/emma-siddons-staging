@@ -163,9 +163,9 @@
 }
 @media(max-width:520px) {
   #main .nh-journey {grid-template-columns:1fr;gap:26px;margin-top:34px}
-  #main .nh-journey li>div {display:grid;grid-template-columns:30% 1fr;column-gap:16px}
+  #main .nh-journey li>div {display:grid;grid-template-columns:32% 1fr;column-gap:10px}
   #main .nh-journey h3 {font-size:clamp(17px,calc(6.3cqi - 1.5px),21px)}
-  #main .nh-journey img {grid-row:1/3;aspect-ratio:1; margin:0}
-  #main .nh-journey .nh-index {left:15%;top:-14px;width:32px;height:32px;font-size:15px}
+  #main .nh-journey img {grid-row:1/3;height:100%;min-height:0;aspect-ratio:auto;contain:size;margin:0}
+  #main .nh-journey .nh-index {left:16%;top:-14px;width:32px;height:32px;font-size:15px}
   #main .nh-actions .button {width:100%;justify-content:center}
 }
