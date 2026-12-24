@@ -148,3 +148,37 @@ body .footer.site-chrome .footer-copyright .copyright { white-space:nowrap; }
 body .footer.site-chrome .footer-credit { white-space:nowrap; }
 body .footer.site-chrome .footer-credit a { color:#000; text-decoration:underline; text-underline-offset:3px; }
 body .footer.site-chrome .footer-credit a:hover { color:var(--green); }
+
+/* Compact header for pages with mobile heroes. */
+@media (max-width: 760px) {
+  body:is(.home-new-page,.mobile-hero-page) .header.site-chrome .header__inner {
+    min-height: clamp(59px,9svh,72px);
+    padding: 0 3vw 0 5.5vw;
+    gap: 0;
+  }
+  body:is(.home-new-page,.mobile-hero-page) .site-chrome.header .brand__name {
+    font-size: min(7.1vw,32px);
+    letter-spacing: -.045em;
+  }
+  body:is(.home-new-page,.mobile-hero-page) .site-chrome.header .brand__strapline {
+    font: min(1.96vw,9px) Arial,sans-serif;
+    letter-spacing: .17em;
+    margin-top: 5px;
+  }
+  body:is(.home-new-page,.mobile-hero-page) .header.site-chrome .header__contact {
+    display: flex;
+    margin-left: auto;
+  }
+  body:is(.home-new-page,.mobile-hero-page) .header.site-chrome .header__contact a:not([href^="tel:"]) { display: none; }
+  body:is(.home-new-page,.mobile-hero-page) .header.site-chrome .header__contact a[href^="tel:"] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 46px;
+    gap: 0;
+    font-size: 0;
+    color: #192631;
+  }
+  body:is(.home-new-page,.mobile-hero-page) .header__contact a svg { width: 22px; height: 22px; }
+}

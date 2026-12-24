@@ -2,37 +2,6 @@
 
 /* Use the same stacked breakpoint as the site's shared banners. */
 @media (max-width: 760px) {
-  body.home-new-page .header.site-chrome .header__inner {
-    min-height: clamp(59px,9svh,72px);
-    padding: 0 3vw 0 5.5vw;
-    gap: 0;
-  }
-  body.home-new-page .site-chrome.header .brand__name {
-    font-size: min(7.1vw,32px);
-    letter-spacing: -.045em;
-  }
-  body.home-new-page .site-chrome.header .brand__strapline {
-    font: min(1.96vw,9px) Arial,sans-serif;
-    letter-spacing: .17em;
-    margin-top: 5px;
-  }
-  body.home-new-page .header.site-chrome .header__contact {
-    display: flex;
-    margin-left: auto;
-  }
-  body.home-new-page .header.site-chrome .header__contact a:not([href^="tel:"]) { display: none; }
-  body.home-new-page .header.site-chrome .header__contact a[href^="tel:"] {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 44px;
-    height: 46px;
-    gap: 0;
-    font-size: 0;
-    color: #192631;
-  }
-  body.home-new-page .header__contact a svg { width: 22px; height: 22px; }
-
   #main .nh-hero.wide-hero {
     --forest: #17362a;
     background: var(--forest);

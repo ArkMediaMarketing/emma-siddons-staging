@@ -1,0 +1,21 @@
+---
+import "../styles/inner-mobile.css";
+
+interface Props {
+  label: string;
+  title: string;
+  accent: string;
+  intro: string;
+  action: [string, string];
+  secondary?: [string, string];
+}
+const {label, title, accent, intro, action, secondary} = Astro.props;
+---
+<div class="mobile-hero-copy" data-cms-append="mobile" data-editor-section="Mobile hero">
+  <div class="mobile-label">{label}</div>
+  <div class="mobile-title" role="heading" aria-level="1">{title} <span>{accent}</span></div>
+  <p>{intro}</p>
+  <a class="mobile-primary" href={action[1]}>{action[0]}<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg>
+  </a>
+  {secondary && <a class="mobile-secondary" href={secondary[1]}>{secondary[0]}</a>}
+</div>

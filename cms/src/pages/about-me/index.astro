@@ -1,10 +1,11 @@
 ---
+import MobileHeroCopy from "../../components/MobileHeroCopy.astro";
 import SiteHeader from "../../components/SiteHeader.astro";
 import SiteFooter from "../../components/SiteFooter.astro";
 import '../../styles/about-brief.css';
 import SiteLayout from "../../layouts/SiteLayout.astro";
 ---
-<SiteLayout bodyClass="site-refined"><Fragment slot="head"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>About Emma | Emma Siddons, independent Hertfordshire buying agent</title><meta name="description" content="Meet Emma Siddons, an independent buying agent who has lived in Hertfordshire for over 50 years."><meta name="robots" content="noindex, nofollow"><meta name="theme-color" content="#344d3d"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="canonical" href="https://emma-siddons-admin.tight-darkness-d12f.workers.dev/about-me/"><meta property="og:type" content="website"><meta property="og:locale" content="en_GB"><meta property="og:site_name" content="Emma Siddons"><meta property="og:title" content="About Emma | Emma Siddons, independent Hertfordshire buying agent"><meta property="og:description" content="Meet Emma Siddons, an independent buying agent who has lived in Hertfordshire for over 50 years."><meta property="og:url" content="https://emma-siddons-admin.tight-darkness-d12f.workers.dev/about-me/"><meta property="og:image" content="https://emma-siddons-admin.tight-darkness-d12f.workers.dev/images/chp-7043-next-chapter.webp"><meta property="og:image:alt" content="Emma Siddons with her dog in Hertfordshire"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/_astro/BaseLayout.B6McQ5pf.css"></Fragment> <a href="#main" class="skip-link">Skip to content</a> <SiteHeader />
+<SiteLayout bodyClass="site-refined mobile-hero-page"><Fragment slot="head"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>About Emma | Emma Siddons, independent Hertfordshire buying agent</title><meta name="description" content="Meet Emma Siddons, an independent buying agent who has lived in Hertfordshire for over 50 years."><meta name="robots" content="noindex, nofollow"><meta name="theme-color" content="#344d3d"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="canonical" href="https://emma-siddons-admin.tight-darkness-d12f.workers.dev/about-me/"><meta property="og:type" content="website"><meta property="og:locale" content="en_GB"><meta property="og:site_name" content="Emma Siddons"><meta property="og:title" content="About Emma | Emma Siddons, independent Hertfordshire buying agent"><meta property="og:description" content="Meet Emma Siddons, an independent buying agent who has lived in Hertfordshire for over 50 years."><meta property="og:url" content="https://emma-siddons-admin.tight-darkness-d12f.workers.dev/about-me/"><meta property="og:image" content="https://emma-siddons-admin.tight-darkness-d12f.workers.dev/images/chp-7043-next-chapter.webp"><meta property="og:image:alt" content="Emma Siddons with her dog in Hertfordshire"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/_astro/BaseLayout.B6McQ5pf.css"></Fragment> <a href="#main" class="skip-link">Skip to content</a> <SiteHeader />
 <main id="main">
 <div data-retired="">
 <section class="page-intro split-banner">
@@ -27,7 +28,14 @@ import SiteLayout from "../../layouts/SiteLayout.astro";
 <section class="b-hero wide-hero light-hero">
 
     <div class="wide-grid">
-      <div class="reveal wide-copy">
+      <MobileHeroCopy
+  label={"About Emma Siddons"}
+  title={"Meet your"}
+  accent={"buying agent"}
+  intro={"Emma has lived in Hertfordshire for over 50 years. She works for buyers, from the first viewing to completion."}
+  action={["Talk to Emma", "/contact/"]}
+/>
+<div class="reveal wide-copy">
         <p class="eyebrow">About Emma</p>
         <span class="rule"></span>
         <h1>About Emma Siddons</h1>

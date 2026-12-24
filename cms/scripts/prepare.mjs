@@ -74,7 +74,11 @@ async function instrument(file) {
   }
   for(const el of container.toArray()) walk(el);
   // New actions append IDs after existing text, preserving saved content keys.
-  for(const el of container.find("[data-cms-append]").toArray()) for(const child of [...el.children||[]]) walk(child);
+  // Mobile variants can be nested inside older appended sections. Allocate
+  // them last so existing saved text, link and rich block IDs stay stable.
+  const fieldOrder = el => $(el).closest('[data-cms-append="mobile"]').length ? 2 : Number($(el).closest('[data-cms-append]').length > 0);
+  const byFieldOrder = (a,b) => fieldOrder(a) - fieldOrder(b);
+  for(const el of container.find("[data-cms-append]").toArray().sort(byFieldOrder)) for(const child of [...el.children||[]]) walk(child);
   for(const node of nodes) {
    const key=`${scope==='main'?id:scope}-text-${n++}`;
    const parent=$(node.parent);
@@ -84,14 +88,14 @@ async function instrument(file) {
    $(node).replaceWith($('<cms-text>').attr('data-cms',key).text(node.data));
    fields.push({id:key,type:'text',label,section,value:node.data,...(/^[+]+$/.test(node.data.trim())?{hiddenFromEditor:true}:{})});
   }
-  container.find('img').toArray().sort((a,b)=>Number($(a).closest('[data-cms-append]').length>0)-Number($(b).closest('[data-cms-append]').length>0)).forEach((el,i)=>{
+  container.find('img').toArray().sort(byFieldOrder).forEach((el,i)=>{
    const key=`${scope==='main'?id:scope}-image-${i}`;
    $(el).attr('data-cms',key);
    const src=$(el).attr('src');
    fields.push({id:key,type:'image',label:labelFor(el,sectionName(el)==='Hero'?'Hero image':'Section image'),section:sectionName(el),value:{src,alt:$(el).attr('alt')||''}});
    if(src?.startsWith('/')&&!library.some(x=>x.src===src)) library.push({src,name:src.split('/').pop()});
   });
-  container.find('a').toArray().sort((a,b)=>Number($(a).closest('[data-cms-append]').length>0)-Number($(b).closest('[data-cms-append]').length>0)).forEach((el,i)=>{
+  container.find('a').toArray().sort(byFieldOrder).forEach((el,i)=>{
    const key=`${scope==='main'?id:scope}-link-${i}`;
    $(el).attr('data-cms-link',key);
    const linkTextIds=$(el).find('cms-text[data-cms]').toArray().map(node=>$(node).attr('data-cms')).filter(key=>{const field=fields.find(f=>f.id===key);if(field&&/^[↗→↓+★]+$/.test(field.value.trim())){field.hiddenFromEditor=true;return false;}return field&&field.type==='text';});
@@ -99,7 +103,7 @@ async function instrument(file) {
   });
   // Keep every legacy ID while presenting whole semantic text blocks.
   let groupIndex=0;
-  container.find('h1,h2,h3,h4,h5,h6,p,blockquote,figcaption').toArray().sort((a,b)=>Number($(a).closest('[data-cms-append]').length>0)-Number($(b).closest('[data-cms-append]').length>0)).forEach(el=>{
+  container.find('h1,h2,h3,h4,h5,h6,p,blockquote,figcaption').toArray().sort(byFieldOrder).forEach(el=>{
    const block=$(el);if(block.find('a,img,svg,button,input,ul,ol,p,blockquote').length)return;
    const parts=block.find('cms-text').toArray().map(node=>$(node).attr('data-cms'));if(!parts.length)return;
    const key=`${scope==='main'?id:scope}-rich-${groupIndex++}`;
