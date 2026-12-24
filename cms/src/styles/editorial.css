@@ -91,12 +91,10 @@
 #main .steps-heading h2 {margin:0 0 14px}
 #main .steps-heading p:last-child {max-width:620px;margin:auto}
 #main .nh-journey {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(18px,2vw,32px);margin:52px 0 30px;text-align:left}
-#main .nh-journey li {display:block;border:0;padding:0;position:relative}
-#main .nh-journey a {display:block;height:100%;color:inherit;text-decoration:none}
-#main .nh-journey a:hover h3 {text-decoration:underline;text-underline-offset:4px}
+#main .nh-journey li {container-type:inline-size;display:block;border:0;padding:0;position:relative}
 #main .nh-journey img {width:100%;aspect-ratio:1.48;object-fit:cover;display:block;margin-bottom:18px}
 #main .nh-journey .nh-index {position:absolute;top:-22px;left:50%;transform:translateX(-50%);display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#ebe2d8;border:2px solid #f8f7f4;padding:0;color:#172431;font:20px Georgia,serif}
-#main .nh-journey h3 {font-size:clamp(21px,1.55vw,26px);line-height:1.2;margin-bottom:10px}
+#main .nh-journey h3 {font-size:clamp(17px,9cqi,26px);letter-spacing:-.02em;line-height:1.2;margin-bottom:10px}
 #main .nh-journey p {font-size:16px;color:black}
 #main .nh-offmarket__photo {min-height:440px}
 #main .nh-offmarket__copy {padding-block:var(--section-space)}
@@ -128,8 +126,10 @@
   #main .b-hero .wide-photo img, #main .wide-hero.services-hero img.wide-photo {object-position:5% 20%}
   #main .b-hero::after,#main .services-hero::after {background:linear-gradient(90deg,rgb(var(--tint)) 44%,rgb(var(--tint) / .87) 49%,transparent 61%)}
 }
-@media(max-width:1050px) {
+@media(max-width:1150px) {
   #main .nh-journey {grid-template-columns:repeat(3,minmax(0,1fr));row-gap:46px}
+}
+@media(max-width:1050px) {
   #main .wide-hero .wide-copy {width:48vw}
   #main .wide-hero .wide-photo, #main .wide-hero img.wide-photo {width:60%}
   #main .wide-hero::after {background:linear-gradient(90deg,rgb(var(--tint)) 44%,rgb(var(--tint) / .93) 52%,transparent 68%)}
@@ -163,7 +163,8 @@
 }
 @media(max-width:520px) {
   #main .nh-journey {grid-template-columns:1fr;gap:26px;margin-top:34px}
-  #main .nh-journey a>div {display:grid;grid-template-columns:30% 1fr;column-gap:16px}
+  #main .nh-journey li>div {display:grid;grid-template-columns:30% 1fr;column-gap:16px}
+  #main .nh-journey h3 {font-size:clamp(17px,calc(6.3cqi - 1.5px),21px)}
   #main .nh-journey img {grid-row:1/3;aspect-ratio:1; margin:0}
   #main .nh-journey .nh-index {left:15%;top:-14px;width:32px;height:32px;font-size:15px}
   #main .nh-actions .button {width:100%;justify-content:center}

@@ -105,7 +105,7 @@
     margin: 0 0 8px;
   }
   #main .nh-journey p { font-size: 16px; line-height: 1.45; margin: 0; }
-  #main .nh-journey a > div { align-content: start; }
+  #main .nh-journey li > div { align-content: start; }
   #main .nh-fees__inner {
     display: flex;
     flex-direction: column;
@@ -156,5 +156,5 @@
   }
 }
 @media (max-width: 520px) {
-  #main .nh-journey a > div { grid-template-rows: max-content 1fr; }
+  #main .nh-journey li > div { grid-template-rows: max-content 1fr; }
 }

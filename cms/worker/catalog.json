@@ -1084,147 +1084,147 @@
         {
           "id": "home-new-text-41",
           "type": "text",
-          "label": "Button Text",
+          "label": "Buying process supporting text",
           "section": "Buying process",
           "value": "01",
           "autoNumber": true,
           "hiddenFromEditor": true,
           "editorGroup": "home-new-search-steps",
-          "editorOrder": 30063
+          "editorOrder": 30062
         },
         {
           "id": "home-new-text-42",
           "type": "text",
-          "label": "Button Text",
+          "label": "Section heading",
           "section": "Buying process",
           "value": "Define your search",
           "editorGroup": "home-new-search-steps",
-          "editorOrder": 30066
+          "editorOrder": 30065
         },
         {
           "id": "home-new-text-43",
           "type": "text",
-          "label": "Button Text",
+          "label": "Content",
           "section": "Buying process",
           "value": "Get to know the area and agree a clear brief for your search.",
           "editorGroup": "home-new-search-steps",
-          "editorOrder": 30069
+          "editorOrder": 30068
         },
         {
           "id": "home-new-text-44",
           "type": "text",
-          "label": "Button Text",
+          "label": "Buying process supporting text",
           "section": "Buying process",
           "value": "02",
           "autoNumber": true,
           "hiddenFromEditor": true,
           "editorGroup": "home-new-search-steps",
-          "editorOrder": 30071
+          "editorOrder": 30069
         },
         {
           "id": "home-new-text-45",
           "type": "text",
-          "label": "Button Text",
+          "label": "Section heading",
           "section": "Buying process",
           "value": "Find the right properties",
           "editorGroup": "home-new-search-steps",
-          "editorOrder": 30074
+          "editorOrder": 30072
         },
         {
           "id": "home-new-text-46",
           "type": "text",
-          "label": "Button Text",
+          "label": "Content",
           "section": "Buying process",
           "value": "Explore the whole market, including homes being sold privately.",
           "editorGroup": "home-new-search-steps",
-          "editorOrder": 30077
+          "editorOrder": 30075
         },
         {
           "id": "home-new-text-47",
           "type": "text",
-          "label": "Button Text",
+          "label": "Buying process supporting text",
           "section": "Buying process",
           "value": "03",
           "autoNumber": true,
           "hiddenFromEditor": true,
           "editorGroup": "home-new-search-steps",
-          "editorOrder": 30079
+          "editorOrder": 30076
         },
         {
           "id": "home-new-text-48",
           "type": "text",
-          "label": "Button Text",
+          "label": "Section heading",
           "section": "Buying process",
           "value": "Preview and view",
           "editorGroup": "home-new-search-steps",
-          "editorOrder": 30082
+          "editorOrder": 30079
         },
         {
           "id": "home-new-text-49",
           "type": "text",
-          "label": "Button Text",
+          "label": "Content",
           "section": "Buying process",
           "value": "Emma can view properties for you or join you at viewings to assess the shortlist.",
           "editorGroup": "home-new-search-steps",
-          "editorOrder": 30085
+          "editorOrder": 30082
         },
         {
           "id": "home-new-text-50",
           "type": "text",
-          "label": "Button Text",
+          "label": "Buying process supporting text",
           "section": "Buying process",
           "value": "04",
           "autoNumber": true,
           "hiddenFromEditor": true,
           "editorGroup": "home-new-search-steps",
-          "editorOrder": 30087
+          "editorOrder": 30083
         },
         {
           "id": "home-new-text-51",
           "type": "text",
-          "label": "Button Text",
+          "label": "Section heading",
           "section": "Buying process",
           "value": "Negotiate the purchase",
           "editorGroup": "home-new-search-steps",
-          "editorOrder": 30090
+          "editorOrder": 30086
         },
         {
           "id": "home-new-text-52",
           "type": "text",
-          "label": "Button Text",
+          "label": "Content",
           "section": "Buying process",
           "value": "Emma uses her experience and local knowledge to negotiate the price and terms.",
           "editorGroup": "home-new-search-steps",
-          "editorOrder": 30093
+          "editorOrder": 30089
         },
         {
           "id": "home-new-text-53",
           "type": "text",
-          "label": "Button Text",
+          "label": "Buying process supporting text",
           "section": "Buying process",
           "value": "05",
           "autoNumber": true,
           "hiddenFromEditor": true,
           "editorGroup": "home-new-search-steps",
-          "editorOrder": 30095
+          "editorOrder": 30090
         },
         {
           "id": "home-new-text-54",
           "type": "text",
-          "label": "Button Text",
+          "label": "Section heading",
           "section": "Buying process",
           "value": "Progress to completion",
           "editorGroup": "home-new-search-steps",
-          "editorOrder": 30098
+          "editorOrder": 30093
         },
         {
           "id": "home-new-text-55",
           "type": "text",
-          "label": "Button Text",
+          "label": "Content",
           "section": "Buying process",
           "value": "Emma works with agents and solicitors to keep the purchase moving through exchange and completion.",
           "editorGroup": "home-new-search-steps",
-          "editorOrder": 30101
+          "editorOrder": 30096
         },
         {
           "id": "home-new-text-56",
@@ -1232,7 +1232,7 @@
           "label": "Button Text",
           "section": "Buying process",
           "value": "Find out more about Emma’s service",
-          "editorOrder": 30103
+          "editorOrder": 30098
         },
         {
           "id": "home-new-text-57",
@@ -1241,7 +1241,7 @@
           "section": "Off-market homes",
           "value": "Off-market homes in Hertfordshire",
           "editorGroup": "home-new-rich-32",
-          "editorOrder": 40106
+          "editorOrder": 40101
         },
         {
           "id": "home-new-text-58",
@@ -1250,7 +1250,7 @@
           "section": "Off-market homes",
           "value": "Find homes",
           "editorGroup": "home-new-rich-33",
-          "editorOrder": 40108
+          "editorOrder": 40103
         },
         {
           "id": "home-new-text-59",
@@ -1259,7 +1259,7 @@
           "section": "Off-market homes",
           "value": "before they are advertised",
           "editorGroup": "home-new-rich-33",
-          "editorOrder": 40109
+          "editorOrder": 40104
         },
         {
           "id": "home-new-text-60",
@@ -1268,7 +1268,7 @@
           "section": "Off-market homes",
           "value": "Many homes never appear on a property portal. Some owners prefer a private sale. Others speak to suitable buyers before a public launch.",
           "editorGroup": "home-new-rich-34",
-          "editorOrder": 40112
+          "editorOrder": 40107
         },
         {
           "id": "home-new-text-61",
@@ -1277,7 +1277,7 @@
           "section": "Off-market homes",
           "value": "Emma finds off-market homes through her relationships with local agents and other contacts, and by approaching homeowners directly.",
           "editorGroup": "home-new-rich-35",
-          "editorOrder": 40114
+          "editorOrder": 40109
         },
         {
           "id": "home-new-text-62",
@@ -1285,7 +1285,7 @@
           "label": "Button Text",
           "section": "Off-market homes",
           "value": "Explore off-market homes",
-          "editorOrder": 40116
+          "editorOrder": 40111
         },
         {
           "id": "home-new-text-63",
@@ -1294,7 +1294,7 @@
           "section": "Services & fees",
           "value": "Services & fees",
           "editorGroup": "home-new-rich-36",
-          "editorOrder": 50118
+          "editorOrder": 50113
         },
         {
           "id": "home-new-text-64",
@@ -1303,7 +1303,7 @@
           "section": "Services & fees",
           "value": "How the fees work",
           "editorGroup": "home-new-rich-37",
-          "editorOrder": 50120
+          "editorOrder": 50115
         },
         {
           "id": "home-new-text-65",
@@ -1312,7 +1312,7 @@
           "section": "Services & fees",
           "value": "Emma works with a small number of clients so she can give each search the time it deserves. The scope of the service and fees are agreed before work begins.",
           "editorGroup": "home-new-rich-38",
-          "editorOrder": 50123
+          "editorOrder": 50118
         },
         {
           "id": "home-new-text-66",
@@ -1320,7 +1320,7 @@
           "label": "Button Text",
           "section": "Services & fees",
           "value": "Read about services & fees",
-          "editorOrder": 50125
+          "editorOrder": 50120
         },
         {
           "id": "home-new-text-67",
@@ -1329,7 +1329,7 @@
           "section": "Services & fees",
           "value": "Initial retainer",
           "editorGroup": "home-new-rich-39",
-          "editorOrder": 50127
+          "editorOrder": 50122
         },
         {
           "id": "home-new-text-68",
@@ -1338,7 +1338,7 @@
           "section": "Services & fees",
           "value": "£1,250",
           "editorGroup": "home-new-rich-40",
-          "editorOrder": 50130
+          "editorOrder": 50125
         },
         {
           "id": "home-new-text-69",
@@ -1347,7 +1347,7 @@
           "section": "Services & fees",
           "value": "typically, plus VAT",
           "editorGroup": "home-new-rich-40",
-          "editorOrder": 50131
+          "editorOrder": 50126
         },
         {
           "id": "home-new-text-70",
@@ -1356,7 +1356,7 @@
           "section": "Services & fees",
           "value": "To begin your property search.",
           "editorGroup": "home-new-rich-41",
-          "editorOrder": 50133
+          "editorOrder": 50128
         },
         {
           "id": "home-new-text-71",
@@ -1365,7 +1365,7 @@
           "section": "Services & fees",
           "value": "Success fee",
           "editorGroup": "home-new-rich-42",
-          "editorOrder": 50135
+          "editorOrder": 50130
         },
         {
           "id": "home-new-text-72",
@@ -1374,7 +1374,7 @@
           "section": "Services & fees",
           "value": "1–2%",
           "editorGroup": "home-new-rich-43",
-          "editorOrder": 50138
+          "editorOrder": 50133
         },
         {
           "id": "home-new-text-73",
@@ -1383,7 +1383,7 @@
           "section": "Services & fees",
           "value": "of the purchase price, plus VAT",
           "editorGroup": "home-new-rich-43",
-          "editorOrder": 50139
+          "editorOrder": 50134
         },
         {
           "id": "home-new-text-74",
@@ -1392,7 +1392,7 @@
           "section": "Services & fees",
           "value": "Payable on completion of your purchase.",
           "editorGroup": "home-new-rich-44",
-          "editorOrder": 50141
+          "editorOrder": 50136
         },
         {
           "id": "home-new-text-75",
@@ -1411,7 +1411,7 @@
           "section": "Areas covered",
           "value": "A place to call home",
           "editorGroup": "home-new-rich-46",
-          "editorOrder": 60143
+          "editorOrder": 60138
         },
         {
           "id": "home-new-text-77",
@@ -1420,7 +1420,7 @@
           "section": "Areas covered",
           "value": "Local knowledge",
           "editorGroup": "home-new-rich-47",
-          "editorOrder": 60145
+          "editorOrder": 60140
         },
         {
           "id": "home-new-text-78",
@@ -1429,7 +1429,7 @@
           "section": "Areas covered",
           "value": "A wider view",
           "editorGroup": "home-new-rich-47",
-          "editorOrder": 60146
+          "editorOrder": 60141
         },
         {
           "id": "home-new-text-79",
@@ -1438,7 +1438,7 @@
           "section": "Areas covered",
           "value": "Emma searches across Hertfordshire, also taking in Essex, South Cambridgeshire, Bedfordshire and Buckinghamshire when the search calls for it.",
           "editorGroup": "home-new-rich-48",
-          "editorOrder": 60149
+          "editorOrder": 60144
         },
         {
           "id": "home-new-text-80",
@@ -1526,7 +1526,7 @@
           "section": "Client testimonial",
           "value": "★★★★★",
           "hiddenFromEditor": true,
-          "editorOrder": 70151
+          "editorOrder": 70146
         },
         {
           "id": "home-new-text-89",
@@ -1535,7 +1535,7 @@
           "section": "Client testimonial",
           "value": "“Working with Emma was a great experience from start to finish.”",
           "editorGroup": "home-new-rich-50",
-          "editorOrder": 70154
+          "editorOrder": 70149
         },
         {
           "id": "home-new-text-90",
@@ -1543,7 +1543,7 @@
           "label": "Content",
           "section": "Client testimonial",
           "value": "Andy Clark ",
-          "editorOrder": 70155
+          "editorOrder": 70150
         },
         {
           "id": "home-new-text-91",
@@ -1551,7 +1551,7 @@
           "label": "Content",
           "section": "Client testimonial",
           "value": "Google review",
-          "editorOrder": 70156
+          "editorOrder": 70151
         },
         {
           "id": "home-new-text-92",
@@ -1618,7 +1618,7 @@
           "section": "Frequently asked questions",
           "value": "Questions about working with me",
           "editorGroup": "home-new-rich-54",
-          "editorOrder": 80158
+          "editorOrder": 80153
         },
         {
           "id": "home-new-text-99",
@@ -1627,7 +1627,7 @@
           "section": "Frequently asked questions",
           "value": "Your questions,",
           "editorGroup": "home-new-rich-55",
-          "editorOrder": 80160
+          "editorOrder": 80155
         },
         {
           "id": "home-new-text-100",
@@ -1636,7 +1636,7 @@
           "section": "Frequently asked questions",
           "value": "answered",
           "editorGroup": "home-new-rich-55",
-          "editorOrder": 80161
+          "editorOrder": 80156
         },
         {
           "id": "home-new-text-101",
@@ -1645,7 +1645,7 @@
           "section": "Frequently asked questions",
           "value": "You can also call or email me to discuss your search.",
           "editorGroup": "home-new-rich-56",
-          "editorOrder": 80164
+          "editorOrder": 80159
         },
         {
           "id": "home-new-text-102",
@@ -1653,7 +1653,7 @@
           "label": "Phone number",
           "section": "Frequently asked questions",
           "value": "Call me on 07702 630983 ",
-          "editorOrder": 80166
+          "editorOrder": 80161
         },
         {
           "id": "home-new-text-103",
@@ -1662,7 +1662,7 @@
           "section": "Frequently asked questions",
           "value": "What does a buying agent do?",
           "editorGroup": "home-new-repeater-2",
-          "editorOrder": 80168
+          "editorOrder": 80163
         },
         {
           "id": "home-new-text-104",
@@ -1672,7 +1672,7 @@
           "value": "+",
           "hiddenFromEditor": true,
           "editorGroup": "home-new-repeater-2",
-          "editorOrder": 80169
+          "editorOrder": 80164
         },
         {
           "id": "home-new-text-105",
@@ -1681,7 +1681,7 @@
           "section": "Frequently asked questions",
           "value": "I represent you, the buyer. I help define your brief, find and assess suitable homes, negotiate a purchase and support you through to completion. The selling agent represents the seller; I am there to look after your interests.",
           "editorGroup": "home-new-repeater-2",
-          "editorOrder": 80172
+          "editorOrder": 80167
         },
         {
           "id": "home-new-text-106",
@@ -1690,7 +1690,7 @@
           "section": "Frequently asked questions",
           "value": "Can you help if I don’t know the area?",
           "editorGroup": "home-new-repeater-2",
-          "editorOrder": 80173
+          "editorOrder": 80168
         },
         {
           "id": "home-new-text-107",
@@ -1700,7 +1700,7 @@
           "value": "+",
           "hiddenFromEditor": true,
           "editorGroup": "home-new-repeater-2",
-          "editorOrder": 80174
+          "editorOrder": 80169
         },
         {
           "id": "home-new-text-108",
@@ -1709,7 +1709,7 @@
           "section": "Frequently asked questions",
           "value": "Yes. We can start with what matters to you rather than a postcode. I help you focus your search across Hertfordshire, west Essex and South Cambridgeshire, considering how each location could work for your life.",
           "editorGroup": "home-new-repeater-2",
-          "editorOrder": 80177
+          "editorOrder": 80172
         },
         {
           "id": "home-new-text-109",
@@ -1718,7 +1718,7 @@
           "section": "Frequently asked questions",
           "value": "Do you only search for off-market homes?",
           "editorGroup": "home-new-repeater-2",
-          "editorOrder": 80178
+          "editorOrder": 80173
         },
         {
           "id": "home-new-text-110",
@@ -1728,7 +1728,7 @@
           "value": "+",
           "hiddenFromEditor": true,
           "editorGroup": "home-new-repeater-2",
-          "editorOrder": 80179
+          "editorOrder": 80174
         },
         {
           "id": "home-new-text-111",
@@ -1737,7 +1737,7 @@
           "section": "Frequently asked questions",
           "value": "No. I consider homes on the open market alongside private and pre-market opportunities. The important thing is how well a property fits your brief. Off-market availability varies, so I cannot promise a particular home will be available.",
           "editorGroup": "home-new-repeater-2",
-          "editorOrder": 80182
+          "editorOrder": 80177
         },
         {
           "id": "home-new-text-112",
@@ -1746,7 +1746,7 @@
           "section": "Frequently asked questions",
           "value": "Will I work with you directly?",
           "editorGroup": "home-new-repeater-2",
-          "editorOrder": 80183
+          "editorOrder": 80178
         },
         {
           "id": "home-new-text-113",
@@ -1756,7 +1756,7 @@
           "value": "+",
           "hiddenFromEditor": true,
           "editorGroup": "home-new-repeater-2",
-          "editorOrder": 80184
+          "editorOrder": 80179
         },
         {
           "id": "home-new-text-114",
@@ -1765,7 +1765,7 @@
           "section": "Frequently asked questions",
           "value": "Yes. My business is personal: you work directly with me throughout the search. I take on a small number of clients and avoid searches that would put my clients in direct competition with each other.",
           "editorGroup": "home-new-repeater-2",
-          "editorOrder": 80187
+          "editorOrder": 80182
         },
         {
           "id": "home-new-text-115",
@@ -1774,7 +1774,7 @@
           "section": "Frequently asked questions",
           "value": "How do I get started?",
           "editorGroup": "home-new-repeater-2",
-          "editorOrder": 80188
+          "editorOrder": 80183
         },
         {
           "id": "home-new-text-116",
@@ -1784,7 +1784,7 @@
           "value": "+",
           "hiddenFromEditor": true,
           "editorGroup": "home-new-repeater-2",
-          "editorOrder": 80189
+          "editorOrder": 80184
         },
         {
           "id": "home-new-text-117",
@@ -1793,7 +1793,7 @@
           "section": "Frequently asked questions",
           "value": "Call or email me and tell me a little about your plans. We can discuss where you are looking, your timing and the support you need. I will explain my service and agree the fee arrangement with you before any work begins.",
           "editorGroup": "home-new-repeater-2",
-          "editorOrder": 80192
+          "editorOrder": 80187
         },
         {
           "id": "home-new-text-118",
@@ -1801,7 +1801,7 @@
           "label": "Phone number",
           "section": "Contact CTA",
           "value": "Call Emma",
-          "editorOrder": 90194
+          "editorOrder": 90189
         },
         {
           "id": "home-new-text-119",
@@ -1809,7 +1809,7 @@
           "label": "Phone number",
           "section": "Contact CTA",
           "value": "07702 630983",
-          "editorOrder": 90195
+          "editorOrder": 90190
         },
         {
           "id": "home-new-text-120",
@@ -1817,7 +1817,7 @@
           "label": "Email address",
           "section": "Contact CTA",
           "value": "Email Emma",
-          "editorOrder": 90197
+          "editorOrder": 90192
         },
         {
           "id": "home-new-text-121",
@@ -1825,7 +1825,7 @@
           "label": "Email address",
           "section": "Contact CTA",
           "value": "info@emmasiddons.com",
-          "editorOrder": 90198
+          "editorOrder": 90193
         },
         {
           "id": "home-new-text-122",
@@ -2079,7 +2079,7 @@
             "alt": ""
           },
           "editorGroup": "home-new-search-steps",
-          "editorOrder": 30064
+          "editorOrder": 30063
         },
         {
           "id": "home-new-image-2",
@@ -2091,7 +2091,7 @@
             "alt": ""
           },
           "editorGroup": "home-new-search-steps",
-          "editorOrder": 30072
+          "editorOrder": 30070
         },
         {
           "id": "home-new-image-3",
@@ -2103,7 +2103,7 @@
             "alt": ""
           },
           "editorGroup": "home-new-search-steps",
-          "editorOrder": 30080
+          "editorOrder": 30077
         },
         {
           "id": "home-new-image-4",
@@ -2115,7 +2115,7 @@
             "alt": ""
           },
           "editorGroup": "home-new-search-steps",
-          "editorOrder": 30088
+          "editorOrder": 30084
         },
         {
           "id": "home-new-image-5",
@@ -2127,7 +2127,7 @@
             "alt": ""
           },
           "editorGroup": "home-new-search-steps",
-          "editorOrder": 30096
+          "editorOrder": 30091
         },
         {
           "id": "home-new-image-6",
@@ -2138,7 +2138,7 @@
             "src": "/images/offmarket-house-garden-41e52701.webp",
             "alt": "A country house beyond a pond and a tree-lined garden"
           },
-          "editorOrder": 40104
+          "editorOrder": 40099
         },
         {
           "id": "home-new-image-7",
@@ -2149,7 +2149,7 @@
             "src": "/images/search-area.svg",
             "alt": "Hertfordshire and the surrounding search areas of Essex, South Cambridgeshire, Bedfordshire and Buckinghamshire"
           },
-          "editorOrder": 60150
+          "editorOrder": 60145
         },
         {
           "id": "home-new-image-8",
@@ -2238,72 +2238,52 @@
         {
           "id": "home-new-link-5",
           "type": "link",
-          "linkTextIds": [
-            "home-new-text-41",
-            "home-new-text-42",
-            "home-new-text-43"
-          ],
+          "linkTextIds": [],
           "label": "Button URL",
           "section": "Buying process",
-          "value": "/how-i-can-help-you/#step-1",
-          "editorGroup": "home-new-search-steps",
-          "editorOrder": 30062
+          "value": "/",
+          "hiddenFromEditor": true,
+          "editorOrder": 39000
         },
         {
           "id": "home-new-link-6",
           "type": "link",
-          "linkTextIds": [
-            "home-new-text-44",
-            "home-new-text-45",
-            "home-new-text-46"
-          ],
+          "linkTextIds": [],
           "label": "Button URL",
           "section": "Buying process",
-          "value": "/how-i-can-help-you/#step-2",
-          "editorGroup": "home-new-search-steps",
-          "editorOrder": 30070
+          "value": "/",
+          "hiddenFromEditor": true,
+          "editorOrder": 39000
         },
         {
           "id": "home-new-link-7",
           "type": "link",
-          "linkTextIds": [
-            "home-new-text-47",
-            "home-new-text-48",
-            "home-new-text-49"
-          ],
+          "linkTextIds": [],
           "label": "Button URL",
           "section": "Buying process",
-          "value": "/how-i-can-help-you/#step-3",
-          "editorGroup": "home-new-search-steps",
-          "editorOrder": 30078
+          "value": "/",
+          "hiddenFromEditor": true,
+          "editorOrder": 39000
         },
         {
           "id": "home-new-link-8",
           "type": "link",
-          "linkTextIds": [
-            "home-new-text-50",
-            "home-new-text-51",
-            "home-new-text-52"
-          ],
+          "linkTextIds": [],
           "label": "Button URL",
           "section": "Buying process",
-          "value": "/how-i-can-help-you/#step-4",
-          "editorGroup": "home-new-search-steps",
-          "editorOrder": 30086
+          "value": "/",
+          "hiddenFromEditor": true,
+          "editorOrder": 39000
         },
         {
           "id": "home-new-link-9",
           "type": "link",
-          "linkTextIds": [
-            "home-new-text-53",
-            "home-new-text-54",
-            "home-new-text-55"
-          ],
+          "linkTextIds": [],
           "label": "Button URL",
           "section": "Buying process",
-          "value": "/how-i-can-help-you/#step-5",
-          "editorGroup": "home-new-search-steps",
-          "editorOrder": 30094
+          "value": "/",
+          "hiddenFromEditor": true,
+          "editorOrder": 39000
         },
         {
           "id": "home-new-link-10",
@@ -2314,7 +2294,7 @@
           "label": "Button URL",
           "section": "Buying process",
           "value": "/how-i-can-help-you/",
-          "editorOrder": 30102
+          "editorOrder": 30097
         },
         {
           "id": "home-new-link-11",
@@ -2325,7 +2305,7 @@
           "label": "Button URL",
           "section": "Off-market homes",
           "value": "/off-market-homes-hertfordshire/",
-          "editorOrder": 40115
+          "editorOrder": 40110
         },
         {
           "id": "home-new-link-12",
@@ -2336,7 +2316,7 @@
           "label": "Button URL",
           "section": "Services & fees",
           "value": "/services-and-fees/",
-          "editorOrder": 50124
+          "editorOrder": 50119
         },
         {
           "id": "home-new-link-13",
@@ -2383,7 +2363,7 @@
           "label": "Button URL",
           "section": "Frequently asked questions",
           "value": "tel:+447702630983",
-          "editorOrder": 80165
+          "editorOrder": 80160
         },
         {
           "id": "home-new-link-17",
@@ -2395,7 +2375,7 @@
           "label": "Button URL",
           "section": "Contact CTA",
           "value": "tel:+447702630983",
-          "editorOrder": 90193
+          "editorOrder": 90188
         },
         {
           "id": "home-new-link-18",
@@ -2407,7 +2387,7 @@
           "label": "Button URL",
           "section": "Contact CTA",
           "value": "mailto:info@emmasiddons.com",
-          "editorOrder": 90196
+          "editorOrder": 90191
         },
         {
           "id": "home-new-link-19",
@@ -2763,7 +2743,7 @@
           ],
           "paragraph": false,
           "editorGroup": "home-new-search-steps",
-          "editorOrder": 30065
+          "editorOrder": 30064
         },
         {
           "id": "home-new-rich-23",
@@ -2777,7 +2757,7 @@
           ],
           "paragraph": true,
           "editorGroup": "home-new-search-steps",
-          "editorOrder": 30068
+          "editorOrder": 30067
         },
         {
           "id": "home-new-rich-24",
@@ -2791,7 +2771,7 @@
           ],
           "paragraph": false,
           "editorGroup": "home-new-search-steps",
-          "editorOrder": 30073
+          "editorOrder": 30071
         },
         {
           "id": "home-new-rich-25",
@@ -2805,7 +2785,7 @@
           ],
           "paragraph": true,
           "editorGroup": "home-new-search-steps",
-          "editorOrder": 30076
+          "editorOrder": 30074
         },
         {
           "id": "home-new-rich-26",
@@ -2819,7 +2799,7 @@
           ],
           "paragraph": false,
           "editorGroup": "home-new-search-steps",
-          "editorOrder": 30081
+          "editorOrder": 30078
         },
         {
           "id": "home-new-rich-27",
@@ -2833,7 +2813,7 @@
           ],
           "paragraph": true,
           "editorGroup": "home-new-search-steps",
-          "editorOrder": 30084
+          "editorOrder": 30081
         },
         {
           "id": "home-new-rich-28",
@@ -2847,7 +2827,7 @@
           ],
           "paragraph": false,
           "editorGroup": "home-new-search-steps",
-          "editorOrder": 30089
+          "editorOrder": 30085
         },
         {
           "id": "home-new-rich-29",
@@ -2861,7 +2841,7 @@
           ],
           "paragraph": true,
           "editorGroup": "home-new-search-steps",
-          "editorOrder": 30092
+          "editorOrder": 30088
         },
         {
           "id": "home-new-rich-30",
@@ -2875,7 +2855,7 @@
           ],
           "paragraph": false,
           "editorGroup": "home-new-search-steps",
-          "editorOrder": 30097
+          "editorOrder": 30092
         },
         {
           "id": "home-new-rich-31",
@@ -2889,7 +2869,7 @@
           ],
           "paragraph": true,
           "editorGroup": "home-new-search-steps",
-          "editorOrder": 30100
+          "editorOrder": 30095
         },
         {
           "id": "home-new-rich-32",
@@ -2902,7 +2882,7 @@
             "home-new-text-57"
           ],
           "paragraph": false,
-          "editorOrder": 40105
+          "editorOrder": 40100
         },
         {
           "id": "home-new-rich-33",
@@ -2916,7 +2896,7 @@
             "home-new-text-59"
           ],
           "paragraph": false,
-          "editorOrder": 40107
+          "editorOrder": 40102
         },
         {
           "id": "home-new-rich-34",
@@ -2930,7 +2910,7 @@
           ],
           "paragraph": true,
           "editorGroup": "home-new-prose-12",
-          "editorOrder": 40111
+          "editorOrder": 40106
         },
         {
           "id": "home-new-rich-35",
@@ -2944,7 +2924,7 @@
           ],
           "paragraph": true,
           "editorGroup": "home-new-prose-12",
-          "editorOrder": 40113
+          "editorOrder": 40108
         },
         {
           "id": "home-new-rich-36",
@@ -2957,7 +2937,7 @@
             "home-new-text-63"
           ],
           "paragraph": false,
-          "editorOrder": 50117
+          "editorOrder": 50112
         },
         {
           "id": "home-new-rich-37",
@@ -2970,7 +2950,7 @@
             "home-new-text-64"
           ],
           "paragraph": false,
-          "editorOrder": 50119
+          "editorOrder": 50114
         },
         {
           "id": "home-new-rich-38",
@@ -2984,7 +2964,7 @@
           ],
           "paragraph": true,
           "editorGroup": "home-new-prose-13",
-          "editorOrder": 50122
+          "editorOrder": 50117
         },
         {
           "id": "home-new-rich-39",
@@ -2997,7 +2977,7 @@
             "home-new-text-67"
           ],
           "paragraph": false,
-          "editorOrder": 50126
+          "editorOrder": 50121
         },
         {
           "id": "home-new-rich-40",
@@ -3012,7 +2992,7 @@
           ],
           "paragraph": true,
           "editorGroup": "home-new-prose-14",
-          "editorOrder": 50129
+          "editorOrder": 50124
         },
         {
           "id": "home-new-rich-41",
@@ -3026,7 +3006,7 @@
           ],
           "paragraph": true,
           "editorGroup": "home-new-prose-14",
-          "editorOrder": 50132
+          "editorOrder": 50127
         },
         {
           "id": "home-new-rich-42",
@@ -3039,7 +3019,7 @@
             "home-new-text-71"
           ],
           "paragraph": false,
-          "editorOrder": 50134
+          "editorOrder": 50129
         },
         {
           "id": "home-new-rich-43",
@@ -3054,7 +3034,7 @@
           ],
           "paragraph": true,
           "editorGroup": "home-new-prose-15",
-          "editorOrder": 50137
+          "editorOrder": 50132
         },
         {
           "id": "home-new-rich-44",
@@ -3068,7 +3048,7 @@
           ],
           "paragraph": true,
           "editorGroup": "home-new-prose-15",
-          "editorOrder": 50140
+          "editorOrder": 50135
         },
         {
           "id": "home-new-rich-45",
@@ -3096,7 +3076,7 @@
             "home-new-text-76"
           ],
           "paragraph": false,
-          "editorOrder": 60142
+          "editorOrder": 60137
         },
         {
           "id": "home-new-rich-47",
@@ -3110,7 +3090,7 @@
             "home-new-text-78"
           ],
           "paragraph": false,
-          "editorOrder": 60144
+          "editorOrder": 60139
         },
         {
           "id": "home-new-rich-48",
@@ -3124,7 +3104,7 @@
           ],
           "paragraph": true,
           "editorGroup": "home-new-prose-17",
-          "editorOrder": 60148
+          "editorOrder": 60143
         },
         {
           "id": "home-new-rich-49",
@@ -3152,7 +3132,7 @@
           ],
           "paragraph": true,
           "editorGroup": "home-new-prose-18",
-          "editorOrder": 70153
+          "editorOrder": 70148
         },
         {
           "id": "home-new-rich-51",
@@ -3209,7 +3189,7 @@
             "home-new-text-98"
           ],
           "paragraph": false,
-          "editorOrder": 80157
+          "editorOrder": 80152
         },
         {
           "id": "home-new-rich-55",
@@ -3223,7 +3203,7 @@
             "home-new-text-100"
           ],
           "paragraph": false,
-          "editorOrder": 80159
+          "editorOrder": 80154
         },
         {
           "id": "home-new-rich-56",
@@ -3237,7 +3217,7 @@
           ],
           "paragraph": true,
           "editorGroup": "home-new-prose-20",
-          "editorOrder": 80163
+          "editorOrder": 80158
         },
         {
           "id": "home-new-rich-57",
@@ -3251,7 +3231,7 @@
           ],
           "paragraph": true,
           "editorGroup": "home-new-repeater-2",
-          "editorOrder": 80171
+          "editorOrder": 80166
         },
         {
           "id": "home-new-rich-58",
@@ -3265,7 +3245,7 @@
           ],
           "paragraph": true,
           "editorGroup": "home-new-repeater-2",
-          "editorOrder": 80176
+          "editorOrder": 80171
         },
         {
           "id": "home-new-rich-59",
@@ -3279,7 +3259,7 @@
           ],
           "paragraph": true,
           "editorGroup": "home-new-repeater-2",
-          "editorOrder": 80181
+          "editorOrder": 80176
         },
         {
           "id": "home-new-rich-60",
@@ -3293,7 +3273,7 @@
           ],
           "paragraph": true,
           "editorGroup": "home-new-repeater-2",
-          "editorOrder": 80186
+          "editorOrder": 80181
         },
         {
           "id": "home-new-rich-61",
@@ -3307,7 +3287,7 @@
           ],
           "paragraph": true,
           "editorGroup": "home-new-repeater-2",
-          "editorOrder": 80191
+          "editorOrder": 80186
         },
         {
           "id": "home-new-rich-62",
@@ -3639,7 +3619,7 @@
             "home-new-text-43"
           ],
           "editorGroup": "home-new-search-steps",
-          "editorOrder": 30067
+          "editorOrder": 30066
         },
         {
           "id": "home-new-prose-8",
@@ -3657,7 +3637,7 @@
             "home-new-text-46"
           ],
           "editorGroup": "home-new-search-steps",
-          "editorOrder": 30075
+          "editorOrder": 30073
         },
         {
           "id": "home-new-prose-9",
@@ -3675,7 +3655,7 @@
             "home-new-text-49"
           ],
           "editorGroup": "home-new-search-steps",
-          "editorOrder": 30083
+          "editorOrder": 30080
         },
         {
           "id": "home-new-prose-10",
@@ -3693,7 +3673,7 @@
             "home-new-text-52"
           ],
           "editorGroup": "home-new-search-steps",
-          "editorOrder": 30091
+          "editorOrder": 30087
         },
         {
           "id": "home-new-prose-11",
@@ -3711,7 +3691,7 @@
             "home-new-text-55"
           ],
           "editorGroup": "home-new-search-steps",
-          "editorOrder": 30099
+          "editorOrder": 30094
         },
         {
           "id": "home-new-prose-12",
@@ -3733,7 +3713,7 @@
             "home-new-text-60",
             "home-new-text-61"
           ],
-          "editorOrder": 40110
+          "editorOrder": 40105
         },
         {
           "id": "home-new-prose-13",
@@ -3750,7 +3730,7 @@
           "legacyIds": [
             "home-new-text-65"
           ],
-          "editorOrder": 50121
+          "editorOrder": 50116
         },
         {
           "id": "home-new-prose-14",
@@ -3775,7 +3755,7 @@
             "home-new-text-69",
             "home-new-text-70"
           ],
-          "editorOrder": 50128
+          "editorOrder": 50123
         },
         {
           "id": "home-new-prose-15",
@@ -3800,7 +3780,7 @@
             "home-new-text-73",
             "home-new-text-74"
           ],
-          "editorOrder": 50136
+          "editorOrder": 50131
         },
         {
           "id": "home-new-prose-16",
@@ -3838,7 +3818,7 @@
           "legacyIds": [
             "home-new-text-79"
           ],
-          "editorOrder": 60147
+          "editorOrder": 60142
         },
         {
           "id": "home-new-prose-18",
@@ -3855,7 +3835,7 @@
           "legacyIds": [
             "home-new-text-89"
           ],
-          "editorOrder": 70152
+          "editorOrder": 70147
         },
         {
           "id": "home-new-prose-19",
@@ -3890,7 +3870,7 @@
           "legacyIds": [
             "home-new-text-101"
           ],
-          "editorOrder": 80162
+          "editorOrder": 80157
         },
         {
           "id": "home-new-prose-21",
@@ -3908,7 +3888,7 @@
             "home-new-text-105"
           ],
           "editorGroup": "home-new-repeater-2",
-          "editorOrder": 80170
+          "editorOrder": 80165
         },
         {
           "id": "home-new-prose-22",
@@ -3926,7 +3906,7 @@
             "home-new-text-108"
           ],
           "editorGroup": "home-new-repeater-2",
-          "editorOrder": 80175
+          "editorOrder": 80170
         },
         {
           "id": "home-new-prose-23",
@@ -3944,7 +3924,7 @@
             "home-new-text-111"
           ],
           "editorGroup": "home-new-repeater-2",
-          "editorOrder": 80180
+          "editorOrder": 80175
         },
         {
           "id": "home-new-prose-24",
@@ -3962,7 +3942,7 @@
             "home-new-text-114"
           ],
           "editorGroup": "home-new-repeater-2",
-          "editorOrder": 80185
+          "editorOrder": 80180
         },
         {
           "id": "home-new-prose-25",
@@ -3980,7 +3960,7 @@
             "home-new-text-117"
           ],
           "editorGroup": "home-new-repeater-2",
-          "editorOrder": 80190
+          "editorOrder": 80185
         },
         {
           "id": "home-new-prose-26",
@@ -4440,20 +4420,8 @@
           "value": null,
           "items": [
             {
-              "template": "<li><a href=\"/how-i-can-help-you/#step-1\" data-cms-link=\"home-new-link-5\"><span class=\"nh-index\" aria-hidden=\"true\"><cms-text data-cms=\"home-new-text-41\" data-cms-auto-number=\"2\">01</cms-text></span><div><img loading=\"lazy\" alt=\"\" src=\"/images/search-brief.webp\" data-cms=\"home-new-image-1\"><h3 data-cms-rich=\"home-new-rich-22\"><cms-text data-cms=\"home-new-text-42\">Define your search</cms-text></h3><p data-cms-rich=\"home-new-rich-23\" data-cms-prose=\"home-new-prose-7\"><cms-text data-cms=\"home-new-text-43\">Get to know the area and agree a clear brief for your search.</cms-text></p></div></a></li>",
+              "template": "<li><span class=\"nh-index\" aria-hidden=\"true\"><cms-text data-cms=\"home-new-text-41\" data-cms-auto-number=\"2\">01</cms-text></span><div><img loading=\"lazy\" alt=\"\" src=\"/images/search-brief.webp\" data-cms=\"home-new-image-1\"><h3 data-cms-rich=\"home-new-rich-22\"><cms-text data-cms=\"home-new-text-42\">Define your search</cms-text></h3><p data-cms-rich=\"home-new-rich-23\" data-cms-prose=\"home-new-prose-7\"><cms-text data-cms=\"home-new-text-43\">Get to know the area and agree a clear brief for your search.</cms-text></p></div></li>",
               "fields": [
-                {
-                  "id": "home-new-link-5",
-                  "type": "link",
-                  "linkTextIds": [
-                    "home-new-text-41",
-                    "home-new-text-42",
-                    "home-new-text-43"
-                  ],
-                  "label": "Link URL",
-                  "section": "Buying process",
-                  "value": "/how-i-can-help-you/#step-1"
-                },
                 {
                   "id": "home-new-image-1",
                   "type": "image",
@@ -4497,7 +4465,7 @@
                 {
                   "id": "home-new-text-41",
                   "type": "text",
-                  "label": "Button Text",
+                  "label": "Buying process supporting text",
                   "section": "Buying process",
                   "value": "01",
                   "autoNumber": true,
@@ -4506,7 +4474,7 @@
                 {
                   "id": "home-new-text-42",
                   "type": "text",
-                  "label": "Button Text",
+                  "label": "Buying process heading",
                   "section": "Buying process",
                   "value": "Define your search",
                   "editorGroup": "home-new-rich-22"
@@ -4514,7 +4482,7 @@
                 {
                   "id": "home-new-text-43",
                   "type": "text",
-                  "label": "Button Text",
+                  "label": "Buying process content",
                   "section": "Buying process",
                   "value": "Get to know the area and agree a clear brief for your search.",
                   "editorGroup": "home-new-rich-23"
@@ -4528,18 +4496,6 @@
                     "src": "/images/search-brief.webp",
                     "alt": ""
                   }
-                },
-                {
-                  "id": "home-new-link-5",
-                  "type": "link",
-                  "linkTextIds": [
-                    "home-new-text-41",
-                    "home-new-text-42",
-                    "home-new-text-43"
-                  ],
-                  "label": "Button URL",
-                  "section": "Buying process",
-                  "value": "/how-i-can-help-you/#step-1"
                 },
                 {
                   "id": "home-new-rich-22",
@@ -4586,20 +4542,8 @@
               "icon": null
             },
             {
-              "template": "<li><a href=\"/how-i-can-help-you/#step-2\" data-cms-link=\"home-new-link-6\"><span class=\"nh-index\" aria-hidden=\"true\"><cms-text data-cms=\"home-new-text-44\" data-cms-auto-number=\"2\">02</cms-text></span><div><img loading=\"lazy\" alt=\"\" src=\"/images/search-cottage.webp\" data-cms=\"home-new-image-2\"><h3 data-cms-rich=\"home-new-rich-24\"><cms-text data-cms=\"home-new-text-45\">Find the right properties</cms-text></h3><p data-cms-rich=\"home-new-rich-25\" data-cms-prose=\"home-new-prose-8\"><cms-text data-cms=\"home-new-text-46\">Explore the whole market, including homes being sold privately.</cms-text></p></div></a></li>",
+              "template": "<li><span class=\"nh-index\" aria-hidden=\"true\"><cms-text data-cms=\"home-new-text-44\" data-cms-auto-number=\"2\">02</cms-text></span><div><img loading=\"lazy\" alt=\"\" src=\"/images/search-cottage.webp\" data-cms=\"home-new-image-2\"><h3 data-cms-rich=\"home-new-rich-24\"><cms-text data-cms=\"home-new-text-45\">Find the right properties</cms-text></h3><p data-cms-rich=\"home-new-rich-25\" data-cms-prose=\"home-new-prose-8\"><cms-text data-cms=\"home-new-text-46\">Explore the whole market, including homes being sold privately.</cms-text></p></div></li>",
               "fields": [
-                {
-                  "id": "home-new-link-6",
-                  "type": "link",
-                  "linkTextIds": [
-                    "home-new-text-44",
-                    "home-new-text-45",
-                    "home-new-text-46"
-                  ],
-                  "label": "Link URL",
-                  "section": "Buying process",
-                  "value": "/how-i-can-help-you/#step-2"
-                },
                 {
                   "id": "home-new-image-2",
                   "type": "image",
@@ -4643,7 +4587,7 @@
                 {
                   "id": "home-new-text-44",
                   "type": "text",
-                  "label": "Button Text",
+                  "label": "Buying process supporting text",
                   "section": "Buying process",
                   "value": "02",
                   "autoNumber": true,
@@ -4652,7 +4596,7 @@
                 {
                   "id": "home-new-text-45",
                   "type": "text",
-                  "label": "Button Text",
+                  "label": "Buying process heading",
                   "section": "Buying process",
                   "value": "Find the right properties",
                   "editorGroup": "home-new-rich-24"
@@ -4660,7 +4604,7 @@
                 {
                   "id": "home-new-text-46",
                   "type": "text",
-                  "label": "Button Text",
+                  "label": "Buying process content",
                   "section": "Buying process",
                   "value": "Explore the whole market, including homes being sold privately.",
                   "editorGroup": "home-new-rich-25"
@@ -4674,18 +4618,6 @@
                     "src": "/images/search-cottage.webp",
                     "alt": ""
                   }
-                },
-                {
-                  "id": "home-new-link-6",
-                  "type": "link",
-                  "linkTextIds": [
-                    "home-new-text-44",
-                    "home-new-text-45",
-                    "home-new-text-46"
-                  ],
-                  "label": "Button URL",
-                  "section": "Buying process",
-                  "value": "/how-i-can-help-you/#step-2"
                 },
                 {
                   "id": "home-new-rich-24",
@@ -4732,20 +4664,8 @@
               "icon": null
             },
             {
-              "template": "<li><a href=\"/how-i-can-help-you/#step-3\" data-cms-link=\"home-new-link-7\"><span class=\"nh-index\" aria-hidden=\"true\"><cms-text data-cms=\"home-new-text-47\" data-cms-auto-number=\"2\">03</cms-text></span><div><img loading=\"lazy\" alt=\"\" style=\"object-position:85% center\" src=\"/images/search-viewing.webp\" data-cms=\"home-new-image-3\"><h3 data-cms-rich=\"home-new-rich-26\"><cms-text data-cms=\"home-new-text-48\">Preview and view</cms-text></h3><p data-cms-rich=\"home-new-rich-27\" data-cms-prose=\"home-new-prose-9\"><cms-text data-cms=\"home-new-text-49\">Emma can view properties for you or join you at viewings to assess the shortlist.</cms-text></p></div></a></li>",
+              "template": "<li><span class=\"nh-index\" aria-hidden=\"true\"><cms-text data-cms=\"home-new-text-47\" data-cms-auto-number=\"2\">03</cms-text></span><div><img loading=\"lazy\" alt=\"\" style=\"object-position:85% center\" src=\"/images/search-viewing.webp\" data-cms=\"home-new-image-3\"><h3 data-cms-rich=\"home-new-rich-26\"><cms-text data-cms=\"home-new-text-48\">Preview and view</cms-text></h3><p data-cms-rich=\"home-new-rich-27\" data-cms-prose=\"home-new-prose-9\"><cms-text data-cms=\"home-new-text-49\">Emma can view properties for you or join you at viewings to assess the shortlist.</cms-text></p></div></li>",
               "fields": [
-                {
-                  "id": "home-new-link-7",
-                  "type": "link",
-                  "linkTextIds": [
-                    "home-new-text-47",
-                    "home-new-text-48",
-                    "home-new-text-49"
-                  ],
-                  "label": "Link URL",
-                  "section": "Buying process",
-                  "value": "/how-i-can-help-you/#step-3"
-                },
                 {
                   "id": "home-new-image-3",
                   "type": "image",
@@ -4789,7 +4709,7 @@
                 {
                   "id": "home-new-text-47",
                   "type": "text",
-                  "label": "Button Text",
+                  "label": "Buying process supporting text",
                   "section": "Buying process",
                   "value": "03",
                   "autoNumber": true,
@@ -4798,7 +4718,7 @@
                 {
                   "id": "home-new-text-48",
                   "type": "text",
-                  "label": "Button Text",
+                  "label": "Buying process heading",
                   "section": "Buying process",
                   "value": "Preview and view",
                   "editorGroup": "home-new-rich-26"
@@ -4806,7 +4726,7 @@
                 {
                   "id": "home-new-text-49",
                   "type": "text",
-                  "label": "Button Text",
+                  "label": "Buying process content",
                   "section": "Buying process",
                   "value": "Emma can view properties for you or join you at viewings to assess the shortlist.",
                   "editorGroup": "home-new-rich-27"
@@ -4820,18 +4740,6 @@
                     "src": "/images/search-viewing.webp",
                     "alt": ""
                   }
-                },
-                {
-                  "id": "home-new-link-7",
-                  "type": "link",
-                  "linkTextIds": [
-                    "home-new-text-47",
-                    "home-new-text-48",
-                    "home-new-text-49"
-                  ],
-                  "label": "Button URL",
-                  "section": "Buying process",
-                  "value": "/how-i-can-help-you/#step-3"
                 },
                 {
                   "id": "home-new-rich-26",
@@ -4878,20 +4786,8 @@
               "icon": null
             },
             {
-              "template": "<li><a href=\"/how-i-can-help-you/#step-4\" data-cms-link=\"home-new-link-8\"><span class=\"nh-index\" aria-hidden=\"true\"><cms-text data-cms=\"home-new-text-50\" data-cms-auto-number=\"2\">04</cms-text></span><div><img loading=\"lazy\" alt=\"\" src=\"/images/search-negotiation.webp\" data-cms=\"home-new-image-4\"><h3 data-cms-rich=\"home-new-rich-28\"><cms-text data-cms=\"home-new-text-51\">Negotiate the purchase</cms-text></h3><p data-cms-rich=\"home-new-rich-29\" data-cms-prose=\"home-new-prose-10\"><cms-text data-cms=\"home-new-text-52\">Emma uses her experience and local knowledge to negotiate the price and terms.</cms-text></p></div></a></li>",
+              "template": "<li><span class=\"nh-index\" aria-hidden=\"true\"><cms-text data-cms=\"home-new-text-50\" data-cms-auto-number=\"2\">04</cms-text></span><div><img loading=\"lazy\" alt=\"\" src=\"/images/search-negotiation.webp\" data-cms=\"home-new-image-4\"><h3 data-cms-rich=\"home-new-rich-28\"><cms-text data-cms=\"home-new-text-51\">Negotiate the purchase</cms-text></h3><p data-cms-rich=\"home-new-rich-29\" data-cms-prose=\"home-new-prose-10\"><cms-text data-cms=\"home-new-text-52\">Emma uses her experience and local knowledge to negotiate the price and terms.</cms-text></p></div></li>",
               "fields": [
-                {
-                  "id": "home-new-link-8",
-                  "type": "link",
-                  "linkTextIds": [
-                    "home-new-text-50",
-                    "home-new-text-51",
-                    "home-new-text-52"
-                  ],
-                  "label": "Link URL",
-                  "section": "Buying process",
-                  "value": "/how-i-can-help-you/#step-4"
-                },
                 {
                   "id": "home-new-image-4",
                   "type": "image",
@@ -4935,7 +4831,7 @@
                 {
                   "id": "home-new-text-50",
                   "type": "text",
-                  "label": "Button Text",
+                  "label": "Buying process supporting text",
                   "section": "Buying process",
                   "value": "04",
                   "autoNumber": true,
@@ -4944,7 +4840,7 @@
                 {
                   "id": "home-new-text-51",
                   "type": "text",
-                  "label": "Button Text",
+                  "label": "Buying process heading",
                   "section": "Buying process",
                   "value": "Negotiate the purchase",
                   "editorGroup": "home-new-rich-28"
@@ -4952,7 +4848,7 @@
                 {
                   "id": "home-new-text-52",
                   "type": "text",
-                  "label": "Button Text",
+                  "label": "Buying process content",
                   "section": "Buying process",
                   "value": "Emma uses her experience and local knowledge to negotiate the price and terms.",
                   "editorGroup": "home-new-rich-29"
@@ -4966,18 +4862,6 @@
                     "src": "/images/search-negotiation.webp",
                     "alt": ""
                   }
-                },
-                {
-                  "id": "home-new-link-8",
-                  "type": "link",
-                  "linkTextIds": [
-                    "home-new-text-50",
-                    "home-new-text-51",
-                    "home-new-text-52"
-                  ],
-                  "label": "Button URL",
-                  "section": "Buying process",
-                  "value": "/how-i-can-help-you/#step-4"
                 },
                 {
                   "id": "home-new-rich-28",
@@ -5024,20 +4908,8 @@
               "icon": null
             },
             {
-              "template": "<li><a href=\"/how-i-can-help-you/#step-5\" data-cms-link=\"home-new-link-9\"><span class=\"nh-index\" aria-hidden=\"true\"><cms-text data-cms=\"home-new-text-53\" data-cms-auto-number=\"2\">05</cms-text></span><div><img loading=\"lazy\" alt=\"\" src=\"/images/search-completion.webp\" data-cms=\"home-new-image-5\"><h3 data-cms-rich=\"home-new-rich-30\"><cms-text data-cms=\"home-new-text-54\">Progress to completion</cms-text></h3><p data-cms-rich=\"home-new-rich-31\" data-cms-prose=\"home-new-prose-11\"><cms-text data-cms=\"home-new-text-55\">Emma works with agents and solicitors to keep the purchase moving through exchange and completion.</cms-text></p></div></a></li>",
+              "template": "<li><span class=\"nh-index\" aria-hidden=\"true\"><cms-text data-cms=\"home-new-text-53\" data-cms-auto-number=\"2\">05</cms-text></span><div><img loading=\"lazy\" alt=\"\" src=\"/images/search-completion.webp\" data-cms=\"home-new-image-5\"><h3 data-cms-rich=\"home-new-rich-30\"><cms-text data-cms=\"home-new-text-54\">Progress to completion</cms-text></h3><p data-cms-rich=\"home-new-rich-31\" data-cms-prose=\"home-new-prose-11\"><cms-text data-cms=\"home-new-text-55\">Emma works with agents and solicitors to keep the purchase moving through exchange and completion.</cms-text></p></div></li>",
               "fields": [
-                {
-                  "id": "home-new-link-9",
-                  "type": "link",
-                  "linkTextIds": [
-                    "home-new-text-53",
-                    "home-new-text-54",
-                    "home-new-text-55"
-                  ],
-                  "label": "Link URL",
-                  "section": "Buying process",
-                  "value": "/how-i-can-help-you/#step-5"
-                },
                 {
                   "id": "home-new-image-5",
                   "type": "image",
@@ -5081,7 +4953,7 @@
                 {
                   "id": "home-new-text-53",
                   "type": "text",
-                  "label": "Button Text",
+                  "label": "Buying process supporting text",
                   "section": "Buying process",
                   "value": "05",
                   "autoNumber": true,
@@ -5090,7 +4962,7 @@
                 {
                   "id": "home-new-text-54",
                   "type": "text",
-                  "label": "Button Text",
+                  "label": "Buying process heading",
                   "section": "Buying process",
                   "value": "Progress to completion",
                   "editorGroup": "home-new-rich-30"
@@ -5098,7 +4970,7 @@
                 {
                   "id": "home-new-text-55",
                   "type": "text",
-                  "label": "Button Text",
+                  "label": "Buying process content",
                   "section": "Buying process",
                   "value": "Emma works with agents and solicitors to keep the purchase moving through exchange and completion.",
                   "editorGroup": "home-new-rich-31"
@@ -5112,18 +4984,6 @@
                     "src": "/images/search-completion.webp",
                     "alt": ""
                   }
-                },
-                {
-                  "id": "home-new-link-9",
-                  "type": "link",
-                  "linkTextIds": [
-                    "home-new-text-53",
-                    "home-new-text-54",
-                    "home-new-text-55"
-                  ],
-                  "label": "Button URL",
-                  "section": "Buying process",
-                  "value": "/how-i-can-help-you/#step-5"
                 },
                 {
                   "id": "home-new-rich-30",
@@ -5175,7 +5035,6 @@
             "home-new-text-42",
             "home-new-text-43",
             "home-new-image-1",
-            "home-new-link-5",
             "home-new-rich-22",
             "home-new-rich-23",
             "home-new-prose-7",
@@ -5183,7 +5042,6 @@
             "home-new-text-45",
             "home-new-text-46",
             "home-new-image-2",
-            "home-new-link-6",
             "home-new-rich-24",
             "home-new-rich-25",
             "home-new-prose-8",
@@ -5191,7 +5049,6 @@
             "home-new-text-48",
             "home-new-text-49",
             "home-new-image-3",
-            "home-new-link-7",
             "home-new-rich-26",
             "home-new-rich-27",
             "home-new-prose-9",
@@ -5199,7 +5056,6 @@
             "home-new-text-51",
             "home-new-text-52",
             "home-new-image-4",
-            "home-new-link-8",
             "home-new-rich-28",
             "home-new-rich-29",
             "home-new-prose-10",
@@ -5207,7 +5063,6 @@
             "home-new-text-54",
             "home-new-text-55",
             "home-new-image-5",
-            "home-new-link-9",
             "home-new-rich-30",
             "home-new-rich-31",
             "home-new-prose-11"
@@ -5833,7 +5688,7 @@
             "home-new-text-116",
             "home-new-text-117"
           ],
-          "editorOrder": 80167
+          "editorOrder": 80162
         }
       ]
     },
