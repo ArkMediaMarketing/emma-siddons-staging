@@ -1257,7 +1257,7 @@
           "type": "text",
           "label": "Section heading",
           "section": "Off-market homes",
-          "value": "before they are advertised.",
+          "value": "before they are advertised",
           "editorGroup": "home-new-rich-33",
           "editorOrder": 40109
         },
@@ -1418,7 +1418,7 @@
           "type": "text",
           "label": "Section heading",
           "section": "Areas covered",
-          "value": "Local knowledge.",
+          "value": "Local knowledge",
           "editorGroup": "home-new-rich-47",
           "editorOrder": 60145
         },
@@ -1427,7 +1427,7 @@
           "type": "text",
           "label": "Section heading",
           "section": "Areas covered",
-          "value": "A wider view.",
+          "value": "A wider view",
           "editorGroup": "home-new-rich-47",
           "editorOrder": 60146
         },
@@ -1634,7 +1634,7 @@
           "type": "text",
           "label": "Section heading",
           "section": "Frequently asked questions",
-          "value": "answered.",
+          "value": "answered",
           "editorGroup": "home-new-rich-55",
           "editorOrder": 80161
         },
@@ -2910,7 +2910,7 @@
           "label": "Section heading",
           "section": "Off-market homes",
           "value": null,
-          "template": "<cms-text data-cms=\"home-new-text-58\">Find homes</cms-text><br><em><cms-text data-cms=\"home-new-text-59\">before they are advertised.</cms-text></em>",
+          "template": "<cms-text data-cms=\"home-new-text-58\">Find homes</cms-text><br><em><cms-text data-cms=\"home-new-text-59\">before they are advertised</cms-text></em>",
           "legacyIds": [
             "home-new-text-58",
             "home-new-text-59"
@@ -3104,7 +3104,7 @@
           "label": "Section heading",
           "section": "Areas covered",
           "value": null,
-          "template": "<cms-text data-cms=\"home-new-text-77\">Local knowledge.</cms-text><br><em><cms-text data-cms=\"home-new-text-78\">A wider view.</cms-text></em>",
+          "template": "<cms-text data-cms=\"home-new-text-77\">Local knowledge</cms-text><br><em><cms-text data-cms=\"home-new-text-78\">A wider view</cms-text></em>",
           "legacyIds": [
             "home-new-text-77",
             "home-new-text-78"
@@ -3217,7 +3217,7 @@
           "label": "Section heading",
           "section": "Frequently asked questions",
           "value": null,
-          "template": "<cms-text data-cms=\"home-new-text-99\">Your questions,</cms-text><br><em><cms-text data-cms=\"home-new-text-100\">answered.</cms-text></em>",
+          "template": "<cms-text data-cms=\"home-new-text-99\">Your questions,</cms-text><br><em><cms-text data-cms=\"home-new-text-100\">answered</cms-text></em>",
           "legacyIds": [
             "home-new-text-99",
             "home-new-text-100"
@@ -6094,7 +6094,7 @@
           "type": "text",
           "label": "Section heading",
           "section": "About Emma",
-          "value": "Local knowledge.",
+          "value": "Local knowledge",
           "editorGroup": "v2-rich-15",
           "editorOrder": 30054
         },
@@ -6103,7 +6103,7 @@
           "type": "text",
           "label": "Section heading",
           "section": "About Emma",
-          "value": "Independent advice.",
+          "value": "Independent advice",
           "editorGroup": "v2-rich-15",
           "editorOrder": 30055
         },
@@ -6112,7 +6112,7 @@
           "type": "text",
           "label": "Section heading",
           "section": "About Emma",
-          "value": "A personal service.",
+          "value": "A personal service",
           "editorGroup": "v2-rich-15",
           "editorOrder": 30056
         },
@@ -6324,7 +6324,7 @@
           "type": "text",
           "label": "Section heading",
           "section": "Frequently asked questions",
-          "value": "answered.",
+          "value": "answered",
           "editorGroup": "v2-rich-29",
           "editorOrder": 70104
         },
@@ -6811,7 +6811,7 @@
           "label": "Section heading",
           "section": "About Emma",
           "value": null,
-          "template": "<cms-text data-cms=\"v2-text-25\">Local knowledge.</cms-text><br><cms-text data-cms=\"v2-text-26\">Independent advice.</cms-text><br><cms-text data-cms=\"v2-text-27\">A personal service.</cms-text>",
+          "template": "<cms-text data-cms=\"v2-text-25\">Local knowledge</cms-text><br><cms-text data-cms=\"v2-text-26\">Independent advice</cms-text><br><cms-text data-cms=\"v2-text-27\">A personal service</cms-text>",
           "legacyIds": [
             "v2-text-25",
             "v2-text-26",
@@ -7004,7 +7004,7 @@
           "label": "Section heading",
           "section": "Frequently asked questions",
           "value": null,
-          "template": "<cms-text data-cms=\"v2-text-50\">A few questions,</cms-text><br><cms-text data-cms=\"v2-text-51\">answered.</cms-text>",
+          "template": "<cms-text data-cms=\"v2-text-50\">A few questions,</cms-text><br><cms-text data-cms=\"v2-text-51\">answered</cms-text>",
           "legacyIds": [
             "v2-text-50",
             "v2-text-51"
@@ -8791,7 +8791,7 @@
           "type": "text",
           "label": "Section heading",
           "section": "Client reviews",
-          "value": "In their words.",
+          "value": "In their words",
           "editorGroup": "about-me-rich-31",
           "editorOrder": 50052
         },
@@ -9057,7 +9057,7 @@
           "type": "text",
           "label": "Section heading",
           "section": "Contact CTA",
-          "value": "Let’s talk about your next home.",
+          "value": "Let’s talk about your next home",
           "editorGroup": "about-me-rich-45",
           "editorOrder": 70103
         },
@@ -9714,7 +9714,7 @@
           "label": "Section heading",
           "section": "Client reviews",
           "value": null,
-          "template": "<cms-text data-cms=\"about-me-text-46\">In their words.</cms-text>",
+          "template": "<cms-text data-cms=\"about-me-text-46\">In their words</cms-text>",
           "legacyIds": [
             "about-me-text-46"
           ],
@@ -9907,7 +9907,7 @@
           "label": "Section heading",
           "section": "Contact CTA",
           "value": null,
-          "template": "<cms-text data-cms=\"about-me-text-75\">Let’s talk about your next home.</cms-text>",
+          "template": "<cms-text data-cms=\"about-me-text-75\">Let’s talk about your next home</cms-text>",
           "legacyIds": [
             "about-me-text-75"
           ],
@@ -18884,7 +18884,7 @@
           "type": "text",
           "label": "Introduction heading",
           "section": "Banner",
-          "value": " your next home.",
+          "value": " your next home",
           "editorGroup": "contact-rich-12",
           "editorOrder": 20015
         },
@@ -18927,7 +18927,7 @@
           "label": "Main heading",
           "section": "Banner",
           "value": null,
-          "template": "<cms-text data-cms=\"contact-text-17\">Let’s talk about</cms-text><!-- natural wrap --><cms-text data-cms=\"contact-text-18\"> your next home.</cms-text>",
+          "template": "<cms-text data-cms=\"contact-text-17\">Let’s talk about</cms-text><!-- natural wrap --><cms-text data-cms=\"contact-text-18\"> your next home</cms-text>",
           "legacyIds": [
             "contact-text-17",
             "contact-text-18"
@@ -23041,7 +23041,7 @@
           "type": "text",
           "label": "Main heading",
           "section": "Banner",
-          "value": "Help finding and securing your next home.",
+          "value": "Help finding and securing your next home",
           "editorGroup": "how-i-can-help-you-rich-20",
           "editorOrder": 20012
         },
@@ -23143,7 +23143,7 @@
           "type": "text",
           "label": "Section heading",
           "section": "Your situation",
-          "value": "House hunting is hugely time-consuming.",
+          "value": "House hunting is hugely time-consuming",
           "editorGroup": "how-i-can-help-you-rich-25",
           "editorOrder": 30031
         },
@@ -23206,7 +23206,7 @@
           "type": "text",
           "label": "Section heading",
           "section": "Your situation",
-          "value": "Get to know the area before you buy.",
+          "value": "Get to know the area before you buy",
           "editorGroup": "how-i-can-help-you-rich-29",
           "editorOrder": 30045
         },
@@ -23269,7 +23269,7 @@
           "type": "text",
           "label": "Section heading",
           "section": "Your situation",
-          "value": "Finding homes before they are advertised.",
+          "value": "Finding homes before they are advertised",
           "editorGroup": "how-i-can-help-you-rich-33",
           "editorOrder": 30059
         },
@@ -23305,7 +23305,7 @@
           "type": "text",
           "label": "Section heading",
           "section": "Your situation",
-          "value": "On your side, and discreet.",
+          "value": "On your side, and discreet",
           "editorGroup": "how-i-can-help-you-rich-37",
           "editorOrder": 30069
         },
@@ -23341,7 +23341,7 @@
           "type": "text",
           "label": "Section heading",
           "section": "Your situation",
-          "value": "Help negotiating your purchase.",
+          "value": "Help negotiating your purchase",
           "editorGroup": "how-i-can-help-you-rich-41",
           "editorOrder": 30079
         },
@@ -23386,7 +23386,7 @@
           "type": "text",
           "label": "Section heading",
           "section": "Working together",
-          "value": "From the first conversation to completion.",
+          "value": "From the first conversation to completion",
           "editorGroup": "how-i-can-help-you-rich-46",
           "editorOrder": 40091
         },
@@ -24139,7 +24139,7 @@
           "label": "Main heading",
           "section": "Banner",
           "value": null,
-          "template": "<cms-text data-cms=\"how-i-can-help-you-text-25\">Help finding and securing your next home.</cms-text>",
+          "template": "<cms-text data-cms=\"how-i-can-help-you-text-25\">Help finding and securing your next home</cms-text>",
           "legacyIds": [
             "how-i-can-help-you-text-25"
           ],
@@ -24205,7 +24205,7 @@
           "label": "Finding time heading",
           "section": "Your situation",
           "value": null,
-          "template": "<cms-text data-cms=\"how-i-can-help-you-text-37\">House hunting is hugely time-consuming.</cms-text>",
+          "template": "<cms-text data-cms=\"how-i-can-help-you-text-37\">House hunting is hugely time-consuming</cms-text>",
           "legacyIds": [
             "how-i-can-help-you-text-37"
           ],
@@ -24259,7 +24259,7 @@
           "label": "Choosing an area heading",
           "section": "Your situation",
           "value": null,
-          "template": "<cms-text data-cms=\"how-i-can-help-you-text-44\">Get to know the area before you buy.</cms-text>",
+          "template": "<cms-text data-cms=\"how-i-can-help-you-text-44\">Get to know the area before you buy</cms-text>",
           "legacyIds": [
             "how-i-can-help-you-text-44"
           ],
@@ -24313,7 +24313,7 @@
           "label": "Off-market opportunities heading",
           "section": "Your situation",
           "value": null,
-          "template": "<cms-text data-cms=\"how-i-can-help-you-text-51\">Finding homes before they are advertised.</cms-text>",
+          "template": "<cms-text data-cms=\"how-i-can-help-you-text-51\">Finding homes before they are advertised</cms-text>",
           "legacyIds": [
             "how-i-can-help-you-text-51"
           ],
@@ -24367,7 +24367,7 @@
           "label": "Privacy and discretion heading",
           "section": "Your situation",
           "value": null,
-          "template": "<cms-text data-cms=\"how-i-can-help-you-text-55\">On your side, and discreet.</cms-text>",
+          "template": "<cms-text data-cms=\"how-i-can-help-you-text-55\">On your side, and discreet</cms-text>",
           "legacyIds": [
             "how-i-can-help-you-text-55"
           ],
@@ -24421,7 +24421,7 @@
           "label": "Independent support heading",
           "section": "Your situation",
           "value": null,
-          "template": "<cms-text data-cms=\"how-i-can-help-you-text-59\">Help negotiating your purchase.</cms-text>",
+          "template": "<cms-text data-cms=\"how-i-can-help-you-text-59\">Help negotiating your purchase</cms-text>",
           "legacyIds": [
             "how-i-can-help-you-text-59"
           ],
@@ -24489,7 +24489,7 @@
           "label": "Section heading",
           "section": "Working together",
           "value": null,
-          "template": "<cms-text data-cms=\"how-i-can-help-you-text-64\">From the first conversation to completion.</cms-text>",
+          "template": "<cms-text data-cms=\"how-i-can-help-you-text-64\">From the first conversation to completion</cms-text>",
           "legacyIds": [
             "how-i-can-help-you-text-64"
           ],
@@ -27934,7 +27934,7 @@
           "type": "text",
           "label": "Main heading",
           "section": "Banner",
-          "value": "Searching for homes that are not being openly marketed.",
+          "value": "Searching for homes that are not being openly marketed",
           "editorGroup": "off-market-homes-hertfordshire-rich-1",
           "editorOrder": 10012
         },
@@ -28171,7 +28171,7 @@
           "type": "text",
           "label": "Section heading",
           "section": "Contact CTA",
-          "value": "Let’s talk about your next home.",
+          "value": "Let’s talk about your next home",
           "editorGroup": "off-market-homes-hertfordshire-rich-20",
           "editorOrder": 40066
         },
@@ -28649,7 +28649,7 @@
           "label": "Main heading",
           "section": "Banner",
           "value": null,
-          "template": "<cms-text data-cms=\"off-market-homes-hertfordshire-text-1\">Searching for homes that are not being openly marketed.</cms-text>",
+          "template": "<cms-text data-cms=\"off-market-homes-hertfordshire-text-1\">Searching for homes that are not being openly marketed</cms-text>",
           "legacyIds": [
             "off-market-homes-hertfordshire-text-1"
           ],
@@ -28918,7 +28918,7 @@
           "label": "Section heading",
           "section": "Contact CTA",
           "value": null,
-          "template": "<cms-text data-cms=\"off-market-homes-hertfordshire-text-26\">Let’s talk about your next home.</cms-text>",
+          "template": "<cms-text data-cms=\"off-market-homes-hertfordshire-text-26\">Let’s talk about your next home</cms-text>",
           "legacyIds": [
             "off-market-homes-hertfordshire-text-26"
           ],
@@ -30814,7 +30814,7 @@
           "label": "Main heading",
           "section": "Banner",
           "value": null,
-          "template": "<cms-text data-cms=\"services-and-fees-text-28\">Support at every stage of your search.</cms-text>",
+          "template": "<cms-text data-cms=\"services-and-fees-text-28\">Support at every stage of your search</cms-text>",
           "legacyIds": [
             "services-and-fees-text-28"
           ],
@@ -30873,7 +30873,7 @@
           "type": "text",
           "label": "Banner heading",
           "section": "Banner",
-          "value": "Support at every stage of your search.",
+          "value": "Support at every stage of your search",
           "editorGroup": "services-and-fees-rich-23",
           "editorOrder": 20012
         },
@@ -32618,7 +32618,7 @@
           "label": "Section heading",
           "section": "Fees & process",
           "value": null,
-          "template": "<cms-text data-cms=\"services-and-fees-text-56\">Fees explained </cms-text><br><cms-text data-cms=\"services-and-fees-text-57\">simply.</cms-text>",
+          "template": "<cms-text data-cms=\"services-and-fees-text-56\">Fees explained </cms-text><br><cms-text data-cms=\"services-and-fees-text-57\">simply</cms-text>",
           "legacyIds": [
             "services-and-fees-text-56",
             "services-and-fees-text-57"
@@ -33080,7 +33080,7 @@
           "type": "text",
           "label": "Fees & process heading",
           "section": "Fees & process",
-          "value": "simply.",
+          "value": "simply",
           "editorGroup": "services-and-fees-rich-42",
           "editorOrder": 40050
         },
@@ -33511,7 +33511,7 @@
           "type": "text",
           "label": "Contact CTA heading",
           "section": "Contact CTA",
-          "value": "Let’s talk about your next home.",
+          "value": "Let’s talk about your next home",
           "editorGroup": "services-and-fees-rich-60",
           "editorOrder": 60084
         },
@@ -33546,7 +33546,7 @@
           "label": "Contact CTA heading",
           "section": "Contact CTA",
           "value": null,
-          "template": "<cms-text data-cms=\"services-and-fees-text-75\">Let’s talk about your next home.</cms-text>",
+          "template": "<cms-text data-cms=\"services-and-fees-text-75\">Let’s talk about your next home</cms-text>",
           "legacyIds": [
             "services-and-fees-text-75"
           ],
