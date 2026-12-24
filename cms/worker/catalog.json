@@ -19414,7 +19414,7 @@
           "type": "text",
           "label": "Phone number",
           "section": "Mobile hero",
-          "value": "Call 07702 630983",
+          "value": "Call Emma",
           "editorOrder": 10008
         },
         {
@@ -19422,7 +19422,7 @@
           "type": "text",
           "label": "Email address",
           "section": "Mobile hero",
-          "value": "info@emmasiddons.com",
+          "value": "Email Emma",
           "editorOrder": 10010
         },
         {

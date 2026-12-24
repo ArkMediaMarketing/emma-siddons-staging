@@ -101,6 +101,22 @@
   }
   #main :is(.services-hero,.contact-hero) .mobile-hero-copy p { color: black; }
   #main :is(.services-hero,.contact-hero) :is(.mobile-label,.mobile-secondary) { color: var(--accent); }
+  #main .wide-hero.contact-hero .mobile-hero-copy {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0,1fr));
+    column-gap: 12px;
+    padding-bottom: clamp(20px,3svh,30px);
+  }
+  #main .contact-hero .mobile-hero-copy > :not(a) { grid-column: 1 / -1; }
+  #main .wide-hero.contact-hero :is(.mobile-primary,.mobile-secondary) {
+    justify-content: center;
+    padding: 0 4px;
+    min-height: clamp(50px,7.5svh,60px);
+    font-size: clamp(16px,4.5vw,20px);
+    text-decoration: none;
+    border: 1px solid var(--button);
+  }
+  #main .contact-hero .mobile-primary svg { display: none; }
   #main :is(.services-hero,.contact-hero) .mobile-title { margin-top: 2.6svh; }
 }
 @media (max-width: 760px) and (max-height: 699px) {
