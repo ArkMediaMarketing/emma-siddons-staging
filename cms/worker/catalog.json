@@ -28562,8 +28562,8 @@
           "label": "Banner image",
           "section": "Banner",
           "value": {
-            "src": "/images/chp-7008-emma-garden-wall.webp",
-            "alt": "Emma Siddons holding a camera beside a garden wall"
+            "src": "/images/chp-6781-emma-viewing-home.webp",
+            "alt": "Emma Siddons looking at a home from the pavement"
           },
           "editorOrder": 10022
         },
@@ -35359,10 +35359,6 @@
     {
       "src": "/images/country-home.jpg",
       "name": "country-home.jpg"
-    },
-    {
-      "src": "/images/chp-7008-emma-garden-wall.webp",
-      "name": "chp-7008-emma-garden-wall.webp"
     },
     {
       "src": "/images/emma-working-960.webp",

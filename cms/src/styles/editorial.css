@@ -42,6 +42,7 @@
   border-radius:0;
 }
 #main .wide-hero img.wide-photo { width:66%; }
+#main .wide-hero.offmarket-hero .wide-photo img { object-position: 83% 20%; }
 #main .wide-hero::after {
   content:"";
   position:absolute;
