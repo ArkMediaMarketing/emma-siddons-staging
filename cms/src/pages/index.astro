@@ -1,4 +1,5 @@
 ---
+import "../styles/home-mobile.css";
 import SiteHeader from "../components/SiteHeader.astro";
 import SiteFooter from "../components/SiteFooter.astro";
 import SiteLayout from "../layouts/SiteLayout.astro";
@@ -7,7 +8,13 @@ import SiteLayout from "../layouts/SiteLayout.astro";
 <main id="main">
  <div class="new-home">
 <section class="nh-hero wide-hero light-hero" aria-labelledby="home-title">
- <div class="nh-hero__copy wide-copy"> <p class="eyebrow">Your independent Hertfordshire buying agent</p> <h1 id="home-title">Finding homes, <em>not selling houses</em></h1> <blockquote class="nh-lead">“I make sure that my clients secure the best home that Hertfordshire has to offer, in the right place at the right price. I am committed to offering my clients a friendly and professional experience, giving them access to the whole market, while also saving them time, money and stress.”</blockquote> <div class="nh-actions"><a class="button about-link" href="/about-me/">Find out more about Emma</a><a class="button" href="/contact/">Let’s talk about your move<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a><a data-retired="" class="nh-text-link" href="#how-i-work">Explore how I can help <span aria-hidden="true">↓</span></a></div> </div> <div class="nh-hero__photo wide-photo"><img src="/images/emma-at-home-960.webp" srcset="/images/emma-at-home-480.webp 480w, /images/emma-at-home-960.webp 960w, /images/emma-at-home-1600.webp 1600w" sizes="100vw" width="1080" height="721" alt="Emma outside a country house, ready to help with your property search" fetchpriority="high"><div data-retired="" class="nh-photo-caption"><span>Emma Siddons</span><span>Independent. Local. On your side.</span></div></div>
+ <div class="nh-hero__copy wide-copy"> <p class="eyebrow">Your independent Hertfordshire buying agent</p> <div class="portrait-only portrait-label" data-cms-append>Independent buying agent</div>
+ <h1 id="home-title">Finding homes, <em>not selling houses</em></h1>
+ <div class="portrait-only portrait-enquiry" data-cms-append>
+   <p>Emma searches for homes across Hertfordshire, including private sales, and negotiates on your behalf.</p>
+   <a href="/contact/">Talk to Emma<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></a>
+ </div>
+ <blockquote class="nh-lead">“I make sure that my clients secure the best home that Hertfordshire has to offer, in the right place at the right price. I am committed to offering my clients a friendly and professional experience, giving them access to the whole market, while also saving them time, money and stress.”</blockquote> <div class="nh-actions"><a class="button about-link" href="/about-me/">Find out more about Emma</a><a class="button" href="/contact/">Let’s talk about your move<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a><a data-retired="" class="nh-text-link" href="#how-i-work">Explore how I can help <span aria-hidden="true">↓</span></a></div> </div> <div class="nh-hero__photo wide-photo"><img src="/images/emma-at-home-960.webp" srcset="/images/emma-at-home-480.webp 480w, /images/emma-at-home-960.webp 960w, /images/emma-at-home-1600.webp 1600w" sizes="100vw" width="1080" height="721" alt="Emma outside a country house, ready to help with your property search" fetchpriority="high"><div data-retired="" class="nh-photo-caption"><span>Emma Siddons</span><span>Independent. Local. On your side.</span></div></div>
 </section>
 
 <section data-retired="" class="site-container nh-container nh-assurance" aria-label="A personal service with local experience">

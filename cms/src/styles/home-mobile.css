@@ -1,0 +1,111 @@
+.portrait-only { display: none; }
+
+/* Use the same stacked breakpoint as the site's shared banners. */
+@media (max-width: 760px) {
+  body.home-new-page .header.site-chrome .header__inner {
+    min-height: clamp(59px,9svh,72px);
+    padding: 0 3vw 0 5.5vw;
+    gap: 0;
+  }
+  body.home-new-page .site-chrome.header .brand__name {
+    font-size: min(7.1vw,32px);
+    letter-spacing: -.045em;
+  }
+  body.home-new-page .site-chrome.header .brand__strapline {
+    font: min(1.96vw,9px) Arial,sans-serif;
+    letter-spacing: .17em;
+    margin-top: 5px;
+  }
+  body.home-new-page .header.site-chrome .header__contact {
+    display: flex;
+    margin-left: auto;
+  }
+  body.home-new-page .header.site-chrome .header__contact a:not([href^="tel:"]) { display: none; }
+  body.home-new-page .header.site-chrome .header__contact a[href^="tel:"] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 46px;
+    gap: 0;
+    font-size: 0;
+    color: #192631;
+  }
+  body.home-new-page .header__contact a svg { width: 22px; height: 22px; }
+
+  #main .nh-hero.wide-hero {
+    --forest: #17362a;
+    background: var(--forest);
+    color: white;
+  }
+  #main .nh-hero.wide-hero .wide-photo {
+    order: -1;
+    height: clamp(195px,42svh,min(88vw,420px));
+    flex: none;
+  }
+  #main .nh-hero.wide-hero .wide-photo img { object-position: 50% 26%; }
+  #main .nh-hero.wide-hero .wide-copy {
+    position: relative;
+    margin: -10svh 0 0;
+    padding: 5svh 6vw 0;
+    background: linear-gradient(transparent, #17362ae8 6svh, var(--forest) 10svh);
+  }
+  #main .nh-hero .wide-copy :is(.eyebrow,.nh-lead,.nh-actions) { display: none; }
+  #main .nh-hero .portrait-only { display: block; }
+  #main .nh-hero .portrait-label {
+    font: 400 clamp(10px,2.62vw,12px) Arial,sans-serif;
+    text-transform: uppercase;
+    letter-spacing: .15em;
+    text-shadow: 0 1px 4px #17261c;
+  }
+  #main .nh-hero.wide-hero h1 {
+    color: white;
+    font: 400 min(11.1vw,54px)/1.035 Georgia,serif;
+    letter-spacing: -.04em;
+    margin: 2svh 0 0;
+    text-wrap: wrap;
+  }
+  #main .nh-hero.wide-hero h1 em { display: block; color: #e6ddc9; font: inherit; }
+  #main .nh-hero.wide-hero .wide-copy .portrait-enquiry p {
+    color: white;
+    font: 400 clamp(16px,4.55vw,20px)/1.42 Georgia,serif;
+    margin: 2svh 0 2.7svh;
+    text-wrap: pretty;
+  }
+  #main .nh-hero .portrait-enquiry a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #faf7ef;
+    color: #183729;
+    min-height: clamp(50px,7.5svh,60px);
+    padding: 0 5vw;
+    font: 400 clamp(16px,4.7vw,21px) Georgia,serif;
+    text-decoration: none;
+  }
+  #main .nh-hero .portrait-enquiry a:hover { background: #e6ddc9; }
+
+  /* Continue the banner with the existing rating and keep reviews rotating below. */
+  #main .nh-reviews.nh-assurance { padding-top: 0; margin-top: 0; border-top: 0; }
+  #main .nh-reviews .nh-reviews__summary {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    min-height: clamp(52px,8.4svh,70px);
+    gap: 10px;
+    background: #17362a;
+    box-shadow: 0 0 0 100vmax #17362a;
+    clip-path: inset(0 -100vmax);
+  }
+  #main .nh-reviews .nh-reviews__label { display: none; }
+  #main .nh-reviews .nh-stars { color: #ecdfbf; font: 17px Arial,sans-serif; letter-spacing: 2px; }
+  #main .nh-reviews .nh-review-rating :is(a,strong) { color: white; font: 15px Georgia,serif; text-decoration: none; }
+  #main .nh-reviews .nh-review-rating a { display: inline-flex; align-items: center; min-height: 44px; }
+}
+@media (max-width: 760px) and (max-height: 639px) {
+  #main .nh-hero.wide-hero .wide-photo { height: 32svh; }
+  #main .nh-hero.wide-hero h1 { font-size: clamp(32px,min(10.8vw,6.75svh),44px); }
+  #main .nh-hero.wide-hero .wide-copy .portrait-enquiry p { font-size: 16px; line-height: 1.28; }
+  #main .nh-reviews .nh-reviews__summary { min-height: 46px; }
+}
