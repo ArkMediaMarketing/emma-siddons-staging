@@ -1,3 +1,4 @@
+import {origin as productionOrigin, pages, productionRoute, publicMetadata} from './production.ts';
 import {serviceApi,publishedServices,serviceCards,renderService} from './services.ts';
 import {applyContent} from './content.ts';
 import type { CmsEnv } from './types.ts';
@@ -47,6 +48,8 @@ async function render(req:Request,env:CmsEnv,preview=false) {
   await applyContent(rewriter,schema.fields,data);
  }
  if(doc.id==='services-and-fees'){const services=await publishedServices(env,preview);if(services)rewriter.on('.services-cards',{element(el){el.setInnerContent(serviceCards(services),{html:true});}});}
+ const indexable=!preview && url.origin===productionOrigin && pages.includes(url.pathname);
+ if(indexable)publicMetadata(rewriter,url.pathname);
  const rewritten=rewriter.transform(asset);
  // Saved repeater content must not restore links removed from the service cards.
  const result=doc.id==='services-and-fees'?new HTMLRewriter().on('.services-cards a',{element(el){el.remove();}}).transform(rewritten):rewritten;
@@ -56,11 +59,16 @@ async function render(req:Request,env:CmsEnv,preview=false) {
  const digest=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(JSON.stringify(publication)));
  headers.set('X-CMS-Published-Version',Array.from(new Uint8Array(digest),v=>v.toString(16).padStart(2,'0')).join('').slice(0,16));
  headers.set('X-CMS-Origin','emma-siddons-admin');
- if(preview)headers.set('X-Robots-Tag','noindex, nofollow');
+ if(indexable)headers.delete('X-Robots-Tag');
+ else headers.set('X-Robots-Tag','noindex, nofollow');
  return new Response(result.body,{status:result.status,headers});
 }
 export default {async fetch(req:Request,env:CmsEnv){
  const url=new URL(req.url), p=url.pathname;
+ if(req.method==='GET'||req.method==='HEAD'){
+  const response=productionRoute(url);
+  if(response)return response;
+ }
  if(/^\/(?:services\/)?(?:consultation-search-brief|home-search-service|accompanied-viewings|negotiation-completion)(?:\/index\.html|\/|\.html)?$/.test(p))return new Response('This page is no longer available.',{status:410,headers:{'Content-Type':'text/plain; charset=utf-8','Cache-Control':'no-store','X-Robots-Tag':'noindex, nofollow'}});
  if(['/home-new','/home-new/','/home-new/index.html'].includes(p)){url.pathname='/';return Response.redirect(url,301);}
  if(/^\/(?:blog|post|areas-covered|guides\/finding-off-market-homes)(?:\/|\.html(?:\/|$)|$)/i.test(p))return new Response('This page is no longer available.',{status:410,headers:{'Content-Type':'text/plain; charset=utf-8','Cache-Control':'no-store','X-Robots-Tag':'noindex, nofollow'}});
@@ -132,6 +140,15 @@ export default {async fetch(req:Request,env:CmsEnv){
    const target=new URL('/admin/',url);const response=await env.ASSETS.fetch(new Request(target,req));
    const headers=new Headers(response.headers);headers.set('Cache-Control','no-store');headers.set('X-Robots-Tag','noindex, nofollow');headers.set('X-Frame-Options','DENY');
    return new Response(response.body,{status:response.status,headers});
+  }
+  if(url.origin===productionOrigin && p.startsWith('/images/')){
+   const image=await env.ASSETS.fetch(req);
+   if(image.ok && image.headers.get('Content-Type')?.startsWith('image/')){
+    const headers=new Headers(image.headers);
+    headers.delete('X-Robots-Tag');
+    return new Response(image.body,{headers,status:image.status});
+   }
+   return image;
   }
   return render(req,env);
  }catch(error){console.error(error);return json({error:error.message?.startsWith('Invalid')||error.message?.startsWith('Use ')||error.message==='Unknown content field.'?error.message:'Unable to complete this request. Please try again.'},400);}
