@@ -85,7 +85,7 @@
     text-underline-offset: 4px;
   }
   #main .services-hero .mobile-hero-copy { padding-bottom: clamp(20px,3svh,30px); }
-  #main :is(.b-hero,.offmarket-hero) .mobile-hero-copy { padding-bottom: 4svh; }
+  #main :is(.b-hero,.offmarket-hero,.s-hero) .mobile-hero-copy { padding-bottom: 4svh; }
 
   /* Services and Contact put the actions before the photograph. */
   #main :is(.services-hero,.contact-hero).wide-hero { background: var(--paper); }
