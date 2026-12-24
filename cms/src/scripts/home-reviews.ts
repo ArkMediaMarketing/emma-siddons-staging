@@ -34,12 +34,17 @@ function rotateReviews(carousel: HTMLElement, cards: HTMLElement[], single = fal
     new IntersectionObserver(entries => { visible = entries[0].isIntersecting; }, { threshold: 0.1 }).observe(carousel);
   }
   show();
-  window.setInterval(() => {
+  function scheduleRotation() {
+    window.setTimeout(advance, !single && mobile.matches ? 2500 : 4000);
+  }
+  function advance() {
     if (!hovered && !focused && visible && !document.hidden && !reducedMotion.matches) {
       first = (first + count()) % cards.length;
       show();
     }
-  }, 4000);
+    scheduleRotation();
+  }
+  scheduleRotation();
 }
 
 const topReviews = document.querySelector<HTMLElement>('[data-home-new-reviews]');
