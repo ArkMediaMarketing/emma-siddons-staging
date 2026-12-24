@@ -34,5 +34,17 @@
       ]
     }
   },
-  "account_id": "1db9e5cc88c4798f56a21f0bad526c3d"
+  "account_id": "1db9e5cc88c4798f56a21f0bad526c3d",
+  "workers_dev": true,
+  "routes": [
+    {
+      "pattern": "www.emmasiddons.com/*",
+      "zone_name": "emmasiddons.com"
+    },
+    {
+      "pattern": "emmasiddons.com/*",
+      "zone_name": "emmasiddons.com"
+    }
+  ],
+  "preview_urls": true
 }
