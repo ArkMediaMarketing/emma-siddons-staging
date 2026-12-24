@@ -39,7 +39,6 @@ export function refinePageEditor({$,container,fields,id}) {
    const field=fields.find(f=>f.id===key);if(field)field.label=prefix+' label';
   });
   label('.contact-detail p','Areas covered');
-  label('.contact-form-panel>h2','Form heading');label('.contact-form-panel>p','Form introduction');
   container.find('.contact-promises p').each((index,el)=>{
    const key=$(el).attr('data-cms-prose')||$(el).attr('data-cms-rich');
    const field=fields.find(f=>f.id===key);if(field)field.label=['Personal advice','Local knowledge','Ongoing support'][index];

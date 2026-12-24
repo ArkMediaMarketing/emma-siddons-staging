@@ -19028,24 +19028,6 @@
           "editorOrder": 30034
         },
         {
-          "id": "contact-text-27",
-          "type": "text",
-          "label": "Enquiry form heading",
-          "section": "Contact & enquiry",
-          "value": "Send an enquiry",
-          "editorGroup": "contact-rich-19",
-          "editorOrder": 30036
-        },
-        {
-          "id": "contact-text-28",
-          "type": "text",
-          "label": "Enquiry form content",
-          "section": "Contact & enquiry",
-          "value": "Tell Emma a little about your plans and how best to reach you.",
-          "editorGroup": "contact-rich-20",
-          "editorOrder": 30039
-        },
-        {
           "id": "contact-link-4",
           "type": "link",
           "linkTextIds": [
@@ -19134,33 +19116,6 @@
           "editorOrder": 30033
         },
         {
-          "id": "contact-rich-19",
-          "type": "richtext",
-          "label": "Form heading",
-          "section": "Contact & enquiry",
-          "value": null,
-          "template": "<cms-text data-cms=\"contact-text-27\">Send an enquiry</cms-text>",
-          "legacyIds": [
-            "contact-text-27"
-          ],
-          "paragraph": false,
-          "editorOrder": 30035
-        },
-        {
-          "id": "contact-rich-20",
-          "type": "richtext",
-          "label": "Enquiry form content",
-          "section": "Contact & enquiry",
-          "value": null,
-          "template": "<cms-text data-cms=\"contact-text-28\">Tell Emma a little about your plans and how best to reach you.</cms-text>",
-          "legacyIds": [
-            "contact-text-28"
-          ],
-          "paragraph": true,
-          "editorGroup": "contact-prose-7",
-          "editorOrder": 30038
-        },
-        {
           "id": "contact-prose-6",
           "type": "prose",
           "label": "Areas covered",
@@ -19176,23 +19131,6 @@
             "contact-text-26"
           ],
           "editorOrder": 30032
-        },
-        {
-          "id": "contact-prose-7",
-          "type": "prose",
-          "label": "Form introduction",
-          "section": "Contact & enquiry",
-          "value": null,
-          "blocks": [
-            {
-              "id": "contact-rich-20",
-              "attributes": {}
-            }
-          ],
-          "legacyIds": [
-            "contact-text-28"
-          ],
-          "editorOrder": 30037
         },
         {
           "id": "contact-text-0",
@@ -19347,6 +19285,26 @@
           "section": "Search coverage",
           "value": "My service is personal, independent and tailored to your search. If you are considering a move in or around these areas, get in touch to discuss it with me.",
           "editorGroup": "contact-rich-10",
+          "hiddenFromEditor": true,
+          "editorOrder": 999000
+        },
+        {
+          "id": "contact-text-27",
+          "type": "text",
+          "label": "Page content heading",
+          "section": "Page content",
+          "value": "Send an enquiry",
+          "editorGroup": "contact-rich-19",
+          "hiddenFromEditor": true,
+          "editorOrder": 999000
+        },
+        {
+          "id": "contact-text-28",
+          "type": "text",
+          "label": "Page content content",
+          "section": "Page content",
+          "value": "Tell Emma a little about your plans and how best to reach you.",
+          "editorGroup": "contact-rich-20",
           "hiddenFromEditor": true,
           "editorOrder": 999000
         },
@@ -19746,6 +19704,35 @@
           "editorOrder": 999000
         },
         {
+          "id": "contact-rich-19",
+          "type": "richtext",
+          "label": "Page content heading",
+          "section": "Page content",
+          "value": null,
+          "template": "<cms-text data-cms=\"contact-text-27\">Send an enquiry</cms-text>",
+          "legacyIds": [
+            "contact-text-27"
+          ],
+          "paragraph": false,
+          "hiddenFromEditor": true,
+          "editorOrder": 999000
+        },
+        {
+          "id": "contact-rich-20",
+          "type": "richtext",
+          "label": "Page content content",
+          "section": "Page content",
+          "value": null,
+          "template": "<cms-text data-cms=\"contact-text-28\">Tell Emma a little about your plans and how best to reach you.</cms-text>",
+          "legacyIds": [
+            "contact-text-28"
+          ],
+          "paragraph": true,
+          "editorGroup": "contact-prose-7",
+          "hiddenFromEditor": true,
+          "editorOrder": 999000
+        },
+        {
           "id": "contact-rich-21",
           "type": "richtext",
           "label": "Personal service content",
@@ -19919,6 +19906,24 @@
           ],
           "legacyIds": [
             "contact-text-15"
+          ],
+          "hiddenFromEditor": true,
+          "editorOrder": 999000
+        },
+        {
+          "id": "contact-prose-7",
+          "type": "prose",
+          "label": "Page content content",
+          "section": "Page content",
+          "value": null,
+          "blocks": [
+            {
+              "id": "contact-rich-20",
+              "attributes": {}
+            }
+          ],
+          "legacyIds": [
+            "contact-text-28"
           ],
           "hiddenFromEditor": true,
           "editorOrder": 999000
