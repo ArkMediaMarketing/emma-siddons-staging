@@ -24,6 +24,8 @@
 .help-situations .button:hover svg{transform:translateX(3px)}
 .help-situations .button--light{background:#e3e8e0;color:#243b30}
 .help-situations .button--light:hover{background:var(--green);color:#fff}
+.help-situations .landscape .button--light{border-color:transparent}
+.help-situations .landscape .button--light:hover{background:#fff;color:var(--green)}
 .help-situations .button--ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
 .help-situations .button--ghost:hover{background:#fff;color:var(--green)}
 .help-situations .text-link{display:inline-flex;gap:10px;align-items:center;border-bottom:1px solid currentColor;padding-bottom:3px;font-size:17px;color:var(--green)}
