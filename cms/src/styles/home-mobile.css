@@ -4,20 +4,39 @@
 @media (max-width: 760px) {
   #main .nh-hero.wide-hero {
     --forest: #17362a;
+    --label-overlap: clamp(24px,5svh,48px);
     background: var(--forest);
     color: white;
   }
   #main .nh-hero.wide-hero .wide-photo {
+    position: relative;
+    z-index: 0;
     order: -1;
     height: clamp(195px,42svh,min(88vw,420px));
     flex: none;
   }
   #main .nh-hero.wide-hero .wide-photo img { object-position: 50% 26%; }
+  /* Keep the fade attached to the photograph even when the phone toolbar changes height. */
+  #main .nh-hero.wide-hero .wide-photo::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(to bottom,
+      rgba(23,54,42,0) 38%,
+      rgba(23,54,42,.06) 48%,
+      rgba(23,54,42,.25) 59%,
+      rgba(23,54,42,.56) 70%,
+      rgba(23,54,42,.83) 81%,
+      rgba(23,54,42,.96) 90%,
+      var(--forest) 98%);
+  }
   #main .nh-hero.wide-hero .wide-copy {
     position: relative;
-    margin: calc(-1 * var(--hero-overlap)) 0 0;
-    padding: calc(var(--hero-overlap) - 5svh) 6vw 0;
-    background: var(--hero-blend);
+    z-index: 1;
+    margin: calc(-1 * var(--label-overlap)) 0 0;
+    padding: 0 6vw;
+    background: transparent;
   }
   #main .nh-hero .wide-copy :is(.eyebrow,.nh-lead,.nh-actions) { display: none; }
   #main .nh-hero .portrait-only { display: block; }
