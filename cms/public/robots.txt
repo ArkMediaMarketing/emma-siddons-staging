@@ -1,2 +1,13 @@
+# Allow link previews of the homepage only.
+User-agent: facebookexternalhit
+User-agent: WhatsApp
+User-agent: LinkedInBot
+User-agent: Twitterbot
+User-agent: Slackbot-LinkExpanding
+User-agent: Slack-ImgProxy
+Allow: /$
+Allow: /images/emma-siddons-share-6bae513f.jpg
+Disallow: /
+
 User-agent: *
 Disallow: /
