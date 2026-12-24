@@ -1,4 +1,4 @@
-# Allow link previews of the homepage only.
+# Allow link previews of public pages and approved images only.
 User-agent: facebookexternalhit
 User-agent: WhatsApp
 User-agent: LinkedInBot
@@ -6,6 +6,19 @@ User-agent: Twitterbot
 User-agent: Slackbot-LinkExpanding
 User-agent: Slack-ImgProxy
 Allow: /$
+Allow: /about-me$
+Allow: /about-me/$
+Allow: /how-i-can-help-you$
+Allow: /how-i-can-help-you/$
+Allow: /off-market-homes-hertfordshire$
+Allow: /off-market-homes-hertfordshire/$
+Allow: /services-and-fees$
+Allow: /services-and-fees/$
+Allow: /contact$
+Allow: /contact/$
+Allow: /v2$
+Allow: /v2/$
+Allow: /images/chp-7043-next-chapter.webp
 Allow: /images/emma-siddons-share-6bae513f.jpg
 Disallow: /
 

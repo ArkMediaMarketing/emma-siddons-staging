@@ -1,4 +1,5 @@
 ---
+import ShareImage from '../components/ShareImage.astro';
 import '../styles/footer.css';
 import '../styles/site-chrome.css';
 import '../styles/site-width.css';
@@ -6,4 +7,4 @@ import '../styles/editorial.css';
 interface Props { bodyClass?: string; }
 const { bodyClass } = Astro.props;
 ---
-<!DOCTYPE html><html lang="en-GB"><head><slot name="head" /></head><body class={bodyClass}><slot /><script>import '../scripts/mobile-menu';</script></body></html>
+<!DOCTYPE html><html lang="en-GB"><head><slot name="head" /><ShareImage /></head><body class={bodyClass}><slot /><script>import '../scripts/mobile-menu';</script></body></html>

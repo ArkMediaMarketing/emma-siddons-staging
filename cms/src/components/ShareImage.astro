@@ -1,0 +1,15 @@
+---
+// Keep social cards independent of CMS hero changes. Both photos are from Emma's Drive.
+const photo = Astro.url.pathname.replace(/\/$/, '') === '/about-me'
+  ? {file: 'chp-7043-next-chapter.webp', width: 2200, height: 1469, type: 'image/webp', alt: 'Emma Siddons with her dog in Hertfordshire'}
+  : {file: 'emma-siddons-share-6bae513f.jpg', width: 1440, height: 960, type: 'image/jpeg', alt: 'An ivy-covered country house with a landscaped garden'};
+const image = 'https://emma-siddons-admin.tight-darkness-d12f.workers.dev/images/' + photo.file;
+---
+<meta property="og:image" content={image} />
+<meta property="og:image:type" content={photo.type} />
+<meta property="og:image:width" content={photo.width} />
+<meta property="og:image:height" content={photo.height} />
+<meta property="og:image:alt" content={photo.alt} />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content={image} />
+<meta name="twitter:image:alt" content={photo.alt} />
